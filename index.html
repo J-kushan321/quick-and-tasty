@@ -120,6 +120,7 @@
 
   /* Ad slot */
   .ad-slot{margin:26px 0 4px;border:1.5px dashed var(--line);border-radius:var(--radius);background:#FFF8E7;color:var(--muted);text-align:center;padding:20px 16px;font-size:.9rem}
+@media (max-width:700px){.banner-pair{flex-wrap:nowrap !important;gap:8px !important}.banner-pair>div{flex:1 1 0;min-width:0;height:130px;overflow:hidden;display:flex;justify-content:center}.banner-pair iframe{transform:scale(.5);transform-origin:top center;flex:none}}
   .ad-slot b{display:block;color:var(--ink);letter-spacing:.14em;text-transform:uppercase;font-size:.72rem;margin-bottom:4px}
 
   /* Sections */
@@ -350,7 +351,7 @@ html.js .reveal.in{opacity:1;transform:translateY(0)}
 
     <div class="ad-slot" aria-label="Advertisement space">
       <b>Advertisement</b>
-      <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap"><div><script>
+      <div class="banner-pair" style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap"><div><script>
   atOptions = {
     'key' : '7e5b4b989eb4865249275e79cec06531',
     'format' : 'iframe',
