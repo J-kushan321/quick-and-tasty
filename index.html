@@ -341,10 +341,10 @@ html.js .reveal.in{opacity:1;transform:translateY(0)}
     <div class="cats-grid" id="categories"><div class="cats" id="catTiles" role="group" aria-label="Browse by category" style="display:contents">
       <button class="cat-tile cat-card" type="button" data-cat="Dinner"><span class="ctext"><b>Dinner</b><span>One-pan &amp; weeknight favourites</span><span class="cstat">⏱ 18 Minutes · 🍽 4 Servings</span></span><img src="images/cat-dinner.webp" alt="Honey garlic salmon" /><span class="go">↗</span></button>
       <button class="cat-tile cat-card" type="button" data-cat="Desserts"><span class="ctext"><b>Desserts</b><span>Cookies, cakes &amp; no-bake treats</span><span class="cstat">⏱ 60 Minutes · 🍪 48 Cookies</span></span><img src="images/cat-desserts.webp" alt="Peanut butter blossom cookies" /><span class="go">↗</span></button>
-      <button class="cat-tile cat-card" type="button" data-cat="Breakfast"><span class="ctext"><b>Breakfast</b><span>Start the day deliciously</span><span class="cstat">8 Recipes</span></span><img src="images/pancakes.webp" alt="Fluffy buttermilk pancakes with maple syrup" /><span class="go">↗</span></button>
-      <button class="cat-tile cat-card" type="button" data-cat="Healthy"><span class="ctext"><b>Healthy</b><span>Fresh bowls &amp; salads</span><span class="cstat">8 Recipes</span></span><img src="images/buddha-bowl.webp" alt="Rainbow quinoa buddha bowl" /><span class="go">↗</span></button>
-      <button class="cat-tile cat-card" type="button" data-cat="Snacks"><span class="ctext"><b>Snacks</b><span>Quick bites &amp; finger foods</span><span class="cstat">8 Recipes</span></span><img src="images/potato-wedges.webp" alt="Crispy air fryer potato wedges" /><span class="go">↗</span></button>
-      <button class="cat-tile cat-card" type="button" data-cat="Drinks"><span class="ctext"><b>Drinks</b><span>Smoothies, coffee &amp; more</span><span class="cstat">8 Recipes</span></span><img src="images/mango-smoothie.webp" alt="Mango smoothie with mango cubes and mint" /><span class="go">↗</span></button>
+      <button class="cat-tile cat-card" type="button" data-cat="Breakfast"><span class="ctext"><b>Breakfast</b><span>Start the day deliciously</span><span class="cstat">10 Recipes</span></span><img src="images/pancakes.webp" alt="Fluffy buttermilk pancakes with maple syrup" /><span class="go">↗</span></button>
+      <button class="cat-tile cat-card" type="button" data-cat="Healthy"><span class="ctext"><b>Healthy</b><span>Fresh bowls &amp; salads</span><span class="cstat">10 Recipes</span></span><img src="images/buddha-bowl.webp" alt="Rainbow quinoa buddha bowl" /><span class="go">↗</span></button>
+      <button class="cat-tile cat-card" type="button" data-cat="Snacks"><span class="ctext"><b>Snacks</b><span>Quick bites &amp; finger foods</span><span class="cstat">10 Recipes</span></span><img src="images/potato-wedges.webp" alt="Crispy air fryer potato wedges" /><span class="go">↗</span></button>
+      <button class="cat-tile cat-card" type="button" data-cat="Drinks"><span class="ctext"><b>Drinks</b><span>Smoothies, coffee &amp; more</span><span class="cstat">10 Recipes</span></span><img src="images/mango-smoothie.webp" alt="Mango smoothie with mango cubes and mint" /><span class="go">↗</span></button>
     </div></div>
 
 
@@ -703,7 +703,67 @@ var RECIPES = [
   desc:"Cranberry, pineapple and ginger ale with scoops of raspberry sherbet melting into swirling pink clouds — the 5-minute Christmas punch.",
   ings:[[1, "bottle", "cranberry juice"], [1, "cup", "pineapple juice"], [1, "litre", "ginger ale"], [2, "cups", "raspberry sherbet"]],
   steps:["Chill everything first.", "Pour the juices.", "Add the ginger ale.", "Float the sherbet.", "Serve right away."],
-  tip:"Make a fruit ice ring the night before — it keeps the punch cold without diluting it."}
+  tip:"Make a fruit ice ring the night before — it keeps the punch cold without diluting it."},
+{id:"pot-roast-mashed-potatoes", rating:4.9, votes:31, page:"pot-roast-mashed-potatoes.html", pin:"pins/pot-roast-mashed-potatoes.jpg", title:"Pot Roast with Mashed Potatoes", cat:"Dinner", img:"images/pot-roast-mashed-potatoes-hero.webp", alt:"Slices of fall-apart pot roast over creamy mashed potatoes with gravy", time:240, serves:6, level:"Easy", kcal:520,
+  desc:"Fall-apart tender beef chuck braised low and slow with carrots and onions, served over buttery mashed potatoes with rich gravy.",
+  ings:[[1.5, "kg", "beef chuck roast"], [4, "", "carrots"], [2, "cups", "beef broth"], [1, "kg", "potatoes"]],
+  steps:["Sear the chuck.", "Rest it for 5 minutes.", "Add the vegetables.", "Pour in the broth and braise.", "Serve over mashed potatoes."],
+  tip:"Use chuck, not a lean cut — the fat melts into the gravy and keeps it tender."},
+{id:"one-pot-creamy-french-onion-pasta", rating:4.9, votes:33, page:"one-pot-creamy-french-onion-pasta.html", pin:"pins/one-pot-creamy-french-onion-pasta.jpg", title:"One Pot Creamy French Onion Pasta", cat:"Dinner", img:"images/one-pot-creamy-french-onion-pasta-hero.webp", alt:"A bowl of creamy French onion pasta with melted gruyère and crispy onions", time:30, serves:4, level:"Easy", kcal:520,
+  desc:"Caramelized onions, silky cream and melted gruyère tossed with pasta in one pot — French onion soup, but make it pasta.",
+  ings:[[3, "large", "onions"], [500, "g", "short pasta"], [1, "cup", "heavy cream"], [1, "cup", "gruyère"]],
+  steps:["Caramelize the onions.", "Add the pasta and broth.", "Season and simmer.", "Stir in the cream and gruyère.", "Serve with crispy onions."],
+  tip:"Add the gruyère a handful at a time so it melts into a silky sauce."},
+{id:"biscoff-banana-pudding", rating:4.9, votes:34, page:"biscoff-banana-pudding.html", pin:"pins/biscoff-banana-pudding.jpg", title:"Biscoff Banana Pudding", cat:"Desserts", img:"images/biscoff-banana-pudding-hero.webp", alt:"A glass dish of Biscoff banana pudding with whipped cream and crumbs", time:20, serves:8, level:"Easy", kcal:380,
+  desc:"Layers of Biscoff crumbs, sliced banana and silky vanilla pudding under whipped cream — the 11M-view no-bake dessert.",
+  ings:[[250, "g", "Biscoff cookies"], [2, "", "ripe bananas"], [2, "cups", "whole milk"], [1, "cup", "whipped cream"]],
+  steps:["Crush the cookies.", "Whisk the pudding.", "Layer it up.", "Chill until set.", "Top and serve."],
+  tip:"Slice the bananas just before layering so they do not brown."},
+{id:"cinnamon-roll-banana-bread", rating:4.8, votes:29, page:"cinnamon-roll-banana-bread.html", pin:"pins/cinnamon-roll-banana-bread.jpg", title:"Cinnamon Roll Banana Bread", cat:"Desserts", img:"images/cinnamon-roll-banana-bread-hero.webp", alt:"A sliced cinnamon roll banana bread loaf with a swirl and cream cheese glaze", time:60, serves:8, level:"Easy", kcal:320,
+  desc:"Moist banana bread swirled with cinnamon sugar and topped with cream cheese glaze — two classics in one golden loaf.",
+  ings:[[3, "", "ripe bananas"], [1.5, "cups", "plain flour"], [1, "tbsp", "cinnamon"], [0.5, "cup", "cream cheese"]],
+  steps:["Mix the batter and pour it in.", "Make the cinnamon swirl.", "Swirl it through.", "Bake until golden.", "Cool, glaze and slice."],
+  tip:"Drag the knife through once — too much swirling muddies the pattern."},
+{id:"pumpkin-cream-cheese-muffins", rating:4.9, votes:36, page:"pumpkin-cream-cheese-muffins.html", pin:"pins/pumpkin-cream-cheese-muffins.jpg", title:"Pumpkin Cream Cheese Muffins", cat:"Breakfast", img:"images/pumpkin-cream-cheese-muffins-hero.webp", alt:"Pumpkin cream cheese muffins, one split open showing the creamy centre", time:35, serves:12, level:"Easy", kcal:280,
+  desc:"Soft spiced pumpkin muffins with a creamy cheesecake centre — the #3 most-saved breakfast of the season.",
+  ings:[[1, "cup", "pumpkin purée"], [1.5, "cups", "plain flour"], [200, "g", "cream cheese"], [2, "", "eggs"]],
+  steps:["Mix the pumpkin batter.", "Fill the muffin cups.", "Top with the rest of the batter.", "Bake until domed.", "Cool and split one open."],
+  tip:"Room-temperature cream cheese mixes smoother and will not lump."},
+{id:"cloud-eggs", rating:4.8, votes:28, page:"cloud-eggs.html", pin:"pins/cloud-eggs.jpg", title:"Cloud Eggs", cat:"Breakfast", img:"images/cloud-eggs-hero.webp", alt:"Fluffy golden cloud eggs with runny yolks on buttered toast", time:20, serves:2, level:"Easy", kcal:180,
+  desc:"Fluffy whipped egg-white clouds with runny yolks, baked golden on toast — the viral breakfast that looks like a dream.",
+  ings:[[2, "large", "eggs"], [2, "tbsp", "Parmesan"], [1, "tsp", "chives"], [2, "slices", "sourdough toast"]],
+  steps:["Whip the whites.", "Shape the clouds.", "Bake until golden.", "Add the yolks.", "Serve on toast."],
+  tip:"Serve straight away — the clouds deflate as they sit."},
+{id:"chicken-potatoes-meal-prep", rating:4.9, votes:35, page:"chicken-potatoes-meal-prep.html", pin:"pins/chicken-potatoes-meal-prep.jpg", title:"Chicken and Potatoes Meal Prep", cat:"Healthy", img:"images/chicken-potatoes-meal-prep-hero.webp", alt:"Sliced garlic butter chicken with crispy roasted potatoes in a meal prep container", time:40, serves:4, level:"Easy", kcal:480,
+  desc:"Garlic butter chicken and crispy roasted potatoes packed into containers — the #2 most-saved meal prep of the year.",
+  ings:[[4, "", "chicken thighs"], [600, "g", "baby potatoes"], [2, "tbsp", "olive oil"], [2, "cups", "salad greens"]],
+  steps:["Season the chicken.", "Preheat the oven.", "Toss the potatoes on the pan.", "Roast until golden.", "Pack into containers."],
+  tip:"Reheat with the lid off so the potatoes stay crisp."},
+{id:"spicy-chipotle-egg-salad", rating:4.8, votes:30, page:"spicy-chipotle-egg-salad.html", pin:"pins/spicy-chipotle-egg-salad.jpg", title:"Spicy Chipotle Egg Salad", cat:"Healthy", img:"images/spicy-chipotle-egg-salad-hero.webp", alt:"Creamy spicy chipotle egg salad on toasted bread with lettuce and paprika", time:15, serves:4, level:"Easy", kcal:320,
+  desc:"Creamy eggs with smoky chipotle, lime and fresh herbs on toast — the #6 most-saved healthy lunch.",
+  ings:[[6, "large", "eggs"], [3, "tbsp", "mayonnaise"], [1, "tbsp", "chipotle in adobo"], [4, "slices", "toasted bread"]],
+  steps:["Boil and peel the eggs.", "Chop with chipotle and mayo.", "Season to taste.", "Mix in the lime and herbs.", "Pile onto toast."],
+  tip:"Taste before adding more chipotle — the heat builds as it sits."},
+{id:"viral-dill-pickle-dip", rating:4.8, votes:27, page:"viral-dill-pickle-dip.html", pin:"pins/viral-dill-pickle-dip.jpg", title:"Viral Dill Pickle Dip", cat:"Snacks", img:"images/viral-dill-pickle-dip-hero.webp", alt:"A bowl of creamy dill pickle dip with pickle spears and ridged chips", time:10, serves:8, level:"Easy", kcal:150,
+  desc:"Creamy, tangy and dangerously addictive — chopped dill pickles folded through cream cheese and yogurt, ready in 10 minutes.",
+  ings:[[200, "g", "cream cheese"], [0.5, "cup", "Greek yogurt"], [1, "cup", "dill pickles"], [1, "tbsp", "fresh dill"]],
+  steps:["Chop the pickles.", "Whisk the base.", "Fold in the pickles and dill.", "Chill for 30 minutes.", "Serve with chips."],
+  tip:"Taste before adding salt — the pickles are already salty."},
+{id:"honey-pecan-baked-brie", rating:4.9, votes:33, page:"honey-pecan-baked-brie.html", pin:"pins/honey-pecan-baked-brie.jpg", title:"Honey Pecan Baked Brie", cat:"Snacks", img:"images/honey-pecan-baked-brie-hero.webp", alt:"Molten baked brie with honey drizzle, toasted pecans and crackers", time:25, serves:8, level:"Easy", kcal:340,
+  desc:"A whole brie baked until molten, drizzled with honey and toasted pecans — the top non-traditional Thanksgiving appetizer.",
+  ings:[[1, "wheel", "brie"], [2, "tbsp", "honey"], [0.33, "cup", "toasted pecans"], [1, "tsp", "fresh thyme"]],
+  steps:["Score the brie.", "Preheat the oven.", "Drizzle with honey.", "Bake with pecans.", "Serve molten."],
+  tip:"Toast the pecans first — it doubles their flavour."},
+{id:"snow-globe-cocktail", rating:4.9, votes:31, page:"snow-globe-cocktail.html", pin:"pins/snow-globe-cocktail.jpg", title:"Snow Globe Cocktail", cat:"Drinks", img:"images/snow-globe-cocktail-hero.webp", alt:"A snow globe cocktail with a rosemary tree, cranberries and coconut snow", time:5, serves:1, level:"Easy", kcal:120,
+  desc:"A sparkling mocktail in a round glass with a rosemary tree, cranberries and floating coconut snow — the prettiest drink of the season.",
+  ings:[[1, "cup", "crushed ice"], [0.75, "cup", "sparkling white grape juice"], [1, "sprig", "fresh rosemary"], [5, "", "fresh cranberries"]],
+  steps:["Fill the glass with crushed ice.", "Pour in the sparkling drink.", "Make the rosemary tree.", "Add the tree and cranberries.", "Sprinkle the coconut snow."],
+  tip:"Chill the juice first — warm juice melts the ice fast."},
+{id:"grinch-punch", rating:4.9, votes:32, page:"grinch-punch.html", pin:"pins/grinch-punch.jpg", title:"Grinch Punch", cat:"Drinks", img:"images/grinch-punch-hero.webp", alt:"A bright green Grinch punch bowl with lime sherbet swirls and lime wheels", time:10, serves:12, level:"Easy", kcal:140,
+  desc:"Bright green pineapple and lime sherbet punch with lemon-lime fizz — the viral holiday punch that makes everyone smile.",
+  ings:[[1, "litre", "pineapple juice"], [1, "litre", "lemon-lime soda"], [2, "cups", "lime sherbet"], [0.5, "cup", "lime juice"]],
+  steps:["Pour in the pineapple juice.", "Add the lemon-lime soda.", "Float the lime sherbet.", "Stir gently once.", "Ladle into glasses."],
+  tip:"Chill everything first — warm juice melts the sherbet instantly."}
 ];
 
 var grid = document.getElementById('grid');
