@@ -341,10 +341,10 @@ html.js .reveal.in{opacity:1;transform:translateY(0)}
     <div class="cats-grid" id="categories"><div class="cats" id="catTiles" role="group" aria-label="Browse by category" style="display:contents">
       <button class="cat-tile cat-card" type="button" data-cat="Dinner"><span class="ctext"><b>Dinner</b><span>One-pan &amp; weeknight favourites</span><span class="cstat">⏱ 18 Minutes · 🍽 4 Servings</span></span><img src="images/cat-dinner.webp" alt="Honey garlic salmon" /><span class="go">↗</span></button>
       <button class="cat-tile cat-card" type="button" data-cat="Desserts"><span class="ctext"><b>Desserts</b><span>Cookies, cakes &amp; no-bake treats</span><span class="cstat">⏱ 60 Minutes · 🍪 48 Cookies</span></span><img src="images/cat-desserts.webp" alt="Peanut butter blossom cookies" /><span class="go">↗</span></button>
-      <button class="cat-tile cat-card" type="button" data-cat="Breakfast"><span class="ctext"><b>Breakfast</b><span>Start the day deliciously</span><span class="cstat">10 Recipes</span></span><img src="images/pancakes.webp" alt="Fluffy buttermilk pancakes with maple syrup" /><span class="go">↗</span></button>
-      <button class="cat-tile cat-card" type="button" data-cat="Healthy"><span class="ctext"><b>Healthy</b><span>Fresh bowls &amp; salads</span><span class="cstat">10 Recipes</span></span><img src="images/buddha-bowl.webp" alt="Rainbow quinoa buddha bowl" /><span class="go">↗</span></button>
-      <button class="cat-tile cat-card" type="button" data-cat="Snacks"><span class="ctext"><b>Snacks</b><span>Quick bites &amp; finger foods</span><span class="cstat">10 Recipes</span></span><img src="images/potato-wedges.webp" alt="Crispy air fryer potato wedges" /><span class="go">↗</span></button>
-      <button class="cat-tile cat-card" type="button" data-cat="Drinks"><span class="ctext"><b>Drinks</b><span>Smoothies, coffee &amp; more</span><span class="cstat">10 Recipes</span></span><img src="images/mango-smoothie.webp" alt="Mango smoothie with mango cubes and mint" /><span class="go">↗</span></button>
+      <button class="cat-tile cat-card" type="button" data-cat="Breakfast"><span class="ctext"><b>Breakfast</b><span>Start the day deliciously</span><span class="cstat">12 Recipes</span></span><img src="images/pancakes.webp" alt="Fluffy buttermilk pancakes with maple syrup" /><span class="go">↗</span></button>
+      <button class="cat-tile cat-card" type="button" data-cat="Healthy"><span class="ctext"><b>Healthy</b><span>Fresh bowls &amp; salads</span><span class="cstat">12 Recipes</span></span><img src="images/buddha-bowl.webp" alt="Rainbow quinoa buddha bowl" /><span class="go">↗</span></button>
+      <button class="cat-tile cat-card" type="button" data-cat="Snacks"><span class="ctext"><b>Snacks</b><span>Quick bites &amp; finger foods</span><span class="cstat">12 Recipes</span></span><img src="images/potato-wedges.webp" alt="Crispy air fryer potato wedges" /><span class="go">↗</span></button>
+      <button class="cat-tile cat-card" type="button" data-cat="Drinks"><span class="ctext"><b>Drinks</b><span>Smoothies, coffee &amp; more</span><span class="cstat">12 Recipes</span></span><img src="images/mango-smoothie.webp" alt="Mango smoothie with mango cubes and mint" /><span class="go">↗</span></button>
     </div></div>
 
 
@@ -763,7 +763,67 @@ var RECIPES = [
   desc:"Bright green pineapple and lime sherbet punch with lemon-lime fizz — the viral holiday punch that makes everyone smile.",
   ings:[[1, "litre", "pineapple juice"], [1, "litre", "lemon-lime soda"], [2, "cups", "lime sherbet"], [0.5, "cup", "lime juice"]],
   steps:["Pour in the pineapple juice.", "Add the lemon-lime soda.", "Float the lime sherbet.", "Stir gently once.", "Ladle into glasses."],
-  tip:"Chill everything first — warm juice melts the sherbet instantly."}
+  tip:"Chill everything first — warm juice melts the sherbet instantly."},
+{id:"dumpling-bake", rating:4.9, votes:33, page:"dumpling-bake.html", pin:"pins/dumpling-bake.jpg", title:"Dumpling Bake", cat:"Dinner", img:"images/dumpling-bake-hero.webp", alt:"A baking dish of dumplings in creamy red curry coconut broth with spring onions", time:30, serves:4, level:"Easy", kcal:520,
+  desc:"Frozen dumplings baked in a creamy coconut red curry broth with spinach — the viral one-pan dinner.",
+  ings:[[24, "", "frozen dumplings"], [1, "can", "coconut milk"], [2, "tbsp", "red curry paste"], [2, "cups", "baby spinach"]],
+  steps:["Arrange the dumplings.", "Whisk the curry broth.", "Pour and bake.", "Add the greens.", "Serve hot."],
+  tip:"Use any frozen dumplings you like — pork, chicken or veggie all work."},
+{id:"smash-burger-tacos", rating:4.9, votes:35, page:"smash-burger-tacos.html", pin:"pins/smash-burger-tacos.jpg", title:"Smash Burger Tacos", cat:"Dinner", img:"images/smash-burger-tacos-hero.webp", alt:"Crispy smash burger tacos folded with melted cheese and burger sauce", time:20, serves:4, level:"Easy", kcal:480,
+  desc:"Crispy smashed beef on warm tortillas with melted cheese and burger sauce — the #1 most-searched recipe of the year.",
+  ings:[[500, "g", "ground beef"], [4, "", "flour tortillas"], [4, "slices", "cheddar cheese"], [3, "tbsp", "mayonnaise"]],
+  steps:["Press the beef onto tortillas.", "Season and sear.", "Flip and add cheese.", "Make the burger sauce.", "Fold and serve."],
+  tip:"Press the beef thin — the thinner it is, the crispier the edges."},
+{id:"hot-chocolate-cookies", rating:4.9, votes:34, page:"hot-chocolate-cookies.html", pin:"pins/hot-chocolate-cookies.jpg", title:"Hot Chocolate Cookies", cat:"Desserts", img:"images/hot-chocolate-cookies-hero.webp", alt:"Chocolate cookies topped with gooey toasted marshmallows on a cream plate", time:30, serves:12, level:"Easy", kcal:220,
+  desc:"Rich, chewy cocoa cookies topped with gooey toasted marshmallows — the viral TikTok holiday cookie.",
+  ings:[[1, "cup", "plain flour"], [0.33, "cup", "cocoa powder"], [0.5, "cup", "butter"], [12, "", "marshmallows"]],
+  steps:["Mix the cocoa dough.", "Chill the dough.", "Scoop and bake.", "Press in the marshmallows.", "Cool and drizzle."],
+  tip:"Chill the dough — warm dough spreads too thin."},
+{id:"christmas-rice-krispie-treats", rating:4.8, votes:29, page:"christmas-rice-krispie-treats.html", pin:"pins/christmas-rice-krispie-treats.jpg", title:"Christmas Rice Krispie Treats", cat:"Desserts", img:"images/christmas-rice-krispie-treats-hero.webp", alt:"Green Christmas tree rice krispie treats with M&M ornaments and a yellow star", time:20, serves:16, level:"Easy", kcal:180,
+  desc:"Green marshmallow trees decorated with M&M ornaments and a star — the viral TikTok Christmas treat.",
+  ings:[[6, "tbsp", "butter"], [1, "bag", "mini marshmallows"], [10, "cups", "Rice Krispies"], [1, "cup", "mini M&Ms"]],
+  steps:["Melt butter and marshmallows.", "Stir in the green colour.", "Fold in the cereal.", "Shape into trees.", "Decorate with M&Ms."],
+  tip:"Use gel colouring, not liquid — it gives a brighter green."},
+{id:"baked-oats", rating:4.9, votes:32, page:"baked-oats.html", pin:"pins/baked-oats.jpg", title:"Baked Oats", cat:"Breakfast", img:"images/baked-oats-hero.webp", alt:"A ramekin of golden baked oats with a jammy raspberry centre and flaked almonds", time:25, serves:1, level:"Easy", kcal:320,
+  desc:"Blended oats baked into a soft, cake-like breakfast with a jammy raspberry centre — the viral TikTok breakfast.",
+  ings:[[50, "g", "rolled oats"], [1, "", "egg"], [80, "ml", "milk"], [1, "tbsp", "raspberry jam"]],
+  steps:["Blend the oats.", "Mix in egg, milk and yoghurt.", "Spoon in the jam and berries.", "Bake until risen.", "Serve warm."],
+  tip:"Use any jam you like — strawberry works too."},
+{id:"viral-oatmeal-bake", rating:4.9, votes:30, page:"viral-oatmeal-bake.html", pin:"pins/viral-oatmeal-bake.jpg", title:"Viral Oatmeal Bake", cat:"Breakfast", img:"images/viral-oatmeal-bake-hero.webp", alt:"Sliced oatmeal bake squares with maple drizzle on a plate", time:30, serves:4, level:"Easy", kcal:420,
+  desc:"A high-protein oatmeal bake that tastes like banana bread — 23g of protein per serving, meal-prep friendly.",
+  ings:[[2, "cups", "rolled oats"], [1, "", "ripe banana"], [2, "scoops", "vanilla protein powder"], [2, "", "eggs"]],
+  steps:["Mash the banana.", "Stir in oats and protein.", "Pour into the dish.", "Bake until set.", "Slice and serve."],
+  tip:"Use a very ripe banana — it is the sweetness."},
+{id:"gochujang-brussels-sprouts", rating:4.8, votes:28, page:"gochujang-brussels-sprouts.html", pin:"pins/gochujang-brussels-sprouts.jpg", title:"Gochujang Brussels Sprouts", cat:"Healthy", img:"images/gochujang-brussels-sprouts-hero.webp", alt:"Crispy roasted Brussels sprouts glazed in glossy red gochujang with sesame seeds", time:25, serves:4, level:"Easy", kcal:180,
+  desc:"Crispy roasted Brussels sprouts tossed in a glossy gochujang glaze — the spicier Thanksgiving side from USA Today.",
+  ings:[[500, "g", "Brussels sprouts"], [2, "tbsp", "gochujang"], [1, "tbsp", "honey"], [1, "tsp", "sesame seeds"]],
+  steps:["Halve the sprouts.", "Whisk the gochujang glaze.", "Roast until crisp.", "Toss in the glaze.", "Serve with sesame."],
+  tip:"Do not crowd the tray — space makes them crisp."},
+{id:"harissa-honey-glazed-carrots", rating:4.9, votes:31, page:"harissa-honey-glazed-carrots.html", pin:"pins/harissa-honey-glazed-carrots.jpg", title:"Harissa Honey-Glazed Carrots", cat:"Healthy", img:"images/harissa-honey-glazed-carrots-hero.webp", alt:"Roasted carrots glazed shiny orange-red with harissa and honey on a cream platter", time:30, serves:4, level:"Easy", kcal:200,
+  desc:"Roasted carrots glazed shiny with harissa and honey — the sweet-spicy side from USA Today's Thanksgiving roundup.",
+  ings:[[8, "", "carrots"], [2, "tbsp", "harissa paste"], [2, "tbsp", "honey"], [1, "tbsp", "lemon juice"]],
+  steps:["Peel and halve the carrots.", "Mix harissa and honey.", "Roast with the glaze.", "Glaze again and finish.", "Serve warm."],
+  tip:"Use runny honey — it brushes on easily."},
+{id:"pesto-puff-pastry-christmas-trees", rating:4.9, votes:33, page:"pesto-puff-pastry-christmas-trees.html", pin:"pins/pesto-puff-pastry-christmas-trees.jpg", title:"Pesto Puff Pastry Christmas Trees", cat:"Snacks", img:"images/pesto-puff-pastry-christmas-trees-hero.webp", alt:"Golden puff pastry Christmas trees with green pesto and melted cheese on a baking sheet", time:25, serves:8, level:"Easy", kcal:280,
+  desc:"Golden puff pastry trees layered with basil pesto and melted provolone — the viral TikTok holiday appetizer.",
+  ings:[[2, "sheets", "puff pastry"], [0.5, "cup", "basil pesto"], [1, "cup", "provolone"], [1, "", "egg"]],
+  steps:["Roll out the pastry.", "Spread the pesto.", "Cut into tree shapes.", "Twist the branches.", "Bake until golden."],
+  tip:"Use a sharp knife — a blunt one drags the layers."},
+{id:"christmas-crunch", rating:4.8, votes:30, page:"christmas-crunch.html", pin:"pins/christmas-crunch.jpg", title:"Christmas Crunch", cat:"Snacks", img:"images/christmas-crunch-hero.webp", alt:"A bowl of white-chocolate Christmas crunch clusters with pretzels and red-green M&Ms", time:15, serves:16, level:"Easy", kcal:220,
+  desc:"White-chocolate-coated Chex, pretzels and M&Ms broken into clusters — the viral TikTok candy that fills every holiday tin.",
+  ings:[[4, "cups", "Rice Chex"], [4, "cups", "Corn Chex"], [2, "cups", "mini pretzels"], [24, "oz", "white chocolate chips"]],
+  steps:["Mix the cereal and pretzels.", "Melt the white chocolate.", "Pour and stir to coat.", "Spread and sprinkle.", "Break into clusters."],
+  tip:"Scatter the M&Ms while the chocolate is wet."},
+{id:"cranberry-apple-spritzer", rating:4.9, votes:31, page:"cranberry-apple-spritzer.html", pin:"pins/cranberry-apple-spritzer.jpg", title:"Cranberry Apple Spritzer", cat:"Drinks", img:"images/cranberry-apple-spritzer-hero.webp", alt:"A tall glass of sparkling cranberry apple spritzer with cranberries and a rosemary sprig", time:5, serves:1, level:"Easy", kcal:110,
+  desc:"Apple cider, cranberry juice and prosecco over crushed ice with cranberries and rosemary — Day 11 of the viral '25 Days of Drinks'.",
+  ings:[[2, "oz", "apple cider"], [2, "oz", "cranberry juice"], [5, "oz", "prosecco"], [1, "sprig", "fresh rosemary"]],
+  steps:["Fill glasses with ice.", "Pour the cider and cranberry.", "Top with prosecco.", "Stir gently.", "Garnish and serve."],
+  tip:"Make it a mocktail with sparkling water instead of prosecco."},
+{id:"slow-cooker-spiced-apple-cider", rating:4.9, votes:32, page:"slow-cooker-spiced-apple-cider.html", pin:"pins/slow-cooker-spiced-apple-cider.jpg", title:"Slow Cooker Spiced Apple Cider", cat:"Drinks", img:"images/slow-cooker-spiced-apple-cider-hero.webp", alt:"A mug of steaming spiced apple cider with cinnamon sticks and an orange slice", time:120, serves:8, level:"Easy", kcal:140,
+  desc:"Apple cider simmered for hours with cinnamon, cloves and orange — the smell of Christmas, by the mug.",
+  ings:[[2, "litres", "apple cider"], [2, "", "cinnamon sticks"], [6, "", "whole cloves"], [1, "", "orange"]],
+  steps:["Pour in the cider.", "Add the spices.", "Slice in the orange.", "Slow cook for 2 hours.", "Ladle into mugs."],
+  tip:"Keep it on warm for a party — it holds for hours."}
 ];
 
 var grid = document.getElementById('grid');
