@@ -22,7 +22,7 @@
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{margin:0;background:var(--bg);color:var(--ink);font-family:"DM Sans",system-ui,sans-serif;line-height:1.55}
-  body::before{content:"";position:fixed;inset:0;z-index:-1;background-image:url("images/full-bg.webp");background-size:cover;background-position:center;transform:scale(1.02)}
+  body::before{content:"";position:fixed;inset:0;z-index:-1;background-image:url("images/full-bg.webp");background-size:cover;background-position:center;transform:scale(1.02);animation:kenburns 24s ease-in-out infinite alternate}
   body::after{content:"";position:fixed;inset:0;z-index:-1;background:rgba(255,248,231,.50)}
   img{max-width:100%;display:block}
   a{color:var(--accent)}
@@ -136,9 +136,9 @@
   .count{color:var(--muted);font-size:.9rem;margin:8px 0 0;text-align:center}
   .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
   .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
-  .card,.cat-tile,.ess-card{transition:transform .3s ease,box-shadow .3s ease}
+  .card,.cat-tile,.ess-card{transition:transform .45s cubic-bezier(.2,.8,.25,1),box-shadow .45s cubic-bezier(.2,.8,.25,1)}
   .card:hover,.cat-tile:hover,.ess-card:hover{transform:translateY(-8px) scale(1.02);box-shadow:0 22px 44px rgba(0,0,0,.22)}
-.card .ph img{transition:transform .45s ease}
+.card .ph img{transition:transform .6s cubic-bezier(.2,.8,.25,1)}
 .card:hover .ph img{transform:scale(1.07)}
 .cat-card img{transition:transform .45s ease}
 .cat-card:hover img{transform:scale(1.08)}
@@ -270,9 +270,26 @@
   body{padding-bottom:62px}
 }
 
-html.js .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+html.js .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s cubic-bezier(.2,.8,.25,1),transform .7s cubic-bezier(.2,.8,.25,1)}
 html.js .reveal.in{opacity:1;transform:translateY(0)}
 @media (prefers-reduced-motion: reduce){html.js .reveal{opacity:1;transform:none;transition:none}}
+
+/* ---- Smooth animation layer (demo-style) ---- */
+@keyframes kenburns{from{transform:scale(1.02)}to{transform:scale(1.12)}}
+@keyframes wordUp{from{transform:translateY(110%)}to{transform:translateY(0)}}
+@keyframes heroFade{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@keyframes scrollx{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.hero-super .kicker{animation:heroFade .7s cubic-bezier(.2,.8,.25,1) .05s both}
+.hero-super .lede{animation:heroFade .8s cubic-bezier(.2,.8,.25,1) .55s both}
+.hero-super .btn-more{animation:heroFade .8s cubic-bezier(.2,.8,.25,1) .7s both}
+.hero-super .searchbox{animation:heroFade .8s cubic-bezier(.2,.8,.25,1) .85s both}
+.hero-super .quick-tags{animation:heroFade .8s cubic-bezier(.2,.8,.25,1) 1s both}
+.hw{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.08em;margin-bottom:-.08em}
+.hw-in{display:inline-block;animation:wordUp .8s cubic-bezier(.2,.8,.25,1) both;will-change:transform}
+.marquee{overflow:hidden;background:var(--accent);border-radius:999px;margin:6px 0 4px}
+.marquee-track{display:flex;width:max-content;animation:scrollx 28s linear infinite}
+.marquee-track span{color:#fff;font-weight:900;letter-spacing:.14em;font-size:.85rem;text-transform:uppercase;white-space:nowrap;padding:11px 0}
+@media (prefers-reduced-motion: reduce){body::before{animation:none}.hw-in,.hero-super .kicker,.hero-super .lede,.hero-super .btn-more,.hero-super .searchbox,.hero-super .quick-tags{animation:none}.marquee-track{animation:none}}
 .topbar.scrolled{box-shadow:0 8px 24px rgba(0,0,0,.12)}
 </style>
 </head>
@@ -320,7 +337,7 @@ html.js .reveal.in{opacity:1;transform:translateY(0)}
       <div class="hero-veil"></div>
       <div class="hero-inner">
         <span class="kicker">Easy &amp; Quick Recipes</span>
-        <h1>Easy &amp; Quick Recipes<br />and the Right Taste.</h1>
+        <h1><span class="hw"><span class="hw-in" style="animation-delay:.05s">Easy</span></span> <span class="hw"><span class="hw-in" style="animation-delay:.12s">&amp;</span></span> <span class="hw"><span class="hw-in" style="animation-delay:.19s">Quick</span></span> <span class="hw"><span class="hw-in" style="animation-delay:.26s">Recipes</span></span><br /><span class="hw"><span class="hw-in" style="animation-delay:.36s">and</span></span> <span class="hw"><span class="hw-in" style="animation-delay:.43s">the</span></span> <span class="hw"><span class="hw-in" style="animation-delay:.50s">Right</span></span> <span class="hw"><span class="hw-in" style="animation-delay:.57s">Taste.</span></span></h1>
         <p class="lede">Browse through our tasty recipes — dinner, desserts, breakfast and healthy. Clear steps, great taste, no fuss.</p>
         <a class="btn-more" href="#recipes">MORE RECIPES</a>
         <form class="searchbox" id="searchForm" role="search">
@@ -335,6 +352,8 @@ html.js .reveal.in{opacity:1;transform:translateY(0)}
         </div>
       </div>
     </section>
+
+    <div class="marquee" aria-hidden="true"><div class="marquee-track"><span>EASY &#10022; QUICK &#10022; TASTY &#10022; 84 RECIPES &#10022; FRESH EVERY WEEK &#10022; EASY &#10022; QUICK &#10022; TASTY &#10022; 84 RECIPES &#10022; FRESH EVERY WEEK &#10022; EASY &#10022; QUICK &#10022; TASTY &#10022; 84 RECIPES &#10022; FRESH EVERY WEEK &#10022; </span><span>EASY &#10022; QUICK &#10022; TASTY &#10022; 84 RECIPES &#10022; FRESH EVERY WEEK &#10022; EASY &#10022; QUICK &#10022; TASTY &#10022; 84 RECIPES &#10022; FRESH EVERY WEEK &#10022; EASY &#10022; QUICK &#10022; TASTY &#10022; 84 RECIPES &#10022; FRESH EVERY WEEK &#10022; </span></div></div>
 
     <h2>Browse by Category</h2>
     <p class="sub">Explore our collections &mdash; click a category to filter the recipes below.</p>
@@ -927,14 +946,14 @@ var revealObserver = ('IntersectionObserver' in window) ? new IntersectionObserv
     if(en.isIntersecting){
       en.target.classList.add('in');
       revealObserver.unobserve(en.target);
-      setTimeout(function(){ en.target.classList.remove('reveal'); }, 650);
+      setTimeout(function(){ en.target.classList.remove('reveal'); en.target.style.transitionDelay=''; }, 700);
     }
   });
 }, {threshold: 0.12}) : null;
 function revealEl(el){
   if(el.classList.contains('reveal')) return;
   el.classList.add('reveal');
-  if(revealObserver){ revealObserver.observe(el); } else { el.classList.add('in'); setTimeout(function(){ el.classList.remove('reveal'); }, 650); }
+  if(revealObserver){ revealObserver.observe(el); } else { el.classList.add('in'); setTimeout(function(){ el.classList.remove('reveal'); el.style.transitionDelay=''; }, 700); }
 }
 function render(){
   var q = document.getElementById('searchInput').value.trim().toLowerCase();
@@ -966,6 +985,7 @@ function render(){
     card.querySelector('.ph').addEventListener('click', function(e){ if(e.target.closest('.fav')) return; if(r.page){ location.href = r.page; } });
     if(r.page){ card.querySelector('.ph').style.cursor = 'pointer'; }
     grid.appendChild(card);
+    card.style.transitionDelay = (((shown-1)%3)*90)+'ms';
     revealEl(card);
   });
   var countEl = document.getElementById('count');
