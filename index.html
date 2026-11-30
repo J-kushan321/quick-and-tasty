@@ -288,7 +288,13 @@ html.js .reveal.in{opacity:1;transform:translateY(0)}
 .marquee{overflow:hidden;background:var(--accent);border-radius:999px;margin:6px 0 4px}
 .marquee-track{display:flex;width:max-content;animation:scrollx 28s linear infinite}
 .marquee-track span{color:#fff;font-weight:900;letter-spacing:.14em;font-size:.85rem;text-transform:uppercase;white-space:nowrap;padding:11px 0}
-@media (prefers-reduced-motion: reduce){body::before{animation:none}.hw-in,.hero-super .kicker,.hero-super .lede,.hero-super .btn-more,.hero-super .searchbox,.hero-super .quick-tags{animation:none}.marquee-track{animation:none}}
+.hero-banner{position:relative;max-width:980px;height:420px;margin:34px auto 0;border-radius:26px;overflow:hidden;box-shadow:var(--shadow);animation:heroFade .9s cubic-bezier(.2,.8,.25,1) 1.15s both}
+.hero-banner .hb{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.2s ease}
+.hero-banner .hb.active{opacity:1;animation:hbZoom 6s ease-out forwards}
+@keyframes hbZoom{from{transform:scale(1.1)}to{transform:scale(1)}}
+@media (max-width:700px){.hero-banner{height:260px;margin-top:22px}}
+
+@media (prefers-reduced-motion: reduce){body::before{animation:none}.hw-in,.hero-super .kicker,.hero-super .lede,.hero-super .btn-more,.hero-super .searchbox,.hero-super .quick-tags,.hero-banner{animation:none}.marquee-track,.hero-banner .hb.active{animation:none}}
 .topbar.scrolled{box-shadow:0 8px 24px rgba(0,0,0,.12)}
 </style>
 </head>
@@ -350,6 +356,14 @@ html.js .reveal.in{opacity:1;transform:translateY(0)}
           <button type="button" data-tag="christmas">🎄 Christmas Cookies</button>
         </div>
       </div>
+      <div class="hero-banner" id="heroBanner">
+        <img class="hb active" src="images/hero-banner-1.webp" alt="Fresh smoothie bowls, pancakes and avocado toast" />
+        <img class="hb" src="images/hero-banner-2.webp" alt="Roasted salmon, salad and bread on a rustic wooden table" />
+        <img class="hb" src="images/hero-banner-3.webp" alt="Pancakes, croissants, coffee and yoghurt bowls" />
+      </div>
+      <script>
+      (function(){var b=document.getElementById('heroBanner');if(!b)return;var imgs=b.querySelectorAll('.hb');var i=0;if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;setInterval(function(){imgs[i].classList.remove('active');i=(i+1)%imgs.length;imgs[i].classList.add('active');},5000);})();
+      </script>
     </section>
 
     <div class="marquee" aria-hidden="true"><div class="marquee-track"><span>EASY &#10022; QUICK &#10022; TASTY &#10022; 84 RECIPES &#10022; FRESH EVERY WEEK &#10022; EASY &#10022; QUICK &#10022; TASTY &#10022; 84 RECIPES &#10022; FRESH EVERY WEEK &#10022; EASY &#10022; QUICK &#10022; TASTY &#10022; 84 RECIPES &#10022; FRESH EVERY WEEK &#10022; </span><span>EASY &#10022; QUICK &#10022; TASTY &#10022; 84 RECIPES &#10022; FRESH EVERY WEEK &#10022; EASY &#10022; QUICK &#10022; TASTY &#10022; 84 RECIPES &#10022; FRESH EVERY WEEK &#10022; EASY &#10022; QUICK &#10022; TASTY &#10022; 84 RECIPES &#10022; FRESH EVERY WEEK &#10022; </span></div></div>
