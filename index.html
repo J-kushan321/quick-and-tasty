@@ -341,10 +341,10 @@ html.js .reveal.in{opacity:1;transform:translateY(0)}
     <div class="cats-grid" id="categories"><div class="cats" id="catTiles" role="group" aria-label="Browse by category" style="display:contents">
       <button class="cat-tile cat-card" type="button" data-cat="Dinner"><span class="ctext"><b>Dinner</b><span>One-pan &amp; weeknight favourites</span><span class="cstat">⏱ 18 Minutes · 🍽 4 Servings</span></span><img src="images/cat-dinner.webp" alt="Honey garlic salmon" /><span class="go">↗</span></button>
       <button class="cat-tile cat-card" type="button" data-cat="Desserts"><span class="ctext"><b>Desserts</b><span>Cookies, cakes &amp; no-bake treats</span><span class="cstat">⏱ 60 Minutes · 🍪 48 Cookies</span></span><img src="images/cat-desserts.webp" alt="Peanut butter blossom cookies" /><span class="go">↗</span></button>
-      <button class="cat-tile cat-card" type="button" data-cat="Breakfast"><span class="ctext"><b>Breakfast</b><span>Start the day deliciously</span><span class="cstat">12 Recipes</span></span><img src="images/pancakes.webp" alt="Fluffy buttermilk pancakes with maple syrup" /><span class="go">↗</span></button>
-      <button class="cat-tile cat-card" type="button" data-cat="Healthy"><span class="ctext"><b>Healthy</b><span>Fresh bowls &amp; salads</span><span class="cstat">12 Recipes</span></span><img src="images/buddha-bowl.webp" alt="Rainbow quinoa buddha bowl" /><span class="go">↗</span></button>
-      <button class="cat-tile cat-card" type="button" data-cat="Snacks"><span class="ctext"><b>Snacks</b><span>Quick bites &amp; finger foods</span><span class="cstat">12 Recipes</span></span><img src="images/potato-wedges.webp" alt="Crispy air fryer potato wedges" /><span class="go">↗</span></button>
-      <button class="cat-tile cat-card" type="button" data-cat="Drinks"><span class="ctext"><b>Drinks</b><span>Smoothies, coffee &amp; more</span><span class="cstat">12 Recipes</span></span><img src="images/mango-smoothie.webp" alt="Mango smoothie with mango cubes and mint" /><span class="go">↗</span></button>
+      <button class="cat-tile cat-card" type="button" data-cat="Breakfast"><span class="ctext"><b>Breakfast</b><span>Start the day deliciously</span><span class="cstat">14 Recipes</span></span><img src="images/pancakes.webp" alt="Fluffy buttermilk pancakes with maple syrup" /><span class="go">↗</span></button>
+      <button class="cat-tile cat-card" type="button" data-cat="Healthy"><span class="ctext"><b>Healthy</b><span>Fresh bowls &amp; salads</span><span class="cstat">14 Recipes</span></span><img src="images/buddha-bowl.webp" alt="Rainbow quinoa buddha bowl" /><span class="go">↗</span></button>
+      <button class="cat-tile cat-card" type="button" data-cat="Snacks"><span class="ctext"><b>Snacks</b><span>Quick bites &amp; finger foods</span><span class="cstat">14 Recipes</span></span><img src="images/potato-wedges.webp" alt="Crispy air fryer potato wedges" /><span class="go">↗</span></button>
+      <button class="cat-tile cat-card" type="button" data-cat="Drinks"><span class="ctext"><b>Drinks</b><span>Smoothies, coffee &amp; more</span><span class="cstat">14 Recipes</span></span><img src="images/mango-smoothie.webp" alt="Mango smoothie with mango cubes and mint" /><span class="go">↗</span></button>
     </div></div>
 
 
@@ -823,7 +823,67 @@ var RECIPES = [
   desc:"Apple cider simmered for hours with cinnamon, cloves and orange — the smell of Christmas, by the mug.",
   ings:[[2, "litres", "apple cider"], [2, "", "cinnamon sticks"], [6, "", "whole cloves"], [1, "", "orange"]],
   steps:["Pour in the cider.", "Add the spices.", "Slice in the orange.", "Slow cook for 2 hours.", "Ladle into mugs."],
-  tip:"Keep it on warm for a party — it holds for hours."}
+  tip:"Keep it on warm for a party — it holds for hours."},
+{id:"boursin-mac-and-cheese", rating:4.9, votes:33, page:"boursin-mac-and-cheese.html", pin:"pins/boursin-mac-and-cheese.jpg", title:"Boursin Mac and Cheese", cat:"Dinner", img:"images/boursin-mac-and-cheese-hero.webp", alt:"A bowl of creamy Boursin mac and cheese with chives on top", time:20, serves:4, level:"Easy", kcal:520,
+  desc:"Four ingredients, one pot, twenty minutes — creamy Boursin melted into elbow macaroni with extra cheddar.",
+  ings:[[300, "g", "elbow macaroni"], [1, "block", "Boursin cheese"], [1, "cup", "milk"], [1, "cup", "shredded cheddar"]],
+  steps:["Boil the macaroni.", "Warm the milk and Boursin.", "Stir in the cheddar.", "Fold in the pasta.", "Serve hot."],
+  tip:"Save a cup of pasta water — it loosens the sauce perfectly."},
+{id:"pizza-beans", rating:4.9, votes:31, page:"pizza-beans.html", pin:"pins/pizza-beans.jpg", title:"Pizza Beans", cat:"Dinner", img:"images/pizza-beans-hero.webp", alt:"A baking dish of pizza beans with melted mozzarella, pepperoni and basil", time:15, serves:4, level:"Easy", kcal:420,
+  desc:"Cannellini beans baked in marinara under a blanket of mozzarella and pepperoni — all the comfort of pizza in 15 minutes.",
+  ings:[[2, "cans", "cannellini beans"], [1.5, "cups", "marinara sauce"], [1, "cup", "shredded mozzarella"], [0.25, "cup", "mini pepperoni"]],
+  steps:["Simmer the beans in marinara.", "Top with mozzarella.", "Add the pepperoni.", "Bake until bubbly.", "Serve with bread."],
+  tip:"Let it rest 5 minutes so the sauce thickens."},
+{id:"christmas-fudge", rating:4.9, votes:34, page:"christmas-fudge.html", pin:"pins/christmas-fudge.jpg", title:"Viral TikTok Christmas Fudge", cat:"Desserts", img:"images/christmas-fudge-hero.webp", alt:"White chocolate Christmas fudge squares with red and green M&Ms on top", time:10, serves:36, level:"Easy", kcal:120,
+  desc:"Two ingredients, ten minutes, thirty-six squares — white chocolate fudge scattered with red and green M&Ms.",
+  ings:[[3, "cups", "white chocolate chips"], [1, "can", "sweetened condensed milk"], [1, "tsp", "vanilla extract"], [0.5, "cup", "holiday sprinkles"]],
+  steps:["Line the pan.", "Melt the chocolate and milk.", "Stir in vanilla and salt.", "Pour and scatter.", "Chill and cut."],
+  tip:"Chill for the full 2 hours — warm fudge will not cut cleanly."},
+{id:"chewy-gingerbread-cookies", rating:4.9, votes:32, page:"chewy-gingerbread-cookies.html", pin:"pins/chewy-gingerbread-cookies.jpg", title:"Chewy Gingerbread Cookies", cat:"Desserts", img:"images/chewy-gingerbread-cookies-hero.webp", alt:"Chewy gingerbread cookies with crackled sugar tops on a baking tray", time:30, serves:24, level:"Easy", kcal:150,
+  desc:"Soft, chewy gingerbread cookies with crisp edges and a crackled sugar top — the cookie everyone is decorating this December.",
+  ings:[[2.25, "cups", "plain flour"], [2, "tsp", "ground ginger"], [0.75, "cup", "butter"], [0.25, "cup", "molasses"]],
+  steps:["Whisk the dry ingredients.", "Cream the butter and sugar.", "Mix and roll the dough.", "Bake until crackled.", "Cool on the tray."],
+  tip:"Use fresh spices — old ginger tastes flat."},
+{id:"eggnog-french-toast-casserole", rating:4.9, votes:30, page:"eggnog-french-toast-casserole.html", pin:"pins/eggnog-french-toast-casserole.jpg", title:"Eggnog French Toast Casserole", cat:"Breakfast", img:"images/eggnog-french-toast-casserole-hero.webp", alt:"A baked eggnog French toast casserole with golden crumble in a dish", time:55, serves:8, level:"Easy", kcal:380,
+  desc:"Brioche cubes soaked in spiced eggnog custard, baked under a brown sugar and pecan crumble — Christmas morning, made the night before.",
+  ings:[[1, "loaf", "brioche"], [2, "cups", "eggnog"], [4, "", "eggs"], [0.5, "cup", "chopped pecans"]],
+  steps:["Cube the brioche.", "Whisk the eggnog custard.", "Soak the bread.", "Add the crumble.", "Bake until golden."],
+  tip:"Overnight in the fridge gives the best texture."},
+{id:"japanese-souffle-pancakes", rating:4.9, votes:35, page:"japanese-souffle-pancakes.html", pin:"pins/japanese-souffle-pancakes.jpg", title:"Fluffy Japanese Souffle Pancakes", cat:"Breakfast", img:"images/japanese-souffle-pancakes-hero.webp", alt:"Tall golden Japanese souffle pancakes stacked with berries and maple syrup", time:30, serves:2, level:"Easy", kcal:320,
+  desc:"Impossibly tall, golden pancakes that wobble when you shake the plate — whipped egg whites, a little patience, and a lid.",
+  ings:[[2, "", "eggs"], [3, "tbsp", "milk"], [0.25, "cup", "plain flour"], [3, "tbsp", "sugar"]],
+  steps:["Whisk the yolk batter.", "Whip the egg whites.", "Fold gently.", "Cook low under a lid.", "Serve straight away."],
+  tip:"Serve straight away — they sink as they sit."},
+{id:"marry-me-melting-cabbage", rating:4.8, votes:29, page:"marry-me-melting-cabbage.html", pin:"pins/marry-me-melting-cabbage.jpg", title:"Marry Me Melting Cabbage", cat:"Healthy", img:"images/marry-me-melting-cabbage-hero.webp", alt:"Golden cabbage wedges baked in creamy parmesan sun-dried tomato sauce", time:35, serves:4, level:"Easy", kcal:220,
+  desc:"Seared cabbage wedges baked in a creamy parmesan sun-dried tomato sauce — the viral TikTok cabbage that melts in your mouth.",
+  ings:[[1, "", "green cabbage"], [1, "cup", "double cream"], [0.5, "cup", "grated parmesan"], [0.25, "cup", "sun-dried tomatoes"]],
+  steps:["Sear the cabbage wedges.", "Whisk the creamy sauce.", "Pour and bake.", "Uncover to finish.", "Serve warm."],
+  tip:"Sear until properly golden — pale wedges taste boiled."},
+{id:"cabbage-apple-date-salad", rating:4.8, votes:27, page:"cabbage-apple-date-salad.html", pin:"pins/cabbage-apple-date-salad.jpg", title:"Cabbage, Apple and Date Salad", cat:"Healthy", img:"images/cabbage-apple-date-salad-hero.webp", alt:"A bowl of crunchy cabbage apple and date salad with lemon tahini dressing", time:15, serves:4, level:"Easy", kcal:180,
+  desc:"Crunchy cabbage, sweet apple and sticky dates in a lemon tahini dressing — a fresh, crunchy salad that keeps for days.",
+  ings:[[0.25, "", "green cabbage"], [1, "", "crisp apple"], [8, "", "dates"], [3, "tbsp", "tahini"]],
+  steps:["Shred the cabbage and apple.", "Whisk the lemon tahini.", "Dress the salad.", "Season and rest.", "Serve with spring onions."],
+  tip:"It keeps for 3 days in the fridge."},
+{id:"cheesy-pull-apart-christmas-tree-bread", rating:4.9, votes:33, page:"cheesy-pull-apart-christmas-tree-bread.html", pin:"pins/cheesy-pull-apart-christmas-tree-bread.jpg", title:"Cheesy Pull-Apart Christmas Tree Bread", cat:"Snacks", img:"images/cheesy-pull-apart-christmas-tree-bread-hero.webp", alt:"Golden pull-apart Christmas tree bread with melted cheese and marinara", time:40, serves:8, level:"Easy", kcal:280,
+  desc:"Pizza dough balls stuffed with mozzarella, arranged as a Christmas tree and brushed with garlic butter — pull it apart and share.",
+  ings:[[1, "lb", "pizza dough"], [8, "oz", "mozzarella"], [3, "tbsp", "butter"], [2, "tbsp", "grated parmesan"]],
+  steps:["Divide the dough.", "Stuff with mozzarella.", "Shape the tree.", "Brush with garlic butter.", "Bake until golden."],
+  tip:"Serve warm — the cheese stretch is the whole point."},
+{id:"cranberry-jalapeno-cream-cheese-dip", rating:4.8, votes:28, page:"cranberry-jalapeno-cream-cheese-dip.html", pin:"pins/cranberry-jalapeno-cream-cheese-dip.jpg", title:"Cranberry Jalapeño Cream Cheese Dip", cat:"Snacks", img:"images/cranberry-jalapeno-cream-cheese-dip-hero.webp", alt:"Cranberry jalapeño relish over whipped cream cheese with crackers", time:15, serves:8, level:"Easy", kcal:160,
+  desc:"Whipped cream cheese topped with a bright cranberry jalapeño relish — sweet, spicy and ready in 15 minutes, no cooking at all.",
+  ings:[[2, "cups", "fresh cranberries"], [1, "", "jalapeño"], [0.25, "cup", "sugar"], [225, "g", "cream cheese"]],
+  steps:["Pulse the relish.", "Rest the relish.", "Whip the cream cheese.", "Spoon over the relish.", "Serve with crackers."],
+  tip:"Drain any liquid from the relish before spooning it on."},
+{id:"pistachio-cold-foam-latte", rating:4.9, votes:31, page:"pistachio-cold-foam-latte.html", pin:"pins/pistachio-cold-foam-latte.jpg", title:"Pistachio Cold Foam Latte", cat:"Drinks", img:"images/pistachio-cold-foam-latte-hero.webp", alt:"A tall glass of pistachio cold foam latte with pale-green foam and chopped pistachios", time:10, serves:1, level:"Easy", kcal:180,
+  desc:"Cold brew under a cloud of pale-green pistachio foam — the café drink you can make at home in ten minutes.",
+  ings:[[1, "shot", "espresso"], [0.75, "cup", "cold milk"], [1, "tbsp", "pistachio cream"], [1, "tsp", "sugar"]],
+  steps:["Brew the coffee.", "Fill the glass.", "Whip the pistachio foam.", "Spoon on the foam.", "Serve with pistachios."],
+  tip:"Froth the foam just before serving — it melts fast."},
+{id:"thick-italian-hot-chocolate", rating:4.9, votes:30, page:"thick-italian-hot-chocolate.html", pin:"pins/thick-italian-hot-chocolate.jpg", title:"Thick Italian Hot Chocolate", cat:"Drinks", img:"images/thick-italian-hot-chocolate-hero.webp", alt:"Thick Italian hot chocolate in small cups topped with whipped cream and cocoa", time:10, serves:2, level:"Easy", kcal:260,
+  desc:"Cioccolata calda — dark chocolate melted thick with milk and a spoonful of cornstarch, topped with whipped cream. A spoon stands up in it.",
+  ings:[[100, "g", "dark chocolate"], [2, "cups", "whole milk"], [1, "tbsp", "cornstarch"], [1, "tbsp", "sugar"]],
+  steps:["Warm the milk.", "Melt the chocolate.", "Thicken with cornstarch.", "Sweeten and flavour.", "Serve with cream."],
+  tip:"Serve in small cups — it is rich."}
 ];
 
 var grid = document.getElementById('grid');
