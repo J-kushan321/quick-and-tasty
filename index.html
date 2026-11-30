@@ -22,8 +22,8 @@
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{margin:0;background:var(--bg);color:var(--ink);font-family:"DM Sans",system-ui,sans-serif;line-height:1.55}
-  body::before{content:"";position:fixed;inset:0;z-index:-1;background-image:url("images/full-bg.webp");background-size:cover;background-position:center;transform:scale(1.02);animation:kenburns 24s ease-in-out infinite alternate}
-  body::after{content:"";position:fixed;inset:0;z-index:-1;background:rgba(255,248,231,.50)}
+  body::before{display:none}
+  body::after{content:"";position:fixed;inset:0;z-index:-1;background:#F7F7F2}
   img{max-width:100%;display:block}
   a{color:var(--accent)}
   button,[role="button"],select,summary,input:not([type="checkbox"]){min-height:2.25rem}
@@ -275,7 +275,6 @@ html.js .reveal.in{opacity:1;transform:translateY(0)}
 @media (prefers-reduced-motion: reduce){html.js .reveal{opacity:1;transform:none;transition:none}}
 
 /* ---- Smooth animation layer (demo-style) ---- */
-@keyframes kenburns{from{transform:scale(1.02)}to{transform:scale(1.12)}}
 @keyframes wordUp{from{transform:translateY(110%)}to{transform:translateY(0)}}
 @keyframes heroFade{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
 @keyframes scrollx{from{transform:translateX(0)}to{transform:translateX(-50%)}}
