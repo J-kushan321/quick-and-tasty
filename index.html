@@ -361,10 +361,10 @@ html.js .reveal.in{opacity:1;transform:translateY(0)}
     <div class="cats-grid" id="categories"><div class="cats" id="catTiles" role="group" aria-label="Browse by category" style="display:contents">
       <button class="cat-tile cat-card" type="button" data-cat="Dinner"><span class="ctext"><b>Dinner</b><span>One-pan &amp; weeknight favourites</span><span class="cstat">⏱ 18 Minutes · 🍽 4 Servings</span></span><img src="images/cat-dinner.webp" alt="Honey garlic salmon" /><span class="go">↗</span></button>
       <button class="cat-tile cat-card" type="button" data-cat="Desserts"><span class="ctext"><b>Desserts</b><span>Cookies, cakes &amp; no-bake treats</span><span class="cstat">⏱ 60 Minutes · 🍪 48 Cookies</span></span><img src="images/cat-desserts.webp" alt="Peanut butter blossom cookies" /><span class="go">↗</span></button>
-      <button class="cat-tile cat-card" type="button" data-cat="Breakfast"><span class="ctext"><b>Breakfast</b><span>Start the day deliciously</span><span class="cstat">14 Recipes</span></span><img src="images/pancakes.webp" alt="Fluffy buttermilk pancakes with maple syrup" /><span class="go">↗</span></button>
-      <button class="cat-tile cat-card" type="button" data-cat="Healthy"><span class="ctext"><b>Healthy</b><span>Fresh bowls &amp; salads</span><span class="cstat">14 Recipes</span></span><img src="images/buddha-bowl.webp" alt="Rainbow quinoa buddha bowl" /><span class="go">↗</span></button>
-      <button class="cat-tile cat-card" type="button" data-cat="Snacks"><span class="ctext"><b>Snacks</b><span>Quick bites &amp; finger foods</span><span class="cstat">14 Recipes</span></span><img src="images/potato-wedges.webp" alt="Crispy air fryer potato wedges" /><span class="go">↗</span></button>
-      <button class="cat-tile cat-card" type="button" data-cat="Drinks"><span class="ctext"><b>Drinks</b><span>Smoothies, coffee &amp; more</span><span class="cstat">14 Recipes</span></span><img src="images/mango-smoothie.webp" alt="Mango smoothie with mango cubes and mint" /><span class="go">↗</span></button>
+      <button class="cat-tile cat-card" type="button" data-cat="Breakfast"><span class="ctext"><b>Breakfast</b><span>Start the day deliciously</span><span class="cstat">16 Recipes</span></span><img src="images/pancakes.webp" alt="Fluffy buttermilk pancakes with maple syrup" /><span class="go">↗</span></button>
+      <button class="cat-tile cat-card" type="button" data-cat="Healthy"><span class="ctext"><b>Healthy</b><span>Fresh bowls &amp; salads</span><span class="cstat">16 Recipes</span></span><img src="images/buddha-bowl.webp" alt="Rainbow quinoa buddha bowl" /><span class="go">↗</span></button>
+      <button class="cat-tile cat-card" type="button" data-cat="Snacks"><span class="ctext"><b>Snacks</b><span>Quick bites &amp; finger foods</span><span class="cstat">16 Recipes</span></span><img src="images/potato-wedges.webp" alt="Crispy air fryer potato wedges" /><span class="go">↗</span></button>
+      <button class="cat-tile cat-card" type="button" data-cat="Drinks"><span class="ctext"><b>Drinks</b><span>Smoothies, coffee &amp; more</span><span class="cstat">16 Recipes</span></span><img src="images/mango-smoothie.webp" alt="Mango smoothie with mango cubes and mint" /><span class="go">↗</span></button>
     </div></div>
 
 
@@ -903,7 +903,67 @@ var RECIPES = [
   desc:"Cioccolata calda — dark chocolate melted thick with milk and a spoonful of cornstarch, topped with whipped cream. A spoon stands up in it.",
   ings:[[100, "g", "dark chocolate"], [2, "cups", "whole milk"], [1, "tbsp", "cornstarch"], [1, "tbsp", "sugar"]],
   steps:["Warm the milk.", "Melt the chocolate.", "Thicken with cornstarch.", "Sweeten and flavour.", "Serve with cream."],
-  tip:"Serve in small cups — it is rich."}
+  tip:"Serve in small cups — it is rich."},
+{id:"marry-me-chicken-pasta", rating:4.9, votes:33, page:"marry-me-chicken-pasta.html", pin:"pins/marry-me-chicken-pasta.jpg", title:"Marry Me Chicken Pasta", cat:"Dinner", img:"images/marry-me-chicken-pasta-hero.webp", alt:"A pan of creamy marry me chicken pasta with sun-dried tomatoes and basil", time:30, serves:4, level:"Easy", kcal:520,
+  desc:"Chicken and pasta in a creamy sun-dried tomato parmesan sauce — the TikTok pasta so good it is supposedly proposal-worthy.",
+  ings:[[300, "g", "penne pasta"], [500, "g", "chicken breast"], [1, "cup", "double cream"], [0.5, "cup", "grated parmesan"]],
+  steps:["Cook the pasta.", "Sear the chicken.", "Build the sauce.", "Return the chicken.", "Toss with the pasta."],
+  tip:"Save pasta water — it is the secret to a silky sauce."},
+{id:"one-pan-creamy-tuscan-salmon", rating:4.9, votes:31, page:"one-pan-creamy-tuscan-salmon.html", pin:"pins/one-pan-creamy-tuscan-salmon.jpg", title:"One-Pan Creamy Tuscan Salmon", cat:"Dinner", img:"images/one-pan-creamy-tuscan-salmon-hero.webp", alt:"Seared salmon fillets in a creamy Tuscan sauce with spinach and sun-dried tomatoes", time:25, serves:4, level:"Easy", kcal:480,
+  desc:"Salmon fillets in a creamy garlic, spinach and sun-dried tomato sauce — one pan, twenty-five minutes, restaurant flavour.",
+  ings:[[4, "", "salmon fillets"], [1, "cup", "double cream"], [0.5, "cup", "grated parmesan"], [2, "cups", "baby spinach"]],
+  steps:["Season the salmon.", "Sear until golden.", "Soften the garlic.", "Build the creamy sauce.", "Wilt the spinach and serve."],
+  tip:"Squeeze lemon over at the end — it lifts the whole dish."},
+{id:"dubai-chocolate-brownies", rating:4.9, votes:34, page:"dubai-chocolate-brownies.html", pin:"pins/dubai-chocolate-brownies.jpg", title:"Dubai Chocolate Brownies", cat:"Desserts", img:"images/dubai-chocolate-brownies-hero.webp", alt:"Fudgy Dubai chocolate brownies with pistachio knafeh filling and a glossy chocolate top", time:45, serves:12, level:"Easy", kcal:380,
+  desc:"Fudgy chocolate brownies layered with crispy pistachio knafeh filling — the viral Dubai chocolate bar, baked into a brownie.",
+  ings:[[200, "g", "dark chocolate"], [1, "cup", "pistachio cream"], [1, "cup", "kataifi pastry"], [3, "", "eggs"]],
+  steps:["Toast the kataifi.", "Melt the chocolate and butter.", "Mix the brownie batter.", "Layer the pistachio filling.", "Bake and top."],
+  tip:"Use a hot knife to cut clean squares."},
+{id:"christmas-tree-cinnamon-rolls", rating:4.9, votes:30, page:"christmas-tree-cinnamon-rolls.html", pin:"pins/christmas-tree-cinnamon-rolls.jpg", title:"Christmas Tree Cinnamon Rolls", cat:"Desserts", img:"images/christmas-tree-cinnamon-rolls-hero.webp", alt:"Christmas tree cinnamon rolls drizzled with white icing and sprinkles", time:50, serves:8, level:"Easy", kcal:320,
+  desc:"Soft cinnamon rolls arranged as a Christmas tree, baked golden and drizzled with icing — the festive breakfast everyone photographs.",
+  ings:[[2, "cups", "plain flour"], [0.5, "cup", "brown sugar"], [2, "tsp", "cinnamon"], [0.5, "cup", "icing sugar"]],
+  steps:["Make the dough.", "Roll and fill.", "Cut and shape the tree.", "Prove and bake.", "Ice and decorate."],
+  tip:"Ice while warm — the icing melts into the swirls."},
+{id:"baked-feta-eggs", rating:4.9, votes:32, page:"baked-feta-eggs.html", pin:"pins/baked-feta-eggs.jpg", title:"Baked Feta Eggs", cat:"Breakfast", img:"images/baked-feta-eggs-hero.webp", alt:"Baked feta eggs in tomato sauce with basil and crusty bread", time:20, serves:2, level:"Easy", kcal:280,
+  desc:"Eggs baked in a tomato and feta sauce until the yolks are just set — the viral TikTok breakfast, one dish, twenty minutes.",
+  ings:[[200, "g", "feta cheese"], [1, "can", "chopped tomatoes"], [4, "", "eggs"], [2, "tbsp", "olive oil"]],
+  steps:["Build the tomato base.", "Nestle in the feta.", "Bake until soft.", "Crack in the eggs.", "Serve with bread."],
+  tip:"Watch the eggs — the yolks set fast."},
+{id:"cinnamon-roll-pancakes", rating:4.9, votes:35, page:"cinnamon-roll-pancakes.html", pin:"pins/cinnamon-roll-pancakes.jpg", title:"Cinnamon Roll Pancakes", cat:"Breakfast", img:"images/cinnamon-roll-pancakes-hero.webp", alt:"A stack of cinnamon roll pancakes swirled with cinnamon and drizzled with icing", time:25, serves:4, level:"Easy", kcal:350,
+  desc:"Fluffy pancakes swirled with cinnamon sugar and drizzled with cream cheese icing — a cinnamon roll and a pancake in one stack.",
+  ings:[[1.5, "cups", "plain flour"], [1, "cup", "milk"], [0.25, "cup", "brown sugar"], [100, "g", "cream cheese"]],
+  steps:["Whisk the batter.", "Mix the swirl.", "Cook and swirl.", "Flip carefully.", "Ice and serve."],
+  tip:"Serve straight away — they are best warm."},
+{id:"viral-cucumber-salad", rating:4.8, votes:28, page:"viral-cucumber-salad.html", pin:"pins/viral-cucumber-salad.jpg", title:"Viral Cucumber Salad", cat:"Healthy", img:"images/viral-cucumber-salad-hero.webp", alt:"A bowl of viral cucumber salad with sesame seeds and spring onions", time:10, serves:2, level:"Easy", kcal:150,
+  desc:"Crunchy cucumber ribbons in a spicy, garlicky sesame dressing — Logan's viral salad, shaken in a jar in ten minutes.",
+  ings:[[2, "", "large cucumbers"], [2, "tbsp", "soy sauce"], [1, "tbsp", "sesame oil"], [1, "tbsp", "sesame seeds"]],
+  steps:["Slice the cucumbers.", "Salt and drain.", "Shake the dressing.", "Toss it all together.", "Serve with sesame."],
+  tip:"Chill it for 10 minutes — it tastes even better cold."},
+{id:"cottage-cheese-flatbread", rating:4.9, votes:30, page:"cottage-cheese-flatbread.html", pin:"pins/cottage-cheese-flatbread.jpg", title:"Cottage Cheese Flatbread", cat:"Healthy", img:"images/cottage-cheese-flatbread-hero.webp", alt:"A golden cottage cheese flatbread rolled with chicken and salad", time:25, serves:4, level:"Easy", kcal:220,
+  desc:"A high-protein flatbread made from cottage cheese and eggs — the viral two-ingredient wrap, baked golden and rolled with anything.",
+  ings:[[1, "cup", "cottage cheese"], [2, "", "eggs"], [0.5, "tsp", "garlic powder"], [0.5, "tsp", "Italian seasoning"]],
+  steps:["Blend the batter.", "Spread it thin.", "Bake until golden.", "Cool and peel.", "Fill and roll."],
+  tip:"Cool before peeling — hot flatbread tears."},
+{id:"hot-honey-halloumi-bites", rating:4.9, votes:33, page:"hot-honey-halloumi-bites.html", pin:"pins/hot-honey-halloumi-bites.jpg", title:"Hot Honey Halloumi Bites", cat:"Snacks", img:"images/hot-honey-halloumi-bites-hero.webp", alt:"Golden halloumi bites drizzled with hot honey, lemon and thyme", time:15, serves:4, level:"Easy", kcal:260,
+  desc:"Crispy golden halloumi cubes drizzled with hot honey — salty, sweet, spicy, and gone in fifteen minutes.",
+  ings:[[250, "g", "halloumi"], [2, "tbsp", "plain flour"], [2, "tbsp", "honey"], [1, "tsp", "chilli flakes"]],
+  steps:["Cube and coat the halloumi.", "Fry until golden.", "Warm the hot honey.", "Drizzle and toss.", "Serve with lemon."],
+  tip:"Serve straight away — halloumi firms up as it cools."},
+{id:"air-fryer-pickle-chips", rating:4.8, votes:29, page:"air-fryer-pickle-chips.html", pin:"pins/air-fryer-pickle-chips.jpg", title:"Air Fryer Pickle Chips", cat:"Snacks", img:"images/air-fryer-pickle-chips-hero.webp", alt:"Golden air fryer pickle chips with ranch dressing for dipping", time:20, serves:4, level:"Easy", kcal:180,
+  desc:"Crunchy panko-coated pickle chips from the air fryer — the viral snack, golden and tangy, with ranch for dipping.",
+  ings:[[1, "cup", "dill pickle chips"], [1, "cup", "panko breadcrumbs"], [1, "", "egg"], [0.5, "cup", "plain flour"]],
+  steps:["Pat the pickles dry.", "Set up the coating station.", "Coat each chip.", "Air fry until golden.", "Serve with ranch."],
+  tip:"Serve straight away — they soften as they sit."},
+{id:"brown-sugar-shaken-espresso", rating:4.9, votes:31, page:"brown-sugar-shaken-espresso.html", pin:"pins/brown-sugar-shaken-espresso.jpg", title:"Brown Sugar Shaken Espresso", cat:"Drinks", img:"images/brown-sugar-shaken-espresso-hero.webp", alt:"A tall glass of brown sugar shaken espresso layered with oat milk", time:5, serves:1, level:"Easy", kcal:120,
+  desc:"Espresso shaken with brown sugar and cinnamon over ice, topped with oat milk — the Starbucks dupe, made at home in five minutes.",
+  ings:[[2, "shots", "espresso"], [1, "tbsp", "brown sugar"], [0.5, "tsp", "cinnamon"], [0.5, "cup", "cold oat milk"]],
+  steps:["Brew the espresso.", "Add sugar and cinnamon.", "Shake over ice.", "Pour into a glass.", "Top with oat milk."],
+  tip:"Drink it straight away — the froth fades fast."},
+{id:"hot-cocoa-bombs", rating:4.9, votes:32, page:"hot-cocoa-bombs.html", pin:"pins/hot-cocoa-bombs.jpg", title:"Hot Cocoa Bombs", cat:"Drinks", img:"images/hot-cocoa-bombs-hero.webp", alt:"Hot cocoa bombs with chocolate drizzle and sprinkles beside a mug of hot milk", time:20, serves:6, level:"Easy", kcal:200,
+  desc:"Chocolate shells filled with cocoa and marshmallows that melt open in hot milk — the viral Christmas drink, a show in a mug.",
+  ings:[[200, "g", "chocolate"], [6, "tbsp", "hot cocoa mix"], [0.5, "cup", "mini marshmallows"], [1, "cup", "hot milk"]],
+  steps:["Melt the chocolate.", "Coat the moulds.", "Add a second coat.", "Fill the halves.", "Seal and decorate."],
+  tip:"Store them in the fridge — they melt fast at room temperature."}
 ];
 
 var grid = document.getElementById('grid');
