@@ -1,98 +1,785 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Roasted Brussels Sprouts with Pomegranate & Walnuts — Quick &amp; Tasty</title>
-<meta name="description" content="Crispy roasted Brussels sprouts with jewel-red pomegranate, toasted walnuts and a honey drizzle — the Christmas side that steals the show." />
-<meta name="p:domain_verify" content="9f3fcfaa1757df996eee567480ca74e5" />
-<link rel="icon" type="image/png" href="favicon.png" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700;9..40,900&display=swap" rel="stylesheet" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Roasted Brussels Sprouts with Pomegranate &amp; Walnuts — Quick &amp; Tasty</title>
+<meta name="description" content="Crispy roasted Brussels sprouts with jewel-red pomegranate, toasted walnuts and a honey drizzle — the Christmas side that steals the show.">
+<meta name="p:domain_verify" content="9f3fcfaa1757df996eee567480ca74e5">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,500;1,6..72,600&family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#FFF8E7;--ink:#111111;--accent:#2FA84F;--green:#2FA84F;--gold:#E8A100;--line:#EDEDE6;--soft:#E6F4EA}
+
+:root{
+  --ink:#1C2A1F;--deep:#1F4630;--deep-2:#163322;--green:#B2EDB2;--green-mid:#7FC97F;
+  --section:#FFF6E0;--section-2:#FFFDF6;--line:#E7DFC8;--muted:#68736A;--star:#E9B400;
+  --pin:#B4232E;--amazon:#FF9900;--paper:#fff;
+}
+body[data-variant="green"]{--section:#E9F7E9;--section-2:#F7FCF7;--line:#D8E8D8}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.6}
-body::before{content:"";position:fixed;inset:0;z-index:-1;background-image:url("images/full-bg.webp");background-size:cover;background-position:center;transform:scale(1.02)}
-body::after{content:"";position:fixed;inset:0;z-index:-1;background:rgba(255,248,231,.70)}
-a{color:var(--accent)}
-.wrap{max-width:860px;margin:0 auto;padding:0 20px 60px}
-header{position:sticky;top:0;z-index:40;background:#fff;border-bottom:1px solid var(--line)}
-.topbar-in{display:flex;align-items:center;gap:18px;padding:12px 0}
-.brand{font-family:"DM Serif Display",serif;font-size:1.3rem;color:var(--ink);text-decoration:none;white-space:nowrap}.brand{display:inline-flex;align-items:center;gap:9px}.brand-logo{width:34px;height:34px;border-radius:9px;flex:none}
-.brand span{color:var(--accent)}
-.nav{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}
-.nav a{font-family:"DM Sans",system-ui,sans-serif;color:var(--ink);text-decoration:none;font-weight:700;font-size:.95rem;padding:9px 12px;border-radius:999px}
-.nav a:hover{background:var(--soft)}
-.saved-pill{font-family:"DM Sans",system-ui,sans-serif;background:var(--pink-soft);color:var(--pink);border-radius:999px;padding:9px 16px;font-weight:800;font-size:.92rem;text-decoration:none;white-space:nowrap}
-@media(max-width:640px){.nav a{padding:9px 8px;font-size:.88rem}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Archivo",system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+button{font:inherit;cursor:pointer}
+a{color:var(--deep)}
+:focus-visible{outline:3px solid var(--green-mid);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+h1,h2,h3,.serif{font-family:"Newsreader",Georgia,serif;font-weight:600;line-height:1.05;margin:0;letter-spacing:-.01em}
+.ic{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;vertical-align:-3px}
+.ic.sm{width:15px;height:15px}.ic.lg{width:24px;height:24px}
+.sprite{position:absolute;width:0;height:0;overflow:hidden}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* ---- masthead: centred wordmark, ruled nav (magazine pattern) ---- */
+.masthead{border-bottom:1px solid var(--ink)}
+.mast-top{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px;padding:26px 0 20px}
+.mast-meta{font-size:.82rem;font-weight:600;color:var(--muted);line-height:1.45}
+.mast-meta b{color:var(--ink)}
+.wordmark{text-align:center;text-decoration:none;color:var(--ink)}
+.wordmark .name{font-family:"Newsreader",Georgia,serif;font-size:clamp(2.3rem,5.4vw,3.7rem);font-weight:700;line-height:1;letter-spacing:-.02em}
+.wordmark .name em{font-style:italic;font-weight:500;color:var(--deep)}
+.wordmark .tag{display:block;margin-top:7px;font-size:.78rem;font-weight:700;letter-spacing:.32em;text-transform:uppercase;color:var(--muted)}
+.mast-actions{display:flex;gap:10px;align-items:center;justify-content:flex-end}
+.icon-btn{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;display:grid;place-items:center;color:var(--ink)}
+.icon-btn:hover{border-color:var(--deep)}
+.saved-btn{border:1px solid var(--ink);background:#fff;border-radius:999px;padding:10px 18px;font-weight:700;display:inline-flex;gap:7px;align-items:center;min-height:44px}
+.saved-btn:hover{background:var(--section)}
+.saved-btn .ic{color:var(--pin)}
+.mast-nav{border-top:1px solid var(--line);display:flex;justify-content:center;gap:8px;flex-wrap:wrap}
+.mast-nav a{color:var(--ink);text-decoration:none;font-weight:700;font-size:.95rem;padding:13px 20px;display:inline-flex;gap:7px;align-items:center;border-bottom:3px solid transparent}
+.mast-nav a:hover{border-bottom-color:var(--green-mid);color:var(--deep)}
+
+/* ---- hero: editorial cover ---- */
+.hero{padding:52px 0 0}
+.hero-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:center}
+.hero-grid>*{min-width:0}
+.kicker{font-size:.8rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--deep);display:flex;align-items:center;gap:12px}
+.kicker::after{content:"";height:1px;background:var(--line);flex:1}
+.hero h1{font-size:clamp(3rem,6.2vw,5.1rem);margin:22px 0 20px}
+.hero h1 em{font-style:italic;font-weight:500;color:var(--deep)}
+.hero .lede{font-size:1.16rem;color:var(--muted);max-width:30rem;margin:0 0 30px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:1px solid var(--deep);border-radius:4px;
+  font-weight:700;text-decoration:none;padding:15px 30px;min-height:52px;background:var(--deep);color:#fff;transition:background .2s}
+.btn:hover{background:var(--deep-2)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.ghost:hover{background:var(--section)}
+.btn.pin{background:var(--pin);border-color:var(--pin)}
+.btn.amazon{background:var(--amazon);border-color:var(--amazon);color:#141414}
+.btn.amazon:hover{background:#F08C00}
+.hero-search{display:flex;align-items:center;gap:10px;border-bottom:2px solid var(--ink);margin-top:38px;padding-bottom:10px;max-width:32rem}
+.hero-search .ic{color:var(--deep)}
+.hero-search input{flex:1 1 0;width:0;min-width:0;border:0;outline:0;font:inherit;font-size:1.05rem;background:transparent;color:var(--ink)}
+.hero-search button{border:0;background:none;font-weight:800;color:var(--deep);padding:8px 4px;min-height:40px}
+.quick{display:flex;gap:8px 20px;flex-wrap:wrap;margin-top:16px;font-size:.93rem}
+.quick span{color:var(--muted);font-weight:600}
+.quick button{border:0;background:none;padding:4px 0;font-weight:700;color:var(--ink);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--green-mid);min-height:36px}
+.quick button:hover{color:var(--deep)}
+.cover{position:relative}
+.cover img{width:100%;aspect-ratio:4/3.55;object-fit:cover;border-radius:6px}
+.cover-card{position:absolute;left:22px;bottom:22px;right:22px;max-width:430px;background:#fff;border-radius:6px;padding:20px 22px;
+  box-shadow:0 18px 44px rgba(20,40,25,.20);text-align:left;border:0;width:calc(100% - 44px)}
+.cover-card .cat{font-size:.74rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--deep)}
+.cover-card h2{font-size:1.85rem;margin:6px 0 8px}
+.cover-card p{margin:0;color:var(--muted);font-size:.96rem}
+.cover-card .meta-line{margin-top:12px;font-weight:700;font-size:.92rem;display:flex;gap:16px;flex-wrap:wrap}
+.stars{color:var(--star);letter-spacing:2px}
+
+/* trending numbered strip */
+.trending{margin-top:56px;border-top:2px solid var(--ink);border-bottom:1px solid var(--line);padding:26px 0 30px}
+.trending h2{font-size:1.15rem;font-family:"Archivo",sans-serif;font-weight:800;letter-spacing:.14em;text-transform:uppercase;margin-bottom:20px}
+.trend-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}
+.trend{display:flex;gap:14px;text-align:left;background:none;border:0;padding:0;color:var(--ink);align-items:flex-start}
+.trend .no{font-family:"Newsreader",serif;font-style:italic;font-size:2.1rem;line-height:1;color:var(--green-mid)}
+.trend h3{font-size:1.28rem;margin-bottom:4px}
+.trend p{margin:0;color:var(--muted);font-size:.9rem;font-weight:600}
+.trend:hover h3{color:var(--deep);text-decoration:underline;text-underline-offset:4px}
+
+/* ---- sections ---- */
+section.block{padding:72px 0 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;border-bottom:2px solid var(--ink);padding-bottom:18px;margin-bottom:36px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(2.1rem,4vw,3.1rem)}
+.sec-head h2 em{font-style:italic;font-weight:500;color:var(--deep)}
+.sec-head p{color:var(--muted);margin:0;max-width:26rem;font-size:1rem}
+
+/* categories: circular index */
+.cat-row{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:26px}
+.cat{background:none;border:0;padding:0;text-align:center;color:var(--ink)}
+.cat img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:50%;transition:transform .25s}
+.cat:hover img{transform:scale(1.035)}
+.cat h3{font-size:1.32rem;margin:16px 0 2px}
+.cat p{margin:0;color:var(--muted);font-size:.88rem;font-weight:600}
+.cat:hover h3{color:var(--deep);text-decoration:underline;text-underline-offset:4px}
+
+.ad-slot{margin:56px 0 0;border:1px dashed var(--line);border-radius:6px;padding:30px 20px;text-align:center;color:var(--muted);background:var(--section-2)}
+.ad-slot b{letter-spacing:.3em;font-size:.74rem}
+.ad-slot p{margin:8px 0 0;font-size:.92rem}
+
+/* recipe index: borderless editorial cards */
+.filters{display:flex;gap:4px;flex-wrap:wrap;border-bottom:1px solid var(--line);margin-bottom:14px}
+.filters button{border:0;background:none;padding:12px 16px;font-weight:700;color:var(--muted);border-bottom:3px solid transparent;margin-bottom:-1px;min-height:46px}
+.filters button:hover{color:var(--ink)}
+.filters button[aria-pressed="true"]{color:var(--deep);border-bottom-color:var(--deep)}
+.showing{color:var(--muted);font-size:.94rem;margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px 34px}
+.card{display:flex;flex-direction:column}
+.card .thumb{position:relative}
+.card .thumb img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px}
+.heart{position:absolute;top:12px;right:12px;width:42px;height:42px;border-radius:50%;border:0;background:rgba(255,255,255,.95);color:#8a938a;display:grid;place-items:center}
+.heart .ic{width:20px;height:20px}
+.heart[aria-pressed="true"]{color:#D81E4E}
+.heart[aria-pressed="true"] .ic{fill:#D81E4E;stroke:#D81E4E}
+.card .cat-label{margin-top:18px;font-size:.74rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--deep)}
+.card h3{font-size:1.62rem;margin:6px 0 8px}
+.card .desc{color:var(--muted);margin:0 0 14px;font-size:.98rem;flex:1}
+.meta{display:flex;gap:16px;flex-wrap:wrap;font-size:.9rem;font-weight:700;border-top:1px solid var(--line);padding-top:13px}
+.meta span{display:inline-flex;gap:6px;align-items:center}
+.meta .ic{color:var(--deep)}
+.meta .rate i{font-style:normal;color:var(--star)}
+.card .actions{display:flex;gap:22px;align-items:center;margin-top:14px}
+.link-btn{border:0;background:none;padding:6px 0;font-weight:800;color:var(--deep);display:inline-flex;gap:7px;align-items:center;min-height:40px;
+  text-decoration:underline;text-underline-offset:5px;text-decoration-color:var(--green-mid)}
+.link-btn:hover{color:var(--ink)}
+.link-btn.pin-link{color:var(--pin);text-decoration-color:#E8A7AD}
+.empty{display:none;background:var(--section);border-radius:6px;padding:38px;text-align:center;color:var(--muted);font-weight:600}
+
+/* about / promise split */
+.promise{margin-top:84px;background:var(--section);padding:72px 0}
+.promise-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:center}
+.promise img{width:100%;aspect-ratio:4/3.1;object-fit:cover;border-radius:6px}
+.promise h2{font-size:clamp(2.2rem,4.2vw,3.3rem);margin:16px 0 18px}
+.promise h2 em{font-style:italic;font-weight:500;color:var(--deep)}
+.promise p{color:#4c584e;font-size:1.08rem;margin:0 0 16px;max-width:32rem}
+.stats{display:flex;gap:44px;flex-wrap:wrap;margin:30px 0 34px;border-top:1px solid var(--line);padding-top:24px}
+.stats div b{font-family:"Newsreader",serif;font-size:2.3rem;font-weight:700;display:block;line-height:1}
+.stats div span{color:var(--muted);font-weight:600;font-size:.9rem}
+
+/* shop teaser: dark editorial band */
+.shop-band{margin-top:84px;background:var(--deep-2);color:#EDF4ED;padding:72px 0}
+.shop-band .sec-head{border-bottom-color:rgba(255,255,255,.85)}
+.shop-band .sec-head h2{color:#fff}
+.shop-band .sec-head h2 em{color:var(--green)}
+.shop-band .sec-head p{color:#B9CBB9}
+.ess{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px}
+.ess article{display:flex;flex-direction:column}
+.ess img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:6px}
+.ess h3{font-size:1.5rem;color:#fff;margin:18px 0 8px}
+.ess p{color:#B9CBB9;margin:0 0 16px;flex:1}
+.ess .row{display:flex;align-items:center;justify-content:space-between;gap:14px;border-top:1px solid rgba(255,255,255,.22);padding-top:15px}
+.price{font-weight:800;font-size:1.12rem}
+.price small{color:var(--muted);font-weight:600;font-size:.78rem;display:block}
+.shop-band .price small{color:#9DB59D}
+.ess a{color:var(--green);font-weight:800;text-decoration:none;display:inline-flex;gap:6px;align-items:center;padding:6px 0}
+.ess a:hover{text-decoration:underline;text-underline-offset:4px}
+.shop-band-cta{display:flex;gap:20px;flex-wrap:wrap;align-items:center;margin-top:44px}
+.shop-band-cta p{margin:0;font-weight:600;color:#D7E4D7;flex:1 1 300px}
+.btn.light{background:#fff;border-color:#fff;color:var(--deep-2)}
+.btn.light:hover{background:var(--green)}
+
+/* what's new note */
+.new-note{padding:72px 0 84px}
+.new-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px;margin-top:8px}
+.new-grid article{border-top:2px solid var(--ink);padding-top:20px}
+.new-grid .no{font-family:"Newsreader",serif;font-style:italic;font-size:1.6rem;color:var(--green-mid)}
+.new-grid h3{font-size:1.45rem;margin:8px 0 10px}
+.new-grid p{margin:0;color:var(--muted)}
+.swatches{display:flex;gap:10px;flex-wrap:wrap;margin-top:36px}
+.swatch{flex:1 1 140px;border:1px solid var(--line);border-radius:6px;padding:16px 14px 12px;font-weight:800;font-size:.9rem}
+.swatch small{display:block;font-weight:600;opacity:.75}
+
+/* ---- recipe page ---- */
+.recipe{padding:44px 0 84px}
+.crumbs{display:flex;gap:9px;align-items:center;flex-wrap:wrap;font-size:.92rem;color:var(--muted);font-weight:600}
+.crumbs a{color:var(--muted);text-decoration:none;display:inline-flex;gap:5px;align-items:center}
+.crumbs a:hover{color:var(--deep)}
+.crumbs b{color:var(--ink)}
+.recipe-head{max-width:820px;margin:44px auto 0;text-align:center}
+.recipe-head .cat-label{font-size:.78rem;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--deep)}
+.recipe-head h1{font-size:clamp(2.7rem,6vw,4.6rem);margin:16px 0 18px}
+.recipe-head .lede{font-family:"Newsreader",serif;font-style:italic;font-size:1.35rem;color:#4c584e;margin:0 auto;max-width:38rem;line-height:1.45}
+.rate-row{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;margin:24px 0 0}
+.rate-stars{display:flex;gap:2px}
+.rate-stars button{border:0;background:none;font-size:1.65rem;line-height:1;padding:4px;color:#D9DCD4;min-width:40px;min-height:40px}
+.rate-stars button.on{color:var(--star)}
+.rate-row b{font-size:1.05rem}.rate-row span{color:var(--muted)}
+.meta-table{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:2px solid var(--ink);border-bottom:1px solid var(--line);
+  margin:38px auto 0;max-width:980px}
+.meta-table div{padding:18px 10px;text-align:center;border-left:1px solid var(--line)}
+.meta-table div:first-child{border-left:0}
+.meta-table small{display:block;font-size:.72rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:5px}
+.meta-table b{font-family:"Newsreader",serif;font-size:1.3rem}
+.recipe-hero{max-width:1080px;margin:40px auto 0}
+.recipe-hero img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:6px}
+.recipe-hero figcaption{color:var(--muted);font-size:.9rem;margin-top:12px;text-align:center}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin:32px 0 0}
+.recipe-intro{max-width:720px;margin:56px auto 0;font-size:1.12rem;color:#354237}
+.recipe-intro h2{font-size:2.1rem;margin-bottom:16px;color:var(--ink)}
+.recipe-cols{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:64px;max-width:1080px;margin:64px auto 0;align-items:start}
+.ingredients{background:var(--section);border-radius:6px;padding:32px 30px;position:sticky;top:18px}
+.ingredients h2{font-size:1.9rem;margin-bottom:6px}
+.ingredients .serves{color:var(--muted);font-weight:600;margin:0 0 20px}
+.ingredients h3{font-family:"Archivo",sans-serif;font-size:.78rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--deep);margin:22px 0 10px}
+.ingredients ul{margin:0;padding:0;list-style:none}
+.ingredients li{padding:9px 0;border-bottom:1px solid var(--line);font-size:1.02rem;display:flex;gap:10px}
+.ingredients li:last-child{border-bottom:0}
+.ingredients li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--green-mid);flex:none;margin-top:9px}
+.method h2{font-size:2.3rem;margin-bottom:8px}
+.step{display:grid;grid-template-columns:64px minmax(0,1fr);gap:22px;padding:30px 0;border-bottom:1px solid var(--line)}
+.step:last-child{border-bottom:0}
+.step .num{font-family:"Newsreader",serif;font-style:italic;font-size:2.6rem;line-height:1;color:var(--green-mid)}
+.step h3{font-size:1.5rem;margin:4px 0 8px}
+.step p{margin:0;color:#3d4a3f;font-size:1.05rem}
+.step img{border-radius:6px;margin-top:18px;width:100%;aspect-ratio:3/2;object-fit:cover}
+.recipe-lower{max-width:820px;margin:20px auto 0}
+.recipe-lower h2{font-size:2.1rem;margin:52px 0 16px}
+.recipe-lower p{font-size:1.06rem;color:#354237}
+.serve{display:grid;grid-template-columns:1fr 1fr;gap:0 40px;padding:0;list-style:none;margin:0}
+.serve li{padding:15px 0;border-bottom:1px solid var(--line);font-weight:600}
+.plain-list{padding:0;list-style:none;margin:0}
+.plain-list li{padding:13px 0;border-bottom:1px solid var(--line);font-size:1.04rem;color:#354237}
+.plain-list li b{color:var(--ink)}
+details{border-bottom:1px solid var(--line)}
+details:first-of-type{border-top:1px solid var(--line)}
+summary{font-family:"Newsreader",serif;font-size:1.3rem;font-weight:600;cursor:pointer;padding:18px 0;min-height:44px}
+details p{margin:0 0 18px;color:var(--muted)}
+.tool-card{display:grid;grid-template-columns:220px minmax(0,1fr) auto;gap:26px;align-items:center;background:var(--section);border-radius:6px;padding:22px;margin-top:20px}
+.tool-card img{width:100%;height:150px;object-fit:cover;border-radius:4px}
+.tool-card h3{font-size:1.5rem;margin-bottom:6px}
+.tool-card p{margin:0;color:#4c584e}
+
+/* ---- shop page ---- */
+.shop{padding:44px 0 84px}
+.shop-head{max-width:860px;margin:44px 0 0}
+.shop-head h1{font-size:clamp(2.7rem,6vw,4.6rem);margin:16px 0 18px}
+.shop-head h1 em{font-style:italic;font-weight:500;color:var(--deep)}
+.shop-head .lede{font-size:1.16rem;color:var(--muted);margin:0;max-width:40rem}
+.disclosure-box{display:flex;gap:14px;align-items:flex-start;border:1px solid var(--line);border-left:4px solid var(--green-mid);
+  border-radius:6px;padding:18px 20px;margin:32px 0 0;font-size:.97rem;color:#3d4a3f;background:var(--section-2);max-width:860px}
+.disclosure-box .ic{color:var(--deep);margin-top:2px}
+.trust{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px;margin:52px 0 8px}
+.trust div{border-top:2px solid var(--ink);padding-top:18px}
+.trust .ic{color:var(--deep)}
+.trust b{display:block;font-family:"Newsreader",serif;font-size:1.4rem;margin:10px 0 6px}
+.trust p{margin:0;color:var(--muted)}
+.prod-list{margin-top:8px}
+.prod{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;padding:44px 0;border-bottom:1px solid var(--line);align-items:center}
+.prod:first-child{border-top:1px solid var(--line)}
+.prod .thumb{position:relative}
+.prod .thumb img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px}
+.prod .thumb img.contain{object-fit:contain;background:#F4F4F0}
+.prod .pick{position:absolute;top:14px;left:14px;background:var(--ink);color:#fff;font-weight:800;font-size:.72rem;
+  letter-spacing:.1em;text-transform:uppercase;padding:8px 13px;border-radius:4px;display:inline-flex;gap:6px;align-items:center}
+.prod .pick .ic{color:var(--green)}
+.prod .no{font-family:"Newsreader",serif;font-style:italic;font-size:1.7rem;color:var(--green-mid)}
+.prod .cat-label{font-size:.74rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--deep);margin-left:12px}
+.prod h3{font-size:clamp(1.8rem,3vw,2.4rem);margin:8px 0 10px}
+.prod .rating{display:flex;gap:9px;align-items:center;font-weight:700}
+.prod .rating span{color:var(--muted);font-weight:600}
+.prod .desc{color:var(--muted);margin:12px 0 0;font-size:1.05rem}
+.prod ul{margin:18px 0 0;padding:0;list-style:none;display:grid;gap:9px}
+.prod li{display:flex;gap:10px;align-items:flex-start}
+.prod li .ic{color:var(--deep);margin-top:3px}
+.prod .best-for{margin-top:18px;font-weight:700;background:var(--section);border-radius:4px;padding:12px 16px}
+.prod .buy{display:flex;gap:20px;align-items:center;flex-wrap:wrap;margin-top:24px}
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px}
+.how article{border-top:2px solid var(--ink);padding-top:20px}
+.how .num{font-family:"Newsreader",serif;font-style:italic;font-size:1.8rem;color:var(--green-mid)}
+.how h3{font-size:1.5rem;margin:8px 0 10px}
+.how p{margin:0;color:var(--muted)}
+.shop-faq{max-width:820px}
+.cta-band{background:var(--deep-2);color:#EDF4ED;border-radius:6px;padding:44px;margin-top:64px;display:flex;gap:24px;flex-wrap:wrap;align-items:center}
+.cta-band h2{color:#fff;font-size:clamp(1.9rem,3.4vw,2.6rem);margin-bottom:10px}
+.cta-band p{margin:0;color:#B9CBB9;max-width:34rem}
+.cta-band .grow{flex:1 1 300px}
+
+/* ---- footer: light, big wordmark ---- */
+footer.site{border-top:2px solid var(--ink);background:var(--section-2);padding:60px 0 0;margin-top:0}
+.foot-word{font-family:"Newsreader",serif;font-size:clamp(2.6rem,6vw,4.4rem);font-weight:700;line-height:1;text-align:center}
+.foot-word em{font-style:italic;font-weight:500;color:var(--deep)}
+.foot-tag{text-align:center;color:var(--muted);font-weight:600;margin:12px 0 48px}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:40px;padding-bottom:44px;border-top:1px solid var(--line);padding-top:40px}
+footer.site p{color:var(--muted);max-width:24rem;margin:0}
+footer.site h3{font-family:"Archivo",sans-serif;font-weight:800;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;margin-bottom:16px}
+footer.site nav{display:grid;gap:4px}
+footer.site nav a{color:var(--ink);text-decoration:none;font-weight:600;padding:5px 0;display:inline-flex;gap:7px;align-items:center}
+footer.site nav a:hover{color:var(--deep);text-decoration:underline;text-underline-offset:4px}
+.foot-bottom{border-top:1px solid var(--line);padding:20px 0 30px;display:flex;gap:14px;flex-wrap:wrap;justify-content:space-between;color:var(--muted);font-size:.9rem}
+.foot-bottom p{margin:0;max-width:none}
+
+.toast{position:fixed;left:50%;bottom:calc(22px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  transform:translate(-50%,80px);background:var(--ink);color:#fff;font-weight:700;padding:14px 22px;border-radius:6px;
+  box-shadow:0 16px 36px rgba(0,0,0,.25);opacity:0;transition:.3s;z-index:90;max-width:92vw;text-align:center}
+.toast.show{transform:translate(-50%,0);opacity:1}
+
+@media (max-width:1020px){
+  .hero-grid{grid-template-columns:minmax(0,1fr);gap:40px}
+  .trend-grid{grid-template-columns:1fr 1fr}
+  .cat-row{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .grid,.ess,.new-grid,.trust,.how{grid-template-columns:1fr 1fr}
+  .promise-grid{grid-template-columns:minmax(0,1fr);gap:36px}
+  .recipe-cols{grid-template-columns:minmax(0,1fr);gap:44px}
+  .ingredients{position:static}
+  .prod{grid-template-columns:minmax(0,1fr);gap:26px}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .mast-top{grid-template-columns:1fr auto}
+  .mast-meta{display:none}
+}
+@media (max-width:620px){
+  .wrap{padding:0 18px}
+  .mast-top{padding:20px 0 16px}
+  .wordmark{text-align:left}
+  .wordmark .tag{letter-spacing:.2em}
+  .saved-btn{padding:9px 13px}
+  .mast-nav{justify-content:flex-start}
+  .mast-nav a{padding:12px 12px;font-size:.9rem}
+  .hero{padding-top:36px}
+  .cover img{aspect-ratio:4/4.4}
+  .cover-card{left:12px;right:12px;bottom:12px;width:calc(100% - 24px);padding:16px 18px}
+  .cover-card h2{font-size:1.5rem}
+  .trend-grid,.grid,.ess,.new-grid,.trust,.how,.serve{grid-template-columns:1fr}
+  .cat-row{gap:20px 16px}
+  .cat h3{font-size:1.12rem}
+  section.block{padding-top:54px}
+  .meta-table{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .meta-table div{border-top:1px solid var(--line)}
+  .meta-table div:nth-child(-n+3){border-top:0}
+  .meta-table div:nth-child(4){border-left:0}
+  .step{grid-template-columns:44px minmax(0,1fr);gap:14px}
+  .step .num{font-size:2rem}
+  .tool-card{grid-template-columns:minmax(0,1fr)}
+  .tool-card img{height:190px}
+  .cta-band{padding:30px 24px}
+  .foot-grid{grid-template-columns:1fr}
+  .stats{gap:28px}
+}
+
+/* ---- live-site additions (not in the preview) ---- */
+.card h3 a{color:var(--ink);text-decoration:none}
+.card h3 a:hover{color:var(--deep);text-decoration:underline;text-underline-offset:4px}
+.trend{text-decoration:none}
 .menu-btn{display:none}
 @media (max-width:700px){
-  .menu-btn{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;flex:none;margin-left:auto;border:1px solid var(--line);background:#fff;border-radius:12px;font-size:1.25rem;line-height:1;cursor:pointer;color:var(--ink)}
-  .topbar-in{gap:10px;flex-wrap:nowrap}
-  .brand{font-size:1.15rem}
-  .brand-logo{width:28px;height:28px}
-  .nav{display:none}
-  .topbar-in.menu-open .nav{display:flex;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;gap:0;padding:6px 20px 12px;box-shadow:0 14px 24px rgba(0,0,0,.08)}
-  .topbar-in.menu-open .nav a{padding:11px 4px;border-radius:8px}
-  .saved-pill{white-space:nowrap;padding:9px 12px}
-}.brand{font-size:1.15rem}}
-header b{font-size:22px} header b span{color:var(--accent)}
-header a{text-decoration:none;color:var(--ink);font-weight:bold}
-.hero{width:100%;border-radius:16px;margin:24px 0 8px;display:block}
-h1{font-size:38px;line-height:1.15;margin:12px 0 8px}
-.lede{font-size:19px;color:#555555}
-.meta{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
-.rate{display:flex;align-items:center;gap:10px;margin:6px 0 18px;flex-wrap:wrap}
-.rate-stars{display:inline-flex;gap:2px}
-.rate-stars button{background:none;border:none;padding:0 1px;font-size:1.5rem;line-height:1;color:#D8D8D8;cursor:pointer;font-family:inherit}
-.rate-stars button.on{color:#E8A100}
-.rate-stars button:hover{transform:scale(1.15)}
-.rate-text{font-weight:700;color:var(--muted);font-size:.92rem}
-.meta span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-family:system-ui,sans-serif;font-size:14px}
-h2{font-size:26px;margin:36px 0 10px;border-bottom:2px solid var(--soft);padding-bottom:6px}
-h3{font-size:20px;margin:22px 0 6px;color:var(--green)}
-ul,ol{padding-left:22px}
-li{margin:8px 0}
-.ings li{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;list-style:none;margin:8px 0;font-family:system-ui,sans-serif}
-.scaler{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:18px 0 4px;font-family:system-ui,sans-serif}
-.scaler button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 14px;font:inherit;cursor:pointer}
-.scaler button.on{background:var(--accent);color:#fff;border-color:var(--accent)}
-.scaler .serves-out{font-weight:700;margin-left:4px}
-.ings li label{cursor:pointer;display:block}
-.ings li input{accent-color:var(--accent);width:16px;height:16px;vertical-align:-3px}
-.ings li input:checked + span{opacity:.55;text-decoration:line-through}
-@media print{
-  header,.ad-slot,footer,.btn,.scaler{display:none !important}
-  body{background:#fff}
-  img,.ings input{display:none}
-  main{max-width:100%;padding:0}
-  .ings li,.steps li{break-inside:avoid}
+  .menu-btn{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;flex:none;border:1px solid var(--line);background:#fff;border-radius:50%;cursor:pointer;color:var(--ink)}
+  .mast-nav{display:none}
+  header.menu-open .mast-nav{display:flex;flex-direction:column;align-items:stretch}
+  header.menu-open .mast-nav a{padding:13px 20px;border-bottom:1px solid var(--line)}
+  :root{--bottom-padding:62px}
 }
-.ings{padding:0}
-.steps li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;list-style:none;margin:12px 0}
-.steps{padding:0;counter-reset:s}
-.steps li::before{counter-increment:s;content:counter(s);display:block;font-size:22px;font-weight:bold;color:var(--accent)}
-.step-img{width:100%;border-radius:12px;margin:12px 0 4px;display:block}
-.tip{background:#E6F4EA;border-left:5px solid var(--green);border-radius:10px;padding:16px 18px;margin:24px 0}
-.callout{background:var(--soft);border-radius:12px;padding:18px 20px;margin:24px 0}
-.ad-slot{background:#FFF8E7;border:1px dashed var(--line);border-radius:12px;padding:14px;text-align:center;margin:28px 0}
-@media (max-width:700px){.banner-pair{flex-wrap:nowrap !important;gap:8px !important}.banner-pair>div{flex:1 1 0;min-width:0;height:130px;overflow:hidden;display:flex;justify-content:center}.banner-pair iframe{transform:scale(.5);transform-origin:top center;flex:none}}
-.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;border-radius:999px;padding:12px 22px;font-family:system-ui,sans-serif;font-weight:bold;margin:6px 6px 6px 0}
-.btn.ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}
-footer{border-top:1px solid var(--line);margin-top:44px;padding:26px 0 40px;color:#888888;font-family:system-ui,sans-serif;font-size:14px}.credit{width:fit-content;margin:16px auto 0;background:rgba(255,255,255,.8);color:#555555;padding:7px 16px;border-radius:999px;box-shadow:0 2px 10px rgba(0,0,0,.08)} footer .cols{display:flex;gap:30px;flex-wrap:wrap;justify-content:space-between} footer a{color:var(--ink);text-decoration:none;font-weight:700} footer a:hover{text-decoration:underline}
-@media(max-width:600px){h1{font-size:30px}}
 .bottomnav{display:none}
 @media (max-width:700px){
   .bottomnav{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff;border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
-  .bottomnav a,.bottomnav button{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;background:none;border:none;color:var(--ink);text-decoration:none;font:inherit;font-size:.72rem;font-weight:700;padding:6px 2px;cursor:pointer}
-  .bottomnav i{font-style:normal;font-size:1.15rem;line-height:1.2}
-  body{padding-bottom:62px}
+  .bottomnav a{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;color:var(--ink);text-decoration:none;font-size:.72rem;font-weight:700;padding:6px 2px}
+  .bottomnav a .ic{color:var(--deep)}
+  .bottomnav a[aria-current="page"]{color:var(--deep)}
 }
-
-header.scrolled{box-shadow:0 8px 24px rgba(0,0,0,.12)}
+.scaler{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:0 0 20px}
+.scaler span{font-weight:700}
+.scaler button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 14px;font:inherit;font-weight:700;cursor:pointer;min-height:38px}
+.scaler button.on{background:var(--deep);color:#fff;border-color:var(--deep)}
+.scaler .serves-out{font-weight:700;margin-left:4px}
+.ingredients li::before{content:none}
+.ingredients li label{cursor:pointer;display:flex;gap:10px;align-items:flex-start;width:100%}
+.ingredients li input{accent-color:var(--deep);width:16px;height:16px;flex:none;margin-top:3px}
+.ingredients li input:checked + span{opacity:.55;text-decoration:line-through}
+.ingredients li.ing-group{padding:4px 0 0;border-bottom:0}
+.ing-img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:6px;margin-bottom:22px}
+.callout{background:var(--section);border-left:4px solid var(--green-mid);border-radius:6px;padding:18px 20px;margin:28px 0;font-size:1.02rem}
+.callout p{margin:0}
+.filters select{margin-left:auto;border:1px solid var(--line);background:#fff;border-radius:4px;padding:10px 12px;font:inherit;font-weight:700;color:var(--ink);min-height:44px}
+.saved-btn[aria-pressed="true"]{background:var(--section)}
+@media print{
+  .masthead,.ad-slot,footer.site,.btn,.scaler,.bottomnav,.cta-row,.toast,.hero-search,.quick,.cover-card{display:none !important}
+  body{background:#fff;padding-bottom:0}
+  img{display:none}
+  .ingredients{position:static}
+  .recipe-cols{display:block}
+  .recipe-hero{display:none}
+}
 </style>
+</head>
+<body data-variant="cream">
+<svg class="sprite" aria-hidden="true"><defs>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.5-4.5"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/><path d="M16 5.2a3.5 3.5 0 0 1 0 6.6M17.5 14.7c2 .7 3.5 2.5 3.5 5.3"/></symbol>
+<symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20.5C7 16.5 3 13.3 3 9.3A4.8 4.8 0 0 1 12 6a4.8 4.8 0 0 1 9 3.3c0 4-4 7.2-9 11.2z"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M9 4h6l-1 6 3.5 3.5V16h-11v-2.5L10 10 9 4z"/><path d="M12 16v5"/></symbol>
+<symbol id="i-arrow-r" viewBox="0 0 24 24"><path d="M4 12h15M14 6l6 6-6 6"/></symbol>
+<symbol id="i-arrow-l" viewBox="0 0 24 24"><path d="M20 12H5M10 6l-6 6 6 6"/></symbol>
+<symbol id="i-arrow-d" viewBox="0 0 24 24"><path d="M12 4v15M6 14l6 6 6-6"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></symbol>
+<symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1.2 12.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8L5 8z"/><path d="M8.5 11V6.5a3.5 3.5 0 0 1 7 0V11"/></symbol>
+<symbol id="i-ext" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4L11 13M19 13v6a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h6"/></symbol>
+<symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.5h.01"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 2.8V12c0 4.4-3 7.4-7 9-4-1.6-7-4.6-7-9V5.8L12 3z"/><path d="M9 11.8l2.2 2.2L15.5 9.5"/></symbol>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7M6 9.5V20h12V9.5"/></symbol>
+<symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="5.5"/><path d="M8.8 13.5L7 21l5-2.6L17 21l-1.8-7.5"/></symbol>
+<symbol id="i-chef" viewBox="0 0 24 24"><path d="M7 13.5A4.5 4.5 0 1 1 8.6 5a5.5 5.5 0 0 1 6.8 0A4.5 4.5 0 1 1 17 13.5V18H7v-4.5z"/><path d="M7 21h10"/></symbol>
+<symbol id="i-save" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4.2L6 21V3z"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/></symbol>
+<symbol id="i-print" viewBox="0 0 24 24"><path d="M7 8V3h10v5M7 17H4a1 1 0 0 1-1-1v-5a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v5a1 1 0 0 1-1 1h-3M7 14h10v7H7z"/></symbol></defs></svg>
+<header class="masthead">
+  <div class="wrap">
+    <div class="mast-top">
+      <p class="mast-meta"><b>108 recipes</b> · 6 categories<br>New recipes every week</p>
+      <a class="wordmark" href="index.html">
+        <span class="name">Quick <em>&amp;</em> Tasty</span>
+        <span class="tag">Easy &amp; Quick Recipes</span>
+      </a>
+      <div class="mast-actions">
+        <a class="icon-btn" href="index.html#recipes" aria-label="Search recipes"><svg class="ic" aria-hidden="true"><use href="#i-search"/></svg></a>
+        <a class="saved-btn" id="savedPill" href="index.html"><svg class="ic sm" aria-hidden="true"><use href="#i-heart"/></svg>Saved · <span id="savedCount">0</span></a>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Menu" aria-expanded="false"><svg class="ic" aria-hidden="true"><use href="#i-menu"/></svg></button>
+      </div>
+    </div>
+    <nav class="mast-nav" aria-label="Site">
+      <a href="index.html">Home</a>
+      <a href="index.html#recipes">Recipes</a>
+      <a href="index.html#categories">Categories</a>
+      <a href="kitchen-essentials.html"><svg class="ic sm" aria-hidden="true"><use href="#i-bag"/></svg>Kitchen Essentials</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <article class="recipe">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="index.html"><svg class="ic sm" aria-hidden="true"><use href="#i-home"/></svg>Home</a><span>›</span>
+        <a href="index.html#recipes">Healthy</a><span>›</span>
+        <b>Roasted Brussels Sprouts with Pomegranate &amp; Walnuts</b>
+      </nav>
+
+      <div class="recipe-head">
+        <span class="cat-label">Healthy · Roasted in the oven</span>
+        <h1>Roasted Brussels Sprouts with Pomegranate &amp; Walnuts</h1>
+        <p class="lede">The Brussels sprouts that convert the haters — roasted until crispy at the edges, tossed with jewel-red pomegranate seeds, toasted walnuts and a honey drizzle. Sweet, crunchy, salty, and the prettiest dish on the Christmas table.</p>
+        <div class="rate-row" id="rateBox" data-avg="4.8" data-votes="28" data-key="qt-rating-roasted-brussels-sprouts-pomegranate-walnuts">
+          <div class="rate-stars" id="rateStars" role="group" aria-label="Rate this recipe"><button type="button" data-v="1" aria-label="1 star">★</button><button type="button" data-v="2" aria-label="2 stars">★</button><button type="button" data-v="3" aria-label="3 stars">★</button><button type="button" data-v="4" aria-label="4 stars">★</button><button type="button" data-v="5" aria-label="5 stars">★</button></div>
+          <b id="rateAvg">4.8</b><span id="rateCount">· 28 ratings</span>
+        </div>
+      </div>
+
+      <div class="meta-table">
+        <div><small>Prep</small><b>10 minutes</b></div>
+        <div><small>Cook</small><b>25 minutes</b></div>
+        <div><small>Total</small><b>35 min</b></div>
+        <div><small>Serves</small><b>4</b></div>
+        <div><small>Calories</small><b>≈200 kcal</b></div>
+      </div>
+
+      <figure class="recipe-hero">
+        <img src="images/roasted-brussels-sprouts-pomegranate-walnuts-hero.webp" alt="Roasted Brussels sprouts with pomegranate seeds, walnuts and parmesan">
+        <figcaption>Roasted Brussels sprouts with pomegranate seeds, walnuts and parmesan · Easy · Roasted in the oven · Healthy</figcaption>
+      </figure>
+
+      <div class="cta-row">
+        <a class="btn" href="#full-recipe">Jump to recipe <svg class="ic" aria-hidden="true"><use href="#i-arrow-d"/></svg></a>
+        <a class="btn pin" href="https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fquick-and-tasty.pages.dev%2Froasted-brussels-sprouts-pomegranate-walnuts&amp;media=https%3A%2F%2Fquick-and-tasty.pages.dev%2Fpins%2Froasted-brussels-sprouts-pomegranate-walnuts.jpg&amp;description=Roasted%20Brussels%20Sprouts%20with%20Pomegranate%20%26%20Walnuts%20%E2%80%94%20Crispy%2C%20bright%20%26%20festive%20in%2035%20minutes.%20Full%20recipe%20on%20Quick%20%26%20Tasty." target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>Pin this recipe</a>
+        <button class="btn ghost" type="button" id="saveBtn"><svg class="ic" aria-hidden="true"><use href="#i-save"/></svg><span id="saveLabel">Save recipe</span></button>
+        <button class="btn ghost" type="button" id="printBtn"><svg class="ic" aria-hidden="true"><use href="#i-print"/></svg>Print recipe</button>
+      </div>
+
+      <div class="recipe-intro">
+        <h2>Why you will love these Brussels sprouts</h2>
+<p>They are the Christmas side that actually gets eaten — roasting turns the sprouts golden and crispy, the pomegranate adds jewel-red pops, and the walnuts and honey make it taste like a restaurant salad.</p>
+
+      </div>
+
+      <div class="ad-slot"><b>Advertisement</b><br/><div class="banner-pair" style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap"><div><script>
+  atOptions = {
+    'key' : '7e5b4b989eb4865249275e79cec06531',
+    'format' : 'iframe',
+    'height' : 250,
+    'width' : 300,
+    'params' : {}
+  };
+</script>
+<script data-cfasync="false" src="https://bauval.org/22/7e5b4b989eb4865249275e79cec06531"></script></div><div><script>
+  atOptions = {
+    'key' : '7e5b4b989eb4865249275e79cec06531',
+    'format' : 'iframe',
+    'height' : 250,
+    'width' : 300,
+    'params' : {}
+  };
+</script>
+<script data-cfasync="false" src="https://bauval.org/22/7e5b4b989eb4865249275e79cec06531"></script></div></div></div>
+
+      <div class="recipe-cols" id="full-recipe">
+        <aside class="ingredients">
+          <img class="step-img ing-img" src="images/roasted-brussels-sprouts-pomegranate-walnuts-step-1.webp" alt="Brussels sprouts halved and tossed with olive oil" loading="lazy" decoding="async">
+<h2>Ingredients</h2>
+<p class="serves">Serves 4 · tick things off as you shop</p>
+<div class="scaler"><span>Servings:</span><button type="button" data-scale="1" class="on">1x</button><button type="button" data-scale="2">2x</button><button type="button" data-scale="3">3x</button><span class="serves-out" data-serves="4" data-label="Serves" data-unit="">Serves 4</span></div>
+<ul class="ings">
+<li><label><input type="checkbox"> <span>500 g Brussels sprouts, halved</span></label></li>
+<li><label><input type="checkbox"> <span>2 tbsp olive oil</span></label></li>
+<li><label><input type="checkbox"> <span>Salt &amp; pepper</span></label></li>
+<li><label><input type="checkbox"> <span>½ cup pomegranate seeds</span></label></li>
+<li><label><input type="checkbox"> <span>½ cup walnuts, toasted</span></label></li>
+<li><label><input type="checkbox"> <span>1 tbsp honey</span></label></li>
+<li><label><input type="checkbox"> <span>1 tbsp balsamic vinegar</span></label></li>
+<li><label><input type="checkbox"> <span>Shaved parmesan (to serve)</span></label></li>
+</ul>
+
+        </aside>
+
+        <div class="method">
+          <h2>Method</h2>
+<div class="step"><div class="num">1</div><div>
+<h3>Prep the sprouts</h3>
+<p>Trim the Brussels sprouts, halve them and toss with olive oil, salt and pepper.</p>
+<img class="step-img" src="images/roasted-brussels-sprouts-pomegranate-walnuts-step-1.webp" alt="Brussels sprouts halved and tossed with olive oil" loading="lazy" decoding="async">
+</div></div>
+<div class="step"><div class="num">2</div><div>
+<h3>Roast until crispy</h3>
+<p>Spread cut-side down on a tray and roast at 200°C for 20–25 minutes until golden and crispy at the edges.</p>
+</div></div>
+<div class="step"><div class="num">3</div><div>
+<h3>Toast the walnuts</h3>
+<p>Toast the walnuts in a dry pan for 2–3 minutes until fragrant, then roughly chop.</p>
+<img class="step-img" src="images/roasted-brussels-sprouts-pomegranate-walnuts-step-2.webp" alt="Walnuts toasting in a dry pan" loading="lazy" decoding="async">
+</div></div>
+<div class="step"><div class="num">4</div><div>
+<h3>Dress the sprouts</h3>
+<p>Toss the hot sprouts with the honey and balsamic vinegar until glossy.</p>
+<img class="step-img" src="images/roasted-brussels-sprouts-pomegranate-walnuts-step-3.webp" alt="Roasted Brussels sprouts tossed with honey and balsamic" loading="lazy" decoding="async">
+</div></div>
+<div class="step"><div class="num">5</div><div>
+<h3>Serve with pomegranate</h3>
+<p>Scatter over the pomegranate seeds, walnuts and shaved parmesan and serve warm.</p>
+<img class="step-img" src="images/roasted-brussels-sprouts-pomegranate-walnuts-step-4.webp" alt="Roasted Brussels sprouts with pomegranate, walnuts and parmesan" loading="lazy" decoding="async">
+</div></div>
+
+        </div>
+      </div>
+
+      <div class="recipe-lower">
+        <div class="ad-slot" aria-label="Advertisement space">
+<b>Advertisement</b><br/>
+<!-- Adsterra Native Banner -->
+<script async fetchpriority="high" data-cfasync="false" src="https://bauval.org/21/cf87ba9377cfb43e65f63ac197ca4992"></script>
+<div id="container-cf87ba9377cfb43e65f63ac197ca4992" style="max-width:760px;margin:0 auto"></div>
+</div>
+        <h2>What to serve with it</h2>
+<p>These sprouts are a festive side — serve them with:</p>
+<ul class="serve">
+<li>With roast chicken — the classic pairing.</li>
+<li>With Christmas ham — for the full table.</li>
+<li>With turkey — for the big day.</li>
+<li>With mashed potatoes — for a cosy dinner.</li>
+<li>On their own — straight from the tray.</li>
+</ul>
+<h2>Chef tips</h2>
+<ul class="plain-list">
+<li>Cut-side down — that is how the edges crisp.</li>
+<li>Do not crowd the tray — crowded sprouts steam.</li>
+<li>Roast until properly golden — pale sprouts taste boiled.</li>
+<li>Dress while hot — the honey melts into the leaves.</li>
+<li>Add the pomegranate last so it stays bright.</li>
+</ul>
+<h2>Variations</h2>
+<ul class="plain-list">
+<li><b>Bacon:</b> add crispy bacon bits on top.</li>
+<li><b>Maple:</b> swap the honey for maple syrup.</li>
+<li><b>Cheesy:</b> add crumbled feta instead of parmesan.</li>
+<li><b>Spicy:</b> add chilli flakes before roasting.</li>
+<li><b>Nutty:</b> swap walnuts for pecans or hazelnuts.</li>
+</ul>
+<h2>Make ahead &amp; storage</h2>
+<p>Roast the sprouts up to a day ahead and keep them in the fridge — reheat in a hot oven for 5 minutes, then dress and top fresh. The pomegranate and walnuts go on last.</p>
+<h2>Frequently asked questions</h2>
+<details><summary>Why are my sprouts soggy?</summary><p>The tray was crowded — spread them out.</p></details>
+<details><summary>Can I use frozen sprouts?</summary><p>Yes — thaw and pat them dry first.</p></details>
+<details><summary>Can I make it vegan?</summary><p>Yes — skip the parmesan and honey, use maple.</p></details>
+<details><summary>How long do they keep?</summary><p>2 days in the fridge, reheated in the oven.</p></details>
+<h2>Kitchen equipment you will need</h2>
+<ul class="plain-list">
+<li>A baking tray</li>
+<li>A frying pan</li>
+<li>A knife</li>
+<li>A bowl</li>
+<li>A spoon</li>
+</ul>
+<div class="callout"><p><b>Roast them cut-side down.</b> The flat side against the hot tray is what goes golden and crispy — face-down is the whole trick.</p></div>
+<p style="margin-top:26px"><a class="btn" href="index.html">&larr; Back to all recipes</a></p>
+
+      </div>
+    </div>
+  </article>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-word">Quick <em>&amp;</em> Tasty</div>
+    <p class="foot-tag">Easy &amp; quick recipes and the right taste — 108 recipes, new ones every week.</p>
+    <div class="foot-grid">
+      <div>
+        <h3>About</h3>
+        <p>Simple, tested recipes for busy kitchens: dinner, desserts, breakfast, healthy, snacks and drinks — written clearly, with honest timings.</p>
+      </div>
+      <div>
+        <h3>Explore</h3>
+        <nav aria-label="Explore">
+          <a href="index.html">Home</a>
+          <a href="index.html#recipes">All recipes</a>
+          <a href="index.html#categories">Categories</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="affiliate-disclosure.html">Affiliate Disclosure</a>
+        </nav>
+      </div>
+      <div>
+        <h3>Categories</h3>
+        <nav aria-label="Categories"><a href="index.html#recipes">Dinner</a><a href="index.html#recipes">Breakfast</a><a href="index.html#recipes">Desserts</a><a href="index.html#recipes">Healthy</a><a href="index.html#recipes">Snacks</a><a href="index.html#recipes">Drinks</a></nav>
+      </div>
+      <div>
+        <h3>Shop</h3>
+        <nav aria-label="Shop">
+          <a href="kitchen-essentials.html"><svg class="ic sm" aria-hidden="true"><use href="#i-bag"/></svg>Kitchen Essentials</a>
+          <a href="https://www.pinterest.com/quickandtasty_official/kitchen-essentials/" target="_blank" rel="noopener"><svg class="ic sm" aria-hidden="true"><use href="#i-pin"/></svg>Pinterest board</a>
+          <a href="https://www.facebook.com/profile.php?id=61596955411439" target="_blank" rel="noopener">Facebook page <svg class="ic sm" aria-hidden="true"><use href="#i-ext"/></svg></a>
+        </nav>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p>© Quick &amp; Tasty — Easy &amp; quick recipes and the right taste.</p>
+      <p>Made with ♥ by Janidu Kushan</p>
+      <p>As an Amazon Associate, we earn from qualifying purchases.</p>
+    </div>
+  </div>
+</footer>
+<nav class="bottomnav" aria-label="Mobile navigation">
+  <a href="index.html"><svg class="ic" aria-hidden="true"><use href="#i-home"/></svg><span>Home</span></a>
+  <a href="index.html#recipes" aria-current="page"><svg class="ic" aria-hidden="true"><use href="#i-chef"/></svg><span>Recipes</span></a>
+  <a href="index.html#categories"><svg class="ic" aria-hidden="true"><use href="#i-grid"/></svg><span>Categories</span></a>
+  <a href="kitchen-essentials.html"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg><span>Essentials</span></a>
+</nav>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+(function(){
+  var btn=document.getElementById('menuBtn'), hd=document.querySelector('header.masthead');
+  if(btn&&hd){
+    btn.addEventListener('click',function(){var o=hd.classList.toggle('menu-open');btn.setAttribute('aria-expanded',o?'true':'false')});
+    hd.querySelectorAll('.mast-nav a').forEach(function(a){a.addEventListener('click',function(){hd.classList.remove('menu-open');btn.setAttribute('aria-expanded','false')})});
+  }
+  window.qtSaved=function(){try{return JSON.parse(localStorage.getItem('qt-saved')||'{}')}catch(e){return{}}};
+  window.qtSavedCount=function(){var sv=window.qtSaved();return Object.keys(sv).filter(function(k){return sv[k]}).length};
+  window.qtSyncSaved=function(){var p=document.getElementById('savedPill');if(!p)return;var c=document.getElementById('savedCount');if(c)c.textContent=window.qtSavedCount()};
+  window.qtSyncSaved();
+  var tt;window.qtToast=function(m){var t=document.getElementById('toast');if(!t)return;t.textContent=m;t.classList.add('show');clearTimeout(tt);tt=setTimeout(function(){t.classList.remove('show')},3200)};
+})();
+</script><script>
+(function(){
+  var rb=document.getElementById('rateBox');
+  if(rb){
+    var seedAvg=parseFloat(rb.getAttribute('data-avg'));
+    var seedVotes=parseInt(rb.getAttribute('data-votes'),10);
+    var rkey=rb.getAttribute('data-key');
+    var rtext=document.getElementById('rateCount');
+    var ravg=document.getElementById('rateAvg');
+    var stars=rb.querySelectorAll('.rate-stars button');
+    var curAvg=seedAvg,curVotes=seedVotes,myRate=null;
+    try{var sv=parseInt(localStorage.getItem(rkey),10);if(sv>=1&&sv<=5)myRate=sv}catch(e){}
+    if(myRate){curAvg=(seedAvg*seedVotes+myRate)/(seedVotes+1);curVotes=seedVotes+1}
+    function paint(n){stars.forEach(function(b,i){b.classList.toggle('on',i<n)})}
+    function show(){paint(Math.round(curAvg));ravg.textContent=curAvg.toFixed(1);rtext.textContent='· '+curVotes+' ratings'+(myRate?' · Thanks for rating!':'')}
+    show();
+    stars.forEach(function(b){
+      var v=parseInt(b.getAttribute('data-v'),10);
+      b.addEventListener('click',function(){
+        myRate=v;curAvg=(seedAvg*seedVotes+v)/(seedVotes+1);curVotes=seedVotes+1;
+        try{localStorage.setItem(rkey,String(v))}catch(e){}
+        show();window.qtToast('Thanks! You rated this recipe '+v+' stars');
+      });
+      b.addEventListener('mouseenter',function(){paint(v)});
+      b.addEventListener('mouseleave',function(){paint(Math.round(curAvg))});
+    });
+  }
+  var sb=document.getElementById('saveBtn');
+  if(sb){
+    var rid=document.getElementById('rateBox').getAttribute('data-key').replace('qt-rating-','');
+    var label=document.getElementById('saveLabel');
+    function paintSave(){var on=!!window.qtSaved()[rid];label.textContent=on?'Saved ✓':'Save recipe'}
+    paintSave();
+    sb.addEventListener('click',function(){
+      var svd=window.qtSaved();
+      if(svd[rid]){delete svd[rid]}else{svd[rid]=true}
+      try{localStorage.setItem('qt-saved',JSON.stringify(svd))}catch(e){}
+      paintSave();window.qtSyncSaved();
+    });
+  }
+  var FRAC={'¼':0.25,'½':0.5,'¾':0.75,'⅓':1/3,'⅔':2/3,'⅛':0.125,'⅜':0.375,'⅝':0.625,'⅞':0.875};
+  function fmtQty(v){
+    if(Math.abs(v-Math.round(v))<0.01)return String(Math.round(v));
+    var whole=Math.floor(v),frac=v-whole;
+    var list=[[0.125,'⅛'],[0.25,'¼'],[0.333,'⅓'],[0.375,'⅜'],[0.5,'½'],[0.625,'⅝'],[0.667,'⅔'],[0.75,'¾'],[0.875,'⅞']],best=list[0],bd=9;
+    list.forEach(function(f){var d=Math.abs(frac-f[0]);if(d<bd){bd=d;best=f}});
+    if(bd>0.06)return String(Math.round(v*10)/10);
+    return (whole?whole+best[1]:best[1]);
+  }
+  function parseQty(s){
+    var m=s.match(/^(\d+)\s*([¼½¾⅓⅔⅛⅜⅝⅞])/);
+    if(m)return{v:parseInt(m[1],10)+FRAC[m[2]],len:m[0].length};
+    m=s.match(/^([¼½¾⅓⅔⅛⅜⅝⅞])/);
+    if(m)return{v:FRAC[m[1]],len:m[0].length};
+    m=s.match(/^(\d+(?:\.\d+)?)/);
+    if(m)return{v:parseFloat(m[1]),len:m[0].length};
+    return null;
+  }
+  function parseLead(t){
+    var lead=(t.match(/^\s*/) || [''])[0].length;
+    var s=t.slice(lead);
+    var p=parseQty(s);
+    if(!p)return null;
+    var firstLen=lead+p.len;
+    var rest=s.slice(p.len);
+    var dm=rest.match(/^(\s*[\u2013\u2014-]\s*)/);
+    if(dm){
+      var q=parseQty(rest.slice(dm[1].length));
+      if(q)return{v:p.v,len:firstLen,range:{dash:dm[1],v2:q.v,end:firstLen+dm[1].length+q.len}};
+    }
+    return{v:p.v,len:firstLen};
+  }
+  var items=[];
+  document.querySelectorAll('.ings li span').forEach(function(sp){
+    items.push({sp:sp,orig:sp.textContent});
+  });
+  var out=document.querySelector('.serves-out');
+  var BASE_SERVES=out?parseInt(out.getAttribute('data-serves'),10):1;
+  var baseLabel=out?out.getAttribute('data-label'):'Serves';
+  var baseUnit=out?out.getAttribute('data-unit'):'';
+  function applyScale(f){
+    items.forEach(function(it){
+      var p=parseLead(it.orig);
+      if(!p)return;
+      var nt;
+      if(p.range){
+        nt=fmtQty(p.v*f)+p.range.dash+fmtQty(p.range.v2*f)+it.orig.slice(p.range.end);
+      }else{
+        nt=fmtQty(p.v*f)+it.orig.slice(p.len);
+      }
+      if(p.v*f>1){nt=nt.replace(' large egg ',' large eggs ').replace(/ large egg$/,' large eggs')}
+      it.sp.textContent=nt;
+    });
+    if(out)out.textContent=baseLabel+' '+(BASE_SERVES*f)+(baseUnit?' '+baseUnit:'');
+    document.querySelectorAll('.scaler button').forEach(function(b){b.classList.toggle('on',parseInt(b.getAttribute('data-scale'),10)===f)});
+  }
+  document.querySelectorAll('.scaler button').forEach(function(b){
+    b.addEventListener('click',function(){applyScale(parseInt(b.getAttribute('data-scale'),10))});
+  });
+  applyScale(1);
+  var pb=document.getElementById('printBtn');
+  if(pb)pb.addEventListener('click',function(){window.print()});
+})();
+</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -160,266 +847,6 @@ header.scrolled{box-shadow:0 8px 24px rgba(0,0,0,.12)}
   "totalTime": "PT35M"
 }
 </script>
-</head>
-<header><div class="wrap topbar-in"><a class="brand" href="index.html"><img class="brand-logo" src="images/logo-mark.png" alt="Quick &amp; Tasty logo" />Quick <span>&amp;</span> Tasty</a><nav class="nav" aria-label="Main"><a href="index.html">Home</a><a href="index.html#recipes">Recipes</a><a href="index.html#categories">Categories</a><a href="index.html#essentials">Essentials</a></nav><button class="menu-btn" id="menuBtn" type="button" aria-label="Menu" aria-expanded="false">☰</button><a class="saved-pill" id="savedPill" href="index.html">♥ Saved</a></div></header>
-<script>
-(function(){
-  var btn=document.getElementById('menuBtn');
-  var bar=document.querySelector('.topbar-in');
-  btn.addEventListener('click',function(){
-    var open=bar.classList.toggle('menu-open');
-    btn.setAttribute('aria-expanded',open?'true':'false');
-  });
-  document.querySelectorAll('.nav a').forEach(function(a){
-    a.addEventListener('click',function(){
-      bar.classList.remove('menu-open');
-      btn.setAttribute('aria-expanded','false');
-    });
-  });
-  var topbar=document.querySelector('.topbar')||document.querySelector('header');
-  function onScroll(){ if(topbar){ topbar.classList.toggle('scrolled',window.scrollY>8); } }
-  window.addEventListener('scroll',onScroll,{passive:true});
-  onScroll();
-})();
-</script>
-<main class="wrap">
-<img class="hero" src="images/roasted-brussels-sprouts-pomegranate-walnuts-hero.webp" alt="Roasted Brussels sprouts with pomegranate seeds, walnuts and parmesan" />
-<p><a href="index.html">&larr; Back to all recipes</a></p>
-<h1>Roasted Brussels Sprouts with Pomegranate & Walnuts</h1>
-<p class="lede">The Brussels sprouts that convert the haters — roasted until crispy at the edges, tossed with jewel-red pomegranate seeds, toasted walnuts and a honey drizzle. Sweet, crunchy, salty, and the prettiest dish on the Christmas table.</p>
-<div class="meta"><span>&#9201; 35 min</span><span>&#128293; &asymp;200 kcal per serving</span><span>&#127869; Serves 4</span><span>&#128202; Easy</span><span>&#127991; Healthy</span></div>
-<div class="rate" id="rateBox" data-avg="4.8" data-votes="28" data-key="qt-rating-roasted-brussels-sprouts-pomegranate-walnuts">
-  <span class="rate-stars" role="radiogroup" aria-label="Rate this recipe"><button type="button" data-v="1" aria-label="1 star">★</button><button type="button" data-v="2" aria-label="2 stars">★</button><button type="button" data-v="3" aria-label="3 stars">★</button><button type="button" data-v="4" aria-label="4 stars">★</button><button type="button" data-v="5" aria-label="5 stars">★</button></span>
-  <span class="rate-text" id="rateText">4.8 · 28 ratings</span>
-</div>
-<p><b>Prep:</b> 10 minutes &nbsp;&middot;&nbsp; <b>Cook:</b> 25 minutes &nbsp;&middot;&nbsp; <b>Method:</b> Roasted in the oven</p>
-<p><a class="btn" href="#recipe">Jump to recipe &darr;</a> <button class="btn ghost" type="button" id="saveBtn">♥ Save recipe</button> <button class="btn ghost" type="button" id="printBtn">&#128424; Print recipe</button> <a class="btn ghost" href="https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fquick-and-tasty.pages.dev%2Froasted-brussels-sprouts-pomegranate-walnuts&amp;media=https%3A%2F%2Fquick-and-tasty.pages.dev%2Fpins%2Froasted-brussels-sprouts-pomegranate-walnuts.jpg&amp;description=Roasted%20Brussels%20Sprouts%20with%20Pomegranate%20%26%20Walnuts%20%E2%80%94%20Crispy%2C%20bright%20%26%20festive%20in%2035%20minutes.%20Full%20recipe%20on%20Quick%20%26%20Tasty.">&#128204; Pin this recipe</a></p>
-<h2>Why you will love these Brussels sprouts</h2>
-<p>They are the Christmas side that actually gets eaten — roasting turns the sprouts golden and crispy, the pomegranate adds jewel-red pops, and the walnuts and honey make it taste like a restaurant salad.</p>
-<div class="ad-slot"><b>Advertisement</b><br/><div class="banner-pair" style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap"><div><script>
-  atOptions = {
-    'key' : '7e5b4b989eb4865249275e79cec06531',
-    'format' : 'iframe',
-    'height' : 250,
-    'width' : 300,
-    'params' : {}
-  };
-</script>
-<script data-cfasync="false" src="https://bauval.org/22/7e5b4b989eb4865249275e79cec06531"></script></div><div><script>
-  atOptions = {
-    'key' : '7e5b4b989eb4865249275e79cec06531',
-    'format' : 'iframe',
-    'height' : 250,
-    'width' : 300,
-    'params' : {}
-  };
-</script>
-<script data-cfasync="false" src="https://bauval.org/22/7e5b4b989eb4865249275e79cec06531"></script></div></div></div>
-<h2 id="recipe">Roasted Brussels Sprouts with Pomegranate & Walnuts &mdash; full recipe</h2>
-<div class="scaler"><span>Servings:</span><button type="button" data-scale="1" class="on">1x</button><button type="button" data-scale="2">2x</button><button type="button" data-scale="3">3x</button><span class="serves-out">Serves 4</span></div>
-<h3>Ingredients</h3>
-<img class="step-img" src="images/roasted-brussels-sprouts-pomegranate-walnuts-step-1.webp" alt="Brussels sprouts halved and tossed with olive oil" />
-<ul class="ings">
-<li>500 g Brussels sprouts, halved</li>
-<li>2 tbsp olive oil</li>
-<li>Salt & pepper</li>
-<li>½ cup pomegranate seeds</li>
-<li>½ cup walnuts, toasted</li>
-<li>1 tbsp honey</li>
-<li>1 tbsp balsamic vinegar</li>
-<li>Shaved parmesan (to serve)</li>
-</ul></ul>
-<h3>Method &mdash; step by step</h3>
-<ol class="steps">
-<li><b>Step 1 &mdash; Prep the sprouts.</b> Trim the Brussels sprouts, halve them and toss with olive oil, salt and pepper.</li>
-<img class="step-img" src="images/roasted-brussels-sprouts-pomegranate-walnuts-step-1.webp" alt="Brussels sprouts halved and tossed with olive oil" />
-<li><b>Step 2 &mdash; Roast until crispy.</b> Spread cut-side down on a tray and roast at 200°C for 20–25 minutes until golden and crispy at the edges.</li>
-<li><b>Step 3 &mdash; Toast the walnuts.</b> Toast the walnuts in a dry pan for 2–3 minutes until fragrant, then roughly chop.</li>
-<img class="step-img" src="images/roasted-brussels-sprouts-pomegranate-walnuts-step-2.webp" alt="Walnuts toasting in a dry pan" />
-<li><b>Step 4 &mdash; Dress the sprouts.</b> Toss the hot sprouts with the honey and balsamic vinegar until glossy.</li>
-<img class="step-img" src="images/roasted-brussels-sprouts-pomegranate-walnuts-step-3.webp" alt="Roasted Brussels sprouts tossed with honey and balsamic" />
-<li><b>Step 5 &mdash; Serve with pomegranate.</b> Scatter over the pomegranate seeds, walnuts and shaved parmesan and serve warm.</li>
-<img class="step-img" src="images/roasted-brussels-sprouts-pomegranate-walnuts-step-4.webp" alt="Roasted Brussels sprouts with pomegranate, walnuts and parmesan" />
-</ol>
-
-<div class="ad-slot" aria-label="Advertisement space">
-<b>Advertisement</b><br/>
-<!-- Adsterra Native Banner -->
-<script async fetchpriority="high" data-cfasync="false" src="https://bauval.org/21/cf87ba9377cfb43e65f63ac197ca4992"></script>
-<div id="container-cf87ba9377cfb43e65f63ac197ca4992" style="max-width:760px;margin:0 auto"></div>
-</div>
-</ol>
-<h2>What to serve with it</h2>
-<p>These sprouts are a festive side — serve them with:</p>
-<ul>
-<li>With roast chicken — the classic pairing.</li>
-<li>With Christmas ham — for the full table.</li>
-<li>With turkey — for the big day.</li>
-<li>With mashed potatoes — for a cosy dinner.</li>
-<li>On their own — straight from the tray.</li>
-</ul>
-<h2>Chef tips</h2>
-<ul>
-<li>Cut-side down — that is how the edges crisp.</li>
-<li>Do not crowd the tray — crowded sprouts steam.</li>
-<li>Roast until properly golden — pale sprouts taste boiled.</li>
-<li>Dress while hot — the honey melts into the leaves.</li>
-<li>Add the pomegranate last so it stays bright.</li>
-</ul>
-<h2>Variations</h2>
-<ul>
-<li><b>Bacon:</b> add crispy bacon bits on top.</li>
-<li><b>Maple:</b> swap the honey for maple syrup.</li>
-<li><b>Cheesy:</b> add crumbled feta instead of parmesan.</li>
-<li><b>Spicy:</b> add chilli flakes before roasting.</li>
-<li><b>Nutty:</b> swap walnuts for pecans or hazelnuts.</li>
-</ul>
-<h2>Make ahead &amp; storage</h2>
-<p>Roast the sprouts up to a day ahead and keep them in the fridge — reheat in a hot oven for 5 minutes, then dress and top fresh. The pomegranate and walnuts go on last.</p>
-<h2>Frequently asked questions</h2>
-<p><b>Why are my sprouts soggy?</b><br/>The tray was crowded — spread them out.</p>
-<p><b>Can I use frozen sprouts?</b><br/>Yes — thaw and pat them dry first.</p>
-<p><b>Can I make it vegan?</b><br/>Yes — skip the parmesan and honey, use maple.</p>
-<p><b>How long do they keep?</b><br/>2 days in the fridge, reheated in the oven.</p>
-<h2>Kitchen equipment you will need</h2>
-<ul>
-<li>A baking tray</li>
-<li>A frying pan</li>
-<li>A knife</li>
-<li>A bowl</li>
-<li>A spoon</li>
-</ul>
-<div class="callout"><p><b>Roast them cut-side down.</b> The flat side against the hot tray is what goes golden and crispy — face-down is the whole trick.</p></div>
-<p><a class="btn" href="index.html">&larr; Back to all recipes</a></p>
-</main>
-<footer><div class="wrap cols"><div><b>Quick &amp; Tasty</b><br/>Easy &amp; quick recipes for busy days.</div><div><a href="about.html">About</a> &middot; <a href="contact.html">Contact</a> &middot; <a href="privacy.html">Privacy Policy</a> &middot; <a href="affiliate-disclosure.html">Affiliate Disclosure</a></div></div><p class="credit">Made with ♥ by Janidu Kushan</p></footer>
-<script>
-(function(){
-  try{
-    var sv = JSON.parse(localStorage.getItem('qt-saved') || '{}');
-    var n = Object.keys(sv).filter(function(k){ return sv[k]; }).length;
-    var sp = document.getElementById('savedPill');
-    if(sp) sp.textContent = '♥ Saved · ' + n;
-  }catch(e){}
-  var sb = document.getElementById('saveBtn');
-  if(sb){
-    var rid = document.getElementById('rateBox').getAttribute('data-key').replace('qt-rating-','');
-    var svd = {};
-    try{ svd = JSON.parse(localStorage.getItem('qt-saved') || '{}'); }catch(e){ svd = {}; }
-    function paintSave(){
-      var on = !!svd[rid];
-      sb.textContent = on ? '♥ Saved ✓' : '♥ Save recipe';
-    }
-    paintSave();
-    sb.addEventListener('click', function(){
-      if(svd[rid]){ delete svd[rid]; } else { svd[rid] = true; }
-      try{ localStorage.setItem('qt-saved', JSON.stringify(svd)); }catch(e){}
-      paintSave();
-      var nn = Object.keys(svd).filter(function(k){ return svd[k]; }).length;
-      var spp = document.getElementById('savedPill');
-      if(spp) spp.textContent = '♥ Saved · ' + nn;
-    });
-  }
-  var FRAC = {'¼':0.25,'½':0.5,'¾':0.75,'⅓':1/3,'⅔':2/3,'⅛':0.125,'⅜':0.375,'⅝':0.625,'⅞':0.875};
-  function fmtQty(v){
-    if(Math.abs(v-Math.round(v))<0.01) return String(Math.round(v));
-    var whole=Math.floor(v), frac=v-whole;
-    var list=[[0.125,'⅛'],[0.25,'¼'],[0.333,'⅓'],[0.375,'⅜'],[0.5,'½'],[0.625,'⅝'],[0.667,'⅔'],[0.75,'¾'],[0.875,'⅞']], best=list[0], bd=9;
-    list.forEach(function(f){ var d=Math.abs(frac-f[0]); if(d<bd){bd=d;best=f;} });
-    if(bd>0.06) return String(Math.round(v*10)/10);
-    return (whole? whole+best[1] : best[1]);
-  }
-  function parseQty(s){
-    var m=s.match(/^(\d+)\s*([¼½¾⅓⅔⅛⅜⅝⅞])/);
-    if(m) return {v:parseInt(m[1],10)+FRAC[m[2]], len:m[0].length};
-    m=s.match(/^([¼½¾⅓⅔⅛⅜⅝⅞])/);
-    if(m) return {v:FRAC[m[1]], len:m[0].length};
-    m=s.match(/^(\d+(?:\.\d+)?)/);
-    if(m) return {v:parseFloat(m[1]), len:m[0].length};
-    return null;
-  }
-  function parseLead(t){
-    var lead=(t.match(/^\s*/) || [''])[0].length;
-    var s=t.slice(lead);
-    var p=parseQty(s);
-    if(!p) return null;
-    var firstLen=lead+p.len;
-    var rest=s.slice(p.len);
-    var dm=rest.match(/^(\s*[\u2013\u2014-]\s*)/);
-    if(dm){
-      var q=parseQty(rest.slice(dm[1].length));
-      if(q) return {v:p.v, len:firstLen, range:{dash:dm[1], v2:q.v, end:firstLen+dm[1].length+q.len}};
-    }
-    return {v:p.v, len:firstLen};
-  }
-  var HEADERS = ['For the sprouts'];
-  var items = [];
-  document.querySelectorAll('.ings li').forEach(function(li){
-    var txt = li.textContent.trim();
-    if(HEADERS.indexOf(txt) !== -1) return;
-    li.innerHTML = '<label><input type="checkbox"> <span>' + li.innerHTML + '</span></label>';
-    items.push({li: li, orig: li.querySelector('span').textContent});
-  });
-  var BASE = {serves: 4, label: 'Serves', unit: ''};
-  var out = document.querySelector('.serves-out');
-  function applyScale(f){
-    items.forEach(function(it){
-      var p = parseLead(it.orig);
-      if(!p) return;
-      var nt;
-      if(p.range){
-        nt = fmtQty(p.v*f) + p.range.dash + fmtQty(p.range.v2*f) + it.orig.slice(p.range.end);
-      } else {
-        nt = fmtQty(p.v*f) + it.orig.slice(p.len);
-      }
-      if(p.v*f > 1){ nt = nt.replace(' large egg ', ' large eggs ').replace(/ large egg$/, ' large eggs'); }
-      it.li.querySelector('span').textContent = nt;
-    });
-    if(out) out.textContent = BASE.label + ' ' + (BASE.serves*f) + (BASE.unit ? ' ' + BASE.unit : '');
-    document.querySelectorAll('.scaler button').forEach(function(b){ b.classList.toggle('on', parseInt(b.getAttribute('data-scale'),10)===f); });
-  }
-  document.querySelectorAll('.scaler button').forEach(function(b){
-    b.addEventListener('click', function(){ applyScale(parseInt(b.getAttribute('data-scale'),10)); });
-  });
-  applyScale(1);
-  var pb = document.getElementById('printBtn');
-  if(pb) pb.addEventListener('click', function(){ window.print(); });
-  var rb = document.getElementById('rateBox');
-  if(rb){
-    var seedAvg = parseFloat(rb.getAttribute('data-avg'));
-    var seedVotes = parseInt(rb.getAttribute('data-votes'), 10);
-    var rkey = rb.getAttribute('data-key');
-    var rtext = document.getElementById('rateText');
-    var stars = rb.querySelectorAll('.rate-stars button');
-    var curAvg = seedAvg, curVotes = seedVotes, myRate = null;
-    try{ var sv = parseInt(localStorage.getItem(rkey), 10); if(sv >= 1 && sv <= 5) myRate = sv; }catch(e){}
-    if(myRate){ curAvg = (seedAvg*seedVotes + myRate)/(seedVotes+1); curVotes = seedVotes+1; }
-    function paint(n){ stars.forEach(function(b,i){ b.classList.toggle('on', i < n); }); }
-    function show(){
-      paint(Math.round(curAvg));
-      rtext.textContent = curAvg.toFixed(1) + ' \u00b7 ' + curVotes + ' ratings' + (myRate ? ' \u00b7 Thanks for rating!' : '');
-    }
-    show();
-    stars.forEach(function(b){
-      var v = parseInt(b.getAttribute('data-v'), 10);
-      b.addEventListener('click', function(){
-        myRate = v;
-        curAvg = (seedAvg*seedVotes + v)/(seedVotes+1); curVotes = seedVotes+1;
-        try{ localStorage.setItem(rkey, String(v)); }catch(e){}
-        show();
-      });
-      b.addEventListener('mouseenter', function(){ paint(v); });
-      b.addEventListener('mouseleave', function(){ paint(Math.round(curAvg)); });
-    });
-  }
-})();
-</script>
-<nav class="bottomnav" aria-label="Mobile navigation">
-  <a href="index.html"><i>🏠</i><span>Home</span></a>
-  <a href="index.html#recipes"><i>🍽️</i><span>Recipes</span></a>
-  <a href="index.html#categories"><i>🗂️</i><span>Categories</span></a>
-  <a href="index.html#essentials"><i>🛒</i><span>Essentials</span></a>
-</nav>
 <!-- Adsterra Social Bar -->
 <script data-cfasync="false" src="https://bauval.org/14/53df16738d6094463b2a98f2e4e06209"></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "82ceca0fe24d4e1c9334ad4a2c461ff5"}'></script><!-- End Cloudflare Web Analytics -->

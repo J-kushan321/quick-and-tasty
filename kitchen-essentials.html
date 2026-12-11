@@ -1,0 +1,695 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Kitchen Essentials — Quick &amp; Tasty</title>
+<meta name="description" content="The tools behind the recipes — a skillet, knives, jars, an Instant Pot and five more kitchen picks, all on Amazon.">
+<meta name="p:domain_verify" content="9f3fcfaa1757df996eee567480ca74e5">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,500;1,6..72,600&family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --ink:#1C2A1F;--deep:#1F4630;--deep-2:#163322;--green:#B2EDB2;--green-mid:#7FC97F;
+  --section:#FFF6E0;--section-2:#FFFDF6;--line:#E7DFC8;--muted:#68736A;--star:#E9B400;
+  --pin:#B4232E;--amazon:#FF9900;--paper:#fff;
+}
+body[data-variant="green"]{--section:#E9F7E9;--section-2:#F7FCF7;--line:#D8E8D8}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Archivo",system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+button{font:inherit;cursor:pointer}
+a{color:var(--deep)}
+:focus-visible{outline:3px solid var(--green-mid);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+h1,h2,h3,.serif{font-family:"Newsreader",Georgia,serif;font-weight:600;line-height:1.05;margin:0;letter-spacing:-.01em}
+.ic{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;vertical-align:-3px}
+.ic.sm{width:15px;height:15px}.ic.lg{width:24px;height:24px}
+.sprite{position:absolute;width:0;height:0;overflow:hidden}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* ---- masthead: centred wordmark, ruled nav (magazine pattern) ---- */
+.masthead{border-bottom:1px solid var(--ink)}
+.mast-top{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px;padding:26px 0 20px}
+.mast-meta{font-size:.82rem;font-weight:600;color:var(--muted);line-height:1.45}
+.mast-meta b{color:var(--ink)}
+.wordmark{text-align:center;text-decoration:none;color:var(--ink)}
+.wordmark .name{font-family:"Newsreader",Georgia,serif;font-size:clamp(2.3rem,5.4vw,3.7rem);font-weight:700;line-height:1;letter-spacing:-.02em}
+.wordmark .name em{font-style:italic;font-weight:500;color:var(--deep)}
+.wordmark .tag{display:block;margin-top:7px;font-size:.78rem;font-weight:700;letter-spacing:.32em;text-transform:uppercase;color:var(--muted)}
+.mast-actions{display:flex;gap:10px;align-items:center;justify-content:flex-end}
+.icon-btn{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;display:grid;place-items:center;color:var(--ink)}
+.icon-btn:hover{border-color:var(--deep)}
+.saved-btn{border:1px solid var(--ink);background:#fff;border-radius:999px;padding:10px 18px;font-weight:700;display:inline-flex;gap:7px;align-items:center;min-height:44px}
+.saved-btn:hover{background:var(--section)}
+.saved-btn .ic{color:var(--pin)}
+.mast-nav{border-top:1px solid var(--line);display:flex;justify-content:center;gap:8px;flex-wrap:wrap}
+.mast-nav a{color:var(--ink);text-decoration:none;font-weight:700;font-size:.95rem;padding:13px 20px;display:inline-flex;gap:7px;align-items:center;border-bottom:3px solid transparent}
+.mast-nav a:hover{border-bottom-color:var(--green-mid);color:var(--deep)}
+
+/* ---- hero: editorial cover ---- */
+.hero{padding:52px 0 0}
+.hero-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:center}
+.hero-grid>*{min-width:0}
+.kicker{font-size:.8rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--deep);display:flex;align-items:center;gap:12px}
+.kicker::after{content:"";height:1px;background:var(--line);flex:1}
+.hero h1{font-size:clamp(3rem,6.2vw,5.1rem);margin:22px 0 20px}
+.hero h1 em{font-style:italic;font-weight:500;color:var(--deep)}
+.hero .lede{font-size:1.16rem;color:var(--muted);max-width:30rem;margin:0 0 30px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:1px solid var(--deep);border-radius:4px;
+  font-weight:700;text-decoration:none;padding:15px 30px;min-height:52px;background:var(--deep);color:#fff;transition:background .2s}
+.btn:hover{background:var(--deep-2)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.ghost:hover{background:var(--section)}
+.btn.pin{background:var(--pin);border-color:var(--pin)}
+.btn.amazon{background:var(--amazon);border-color:var(--amazon);color:#141414}
+.btn.amazon:hover{background:#F08C00}
+.hero-search{display:flex;align-items:center;gap:10px;border-bottom:2px solid var(--ink);margin-top:38px;padding-bottom:10px;max-width:32rem}
+.hero-search .ic{color:var(--deep)}
+.hero-search input{flex:1 1 0;width:0;min-width:0;border:0;outline:0;font:inherit;font-size:1.05rem;background:transparent;color:var(--ink)}
+.hero-search button{border:0;background:none;font-weight:800;color:var(--deep);padding:8px 4px;min-height:40px}
+.quick{display:flex;gap:8px 20px;flex-wrap:wrap;margin-top:16px;font-size:.93rem}
+.quick span{color:var(--muted);font-weight:600}
+.quick button{border:0;background:none;padding:4px 0;font-weight:700;color:var(--ink);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--green-mid);min-height:36px}
+.quick button:hover{color:var(--deep)}
+.cover{position:relative}
+.cover img{width:100%;aspect-ratio:4/3.55;object-fit:cover;border-radius:6px}
+.cover-card{position:absolute;left:22px;bottom:22px;right:22px;max-width:430px;background:#fff;border-radius:6px;padding:20px 22px;
+  box-shadow:0 18px 44px rgba(20,40,25,.20);text-align:left;border:0;width:calc(100% - 44px)}
+.cover-card .cat{font-size:.74rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--deep)}
+.cover-card h2{font-size:1.85rem;margin:6px 0 8px}
+.cover-card p{margin:0;color:var(--muted);font-size:.96rem}
+.cover-card .meta-line{margin-top:12px;font-weight:700;font-size:.92rem;display:flex;gap:16px;flex-wrap:wrap}
+.stars{color:var(--star);letter-spacing:2px}
+
+/* trending numbered strip */
+.trending{margin-top:56px;border-top:2px solid var(--ink);border-bottom:1px solid var(--line);padding:26px 0 30px}
+.trending h2{font-size:1.15rem;font-family:"Archivo",sans-serif;font-weight:800;letter-spacing:.14em;text-transform:uppercase;margin-bottom:20px}
+.trend-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}
+.trend{display:flex;gap:14px;text-align:left;background:none;border:0;padding:0;color:var(--ink);align-items:flex-start}
+.trend .no{font-family:"Newsreader",serif;font-style:italic;font-size:2.1rem;line-height:1;color:var(--green-mid)}
+.trend h3{font-size:1.28rem;margin-bottom:4px}
+.trend p{margin:0;color:var(--muted);font-size:.9rem;font-weight:600}
+.trend:hover h3{color:var(--deep);text-decoration:underline;text-underline-offset:4px}
+
+/* ---- sections ---- */
+section.block{padding:72px 0 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;border-bottom:2px solid var(--ink);padding-bottom:18px;margin-bottom:36px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(2.1rem,4vw,3.1rem)}
+.sec-head h2 em{font-style:italic;font-weight:500;color:var(--deep)}
+.sec-head p{color:var(--muted);margin:0;max-width:26rem;font-size:1rem}
+
+/* categories: circular index */
+.cat-row{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:26px}
+.cat{background:none;border:0;padding:0;text-align:center;color:var(--ink)}
+.cat img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:50%;transition:transform .25s}
+.cat:hover img{transform:scale(1.035)}
+.cat h3{font-size:1.32rem;margin:16px 0 2px}
+.cat p{margin:0;color:var(--muted);font-size:.88rem;font-weight:600}
+.cat:hover h3{color:var(--deep);text-decoration:underline;text-underline-offset:4px}
+
+.ad-slot{margin:56px 0 0;border:1px dashed var(--line);border-radius:6px;padding:30px 20px;text-align:center;color:var(--muted);background:var(--section-2)}
+.ad-slot b{letter-spacing:.3em;font-size:.74rem}
+.ad-slot p{margin:8px 0 0;font-size:.92rem}
+
+/* recipe index: borderless editorial cards */
+.filters{display:flex;gap:4px;flex-wrap:wrap;border-bottom:1px solid var(--line);margin-bottom:14px}
+.filters button{border:0;background:none;padding:12px 16px;font-weight:700;color:var(--muted);border-bottom:3px solid transparent;margin-bottom:-1px;min-height:46px}
+.filters button:hover{color:var(--ink)}
+.filters button[aria-pressed="true"]{color:var(--deep);border-bottom-color:var(--deep)}
+.showing{color:var(--muted);font-size:.94rem;margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px 34px}
+.card{display:flex;flex-direction:column}
+.card .thumb{position:relative}
+.card .thumb img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px}
+.heart{position:absolute;top:12px;right:12px;width:42px;height:42px;border-radius:50%;border:0;background:rgba(255,255,255,.95);color:#8a938a;display:grid;place-items:center}
+.heart .ic{width:20px;height:20px}
+.heart[aria-pressed="true"]{color:#D81E4E}
+.heart[aria-pressed="true"] .ic{fill:#D81E4E;stroke:#D81E4E}
+.card .cat-label{margin-top:18px;font-size:.74rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--deep)}
+.card h3{font-size:1.62rem;margin:6px 0 8px}
+.card .desc{color:var(--muted);margin:0 0 14px;font-size:.98rem;flex:1}
+.meta{display:flex;gap:16px;flex-wrap:wrap;font-size:.9rem;font-weight:700;border-top:1px solid var(--line);padding-top:13px}
+.meta span{display:inline-flex;gap:6px;align-items:center}
+.meta .ic{color:var(--deep)}
+.meta .rate i{font-style:normal;color:var(--star)}
+.card .actions{display:flex;gap:22px;align-items:center;margin-top:14px}
+.link-btn{border:0;background:none;padding:6px 0;font-weight:800;color:var(--deep);display:inline-flex;gap:7px;align-items:center;min-height:40px;
+  text-decoration:underline;text-underline-offset:5px;text-decoration-color:var(--green-mid)}
+.link-btn:hover{color:var(--ink)}
+.link-btn.pin-link{color:var(--pin);text-decoration-color:#E8A7AD}
+.empty{display:none;background:var(--section);border-radius:6px;padding:38px;text-align:center;color:var(--muted);font-weight:600}
+
+/* about / promise split */
+.promise{margin-top:84px;background:var(--section);padding:72px 0}
+.promise-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:center}
+.promise img{width:100%;aspect-ratio:4/3.1;object-fit:cover;border-radius:6px}
+.promise h2{font-size:clamp(2.2rem,4.2vw,3.3rem);margin:16px 0 18px}
+.promise h2 em{font-style:italic;font-weight:500;color:var(--deep)}
+.promise p{color:#4c584e;font-size:1.08rem;margin:0 0 16px;max-width:32rem}
+.stats{display:flex;gap:44px;flex-wrap:wrap;margin:30px 0 34px;border-top:1px solid var(--line);padding-top:24px}
+.stats div b{font-family:"Newsreader",serif;font-size:2.3rem;font-weight:700;display:block;line-height:1}
+.stats div span{color:var(--muted);font-weight:600;font-size:.9rem}
+
+/* shop teaser: dark editorial band */
+.shop-band{margin-top:84px;background:var(--deep-2);color:#EDF4ED;padding:72px 0}
+.shop-band .sec-head{border-bottom-color:rgba(255,255,255,.85)}
+.shop-band .sec-head h2{color:#fff}
+.shop-band .sec-head h2 em{color:var(--green)}
+.shop-band .sec-head p{color:#B9CBB9}
+.ess{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px}
+.ess article{display:flex;flex-direction:column}
+.ess img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:6px}
+.ess h3{font-size:1.5rem;color:#fff;margin:18px 0 8px}
+.ess p{color:#B9CBB9;margin:0 0 16px;flex:1}
+.ess .row{display:flex;align-items:center;justify-content:space-between;gap:14px;border-top:1px solid rgba(255,255,255,.22);padding-top:15px}
+.price{font-weight:800;font-size:1.12rem}
+.price small{color:var(--muted);font-weight:600;font-size:.78rem;display:block}
+.shop-band .price small{color:#9DB59D}
+.ess a{color:var(--green);font-weight:800;text-decoration:none;display:inline-flex;gap:6px;align-items:center;padding:6px 0}
+.ess a:hover{text-decoration:underline;text-underline-offset:4px}
+.shop-band-cta{display:flex;gap:20px;flex-wrap:wrap;align-items:center;margin-top:44px}
+.shop-band-cta p{margin:0;font-weight:600;color:#D7E4D7;flex:1 1 300px}
+.btn.light{background:#fff;border-color:#fff;color:var(--deep-2)}
+.btn.light:hover{background:var(--green)}
+
+/* what's new note */
+.new-note{padding:72px 0 84px}
+.new-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px;margin-top:8px}
+.new-grid article{border-top:2px solid var(--ink);padding-top:20px}
+.new-grid .no{font-family:"Newsreader",serif;font-style:italic;font-size:1.6rem;color:var(--green-mid)}
+.new-grid h3{font-size:1.45rem;margin:8px 0 10px}
+.new-grid p{margin:0;color:var(--muted)}
+.swatches{display:flex;gap:10px;flex-wrap:wrap;margin-top:36px}
+.swatch{flex:1 1 140px;border:1px solid var(--line);border-radius:6px;padding:16px 14px 12px;font-weight:800;font-size:.9rem}
+.swatch small{display:block;font-weight:600;opacity:.75}
+
+/* ---- recipe page ---- */
+.recipe{padding:44px 0 84px}
+.crumbs{display:flex;gap:9px;align-items:center;flex-wrap:wrap;font-size:.92rem;color:var(--muted);font-weight:600}
+.crumbs a{color:var(--muted);text-decoration:none;display:inline-flex;gap:5px;align-items:center}
+.crumbs a:hover{color:var(--deep)}
+.crumbs b{color:var(--ink)}
+.recipe-head{max-width:820px;margin:44px auto 0;text-align:center}
+.recipe-head .cat-label{font-size:.78rem;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--deep)}
+.recipe-head h1{font-size:clamp(2.7rem,6vw,4.6rem);margin:16px 0 18px}
+.recipe-head .lede{font-family:"Newsreader",serif;font-style:italic;font-size:1.35rem;color:#4c584e;margin:0 auto;max-width:38rem;line-height:1.45}
+.rate-row{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;margin:24px 0 0}
+.rate-stars{display:flex;gap:2px}
+.rate-stars button{border:0;background:none;font-size:1.65rem;line-height:1;padding:4px;color:#D9DCD4;min-width:40px;min-height:40px}
+.rate-stars button.on{color:var(--star)}
+.rate-row b{font-size:1.05rem}.rate-row span{color:var(--muted)}
+.meta-table{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:2px solid var(--ink);border-bottom:1px solid var(--line);
+  margin:38px auto 0;max-width:980px}
+.meta-table div{padding:18px 10px;text-align:center;border-left:1px solid var(--line)}
+.meta-table div:first-child{border-left:0}
+.meta-table small{display:block;font-size:.72rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:5px}
+.meta-table b{font-family:"Newsreader",serif;font-size:1.3rem}
+.recipe-hero{max-width:1080px;margin:40px auto 0}
+.recipe-hero img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:6px}
+.recipe-hero figcaption{color:var(--muted);font-size:.9rem;margin-top:12px;text-align:center}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin:32px 0 0}
+.recipe-intro{max-width:720px;margin:56px auto 0;font-size:1.12rem;color:#354237}
+.recipe-intro h2{font-size:2.1rem;margin-bottom:16px;color:var(--ink)}
+.recipe-cols{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:64px;max-width:1080px;margin:64px auto 0;align-items:start}
+.ingredients{background:var(--section);border-radius:6px;padding:32px 30px;position:sticky;top:18px}
+.ingredients h2{font-size:1.9rem;margin-bottom:6px}
+.ingredients .serves{color:var(--muted);font-weight:600;margin:0 0 20px}
+.ingredients h3{font-family:"Archivo",sans-serif;font-size:.78rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--deep);margin:22px 0 10px}
+.ingredients ul{margin:0;padding:0;list-style:none}
+.ingredients li{padding:9px 0;border-bottom:1px solid var(--line);font-size:1.02rem;display:flex;gap:10px}
+.ingredients li:last-child{border-bottom:0}
+.ingredients li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--green-mid);flex:none;margin-top:9px}
+.method h2{font-size:2.3rem;margin-bottom:8px}
+.step{display:grid;grid-template-columns:64px minmax(0,1fr);gap:22px;padding:30px 0;border-bottom:1px solid var(--line)}
+.step:last-child{border-bottom:0}
+.step .num{font-family:"Newsreader",serif;font-style:italic;font-size:2.6rem;line-height:1;color:var(--green-mid)}
+.step h3{font-size:1.5rem;margin:4px 0 8px}
+.step p{margin:0;color:#3d4a3f;font-size:1.05rem}
+.step img{border-radius:6px;margin-top:18px;width:100%;aspect-ratio:3/2;object-fit:cover}
+.recipe-lower{max-width:820px;margin:20px auto 0}
+.recipe-lower h2{font-size:2.1rem;margin:52px 0 16px}
+.recipe-lower p{font-size:1.06rem;color:#354237}
+.serve{display:grid;grid-template-columns:1fr 1fr;gap:0 40px;padding:0;list-style:none;margin:0}
+.serve li{padding:15px 0;border-bottom:1px solid var(--line);font-weight:600}
+.plain-list{padding:0;list-style:none;margin:0}
+.plain-list li{padding:13px 0;border-bottom:1px solid var(--line);font-size:1.04rem;color:#354237}
+.plain-list li b{color:var(--ink)}
+details{border-bottom:1px solid var(--line)}
+details:first-of-type{border-top:1px solid var(--line)}
+summary{font-family:"Newsreader",serif;font-size:1.3rem;font-weight:600;cursor:pointer;padding:18px 0;min-height:44px}
+details p{margin:0 0 18px;color:var(--muted)}
+.tool-card{display:grid;grid-template-columns:220px minmax(0,1fr) auto;gap:26px;align-items:center;background:var(--section);border-radius:6px;padding:22px;margin-top:20px}
+.tool-card img{width:100%;height:150px;object-fit:cover;border-radius:4px}
+.tool-card h3{font-size:1.5rem;margin-bottom:6px}
+.tool-card p{margin:0;color:#4c584e}
+
+/* ---- shop page ---- */
+.shop{padding:44px 0 84px}
+.shop-head{max-width:860px;margin:44px 0 0}
+.shop-head h1{font-size:clamp(2.7rem,6vw,4.6rem);margin:16px 0 18px}
+.shop-head h1 em{font-style:italic;font-weight:500;color:var(--deep)}
+.shop-head .lede{font-size:1.16rem;color:var(--muted);margin:0;max-width:40rem}
+.disclosure-box{display:flex;gap:14px;align-items:flex-start;border:1px solid var(--line);border-left:4px solid var(--green-mid);
+  border-radius:6px;padding:18px 20px;margin:32px 0 0;font-size:.97rem;color:#3d4a3f;background:var(--section-2);max-width:860px}
+.disclosure-box .ic{color:var(--deep);margin-top:2px}
+.trust{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px;margin:52px 0 8px}
+.trust div{border-top:2px solid var(--ink);padding-top:18px}
+.trust .ic{color:var(--deep)}
+.trust b{display:block;font-family:"Newsreader",serif;font-size:1.4rem;margin:10px 0 6px}
+.trust p{margin:0;color:var(--muted)}
+.prod-list{margin-top:8px}
+.prod{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;padding:44px 0;border-bottom:1px solid var(--line);align-items:center}
+.prod:first-child{border-top:1px solid var(--line)}
+.prod .thumb{position:relative}
+.prod .thumb img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px}
+.prod .thumb img.contain{object-fit:contain;background:#F4F4F0}
+.prod .pick{position:absolute;top:14px;left:14px;background:var(--ink);color:#fff;font-weight:800;font-size:.72rem;
+  letter-spacing:.1em;text-transform:uppercase;padding:8px 13px;border-radius:4px;display:inline-flex;gap:6px;align-items:center}
+.prod .pick .ic{color:var(--green)}
+.prod .no{font-family:"Newsreader",serif;font-style:italic;font-size:1.7rem;color:var(--green-mid)}
+.prod .cat-label{font-size:.74rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--deep);margin-left:12px}
+.prod h3{font-size:clamp(1.8rem,3vw,2.4rem);margin:8px 0 10px}
+.prod .rating{display:flex;gap:9px;align-items:center;font-weight:700}
+.prod .rating span{color:var(--muted);font-weight:600}
+.prod .desc{color:var(--muted);margin:12px 0 0;font-size:1.05rem}
+.prod ul{margin:18px 0 0;padding:0;list-style:none;display:grid;gap:9px}
+.prod li{display:flex;gap:10px;align-items:flex-start}
+.prod li .ic{color:var(--deep);margin-top:3px}
+.prod .best-for{margin-top:18px;font-weight:700;background:var(--section);border-radius:4px;padding:12px 16px}
+.prod .buy{display:flex;gap:20px;align-items:center;flex-wrap:wrap;margin-top:24px}
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px}
+.how article{border-top:2px solid var(--ink);padding-top:20px}
+.how .num{font-family:"Newsreader",serif;font-style:italic;font-size:1.8rem;color:var(--green-mid)}
+.how h3{font-size:1.5rem;margin:8px 0 10px}
+.how p{margin:0;color:var(--muted)}
+.shop-faq{max-width:820px}
+.cta-band{background:var(--deep-2);color:#EDF4ED;border-radius:6px;padding:44px;margin-top:64px;display:flex;gap:24px;flex-wrap:wrap;align-items:center}
+.cta-band h2{color:#fff;font-size:clamp(1.9rem,3.4vw,2.6rem);margin-bottom:10px}
+.cta-band p{margin:0;color:#B9CBB9;max-width:34rem}
+.cta-band .grow{flex:1 1 300px}
+
+/* ---- footer: light, big wordmark ---- */
+footer.site{border-top:2px solid var(--ink);background:var(--section-2);padding:60px 0 0;margin-top:0}
+.foot-word{font-family:"Newsreader",serif;font-size:clamp(2.6rem,6vw,4.4rem);font-weight:700;line-height:1;text-align:center}
+.foot-word em{font-style:italic;font-weight:500;color:var(--deep)}
+.foot-tag{text-align:center;color:var(--muted);font-weight:600;margin:12px 0 48px}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:40px;padding-bottom:44px;border-top:1px solid var(--line);padding-top:40px}
+footer.site p{color:var(--muted);max-width:24rem;margin:0}
+footer.site h3{font-family:"Archivo",sans-serif;font-weight:800;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;margin-bottom:16px}
+footer.site nav{display:grid;gap:4px}
+footer.site nav a{color:var(--ink);text-decoration:none;font-weight:600;padding:5px 0;display:inline-flex;gap:7px;align-items:center}
+footer.site nav a:hover{color:var(--deep);text-decoration:underline;text-underline-offset:4px}
+.foot-bottom{border-top:1px solid var(--line);padding:20px 0 30px;display:flex;gap:14px;flex-wrap:wrap;justify-content:space-between;color:var(--muted);font-size:.9rem}
+.foot-bottom p{margin:0;max-width:none}
+
+.toast{position:fixed;left:50%;bottom:calc(22px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  transform:translate(-50%,80px);background:var(--ink);color:#fff;font-weight:700;padding:14px 22px;border-radius:6px;
+  box-shadow:0 16px 36px rgba(0,0,0,.25);opacity:0;transition:.3s;z-index:90;max-width:92vw;text-align:center}
+.toast.show{transform:translate(-50%,0);opacity:1}
+
+@media (max-width:1020px){
+  .hero-grid{grid-template-columns:minmax(0,1fr);gap:40px}
+  .trend-grid{grid-template-columns:1fr 1fr}
+  .cat-row{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .grid,.ess,.new-grid,.trust,.how{grid-template-columns:1fr 1fr}
+  .promise-grid{grid-template-columns:minmax(0,1fr);gap:36px}
+  .recipe-cols{grid-template-columns:minmax(0,1fr);gap:44px}
+  .ingredients{position:static}
+  .prod{grid-template-columns:minmax(0,1fr);gap:26px}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .mast-top{grid-template-columns:1fr auto}
+  .mast-meta{display:none}
+}
+@media (max-width:620px){
+  .wrap{padding:0 18px}
+  .mast-top{padding:20px 0 16px}
+  .wordmark{text-align:left}
+  .wordmark .tag{letter-spacing:.2em}
+  .saved-btn{padding:9px 13px}
+  .mast-nav{justify-content:flex-start}
+  .mast-nav a{padding:12px 12px;font-size:.9rem}
+  .hero{padding-top:36px}
+  .cover img{aspect-ratio:4/4.4}
+  .cover-card{left:12px;right:12px;bottom:12px;width:calc(100% - 24px);padding:16px 18px}
+  .cover-card h2{font-size:1.5rem}
+  .trend-grid,.grid,.ess,.new-grid,.trust,.how,.serve{grid-template-columns:1fr}
+  .cat-row{gap:20px 16px}
+  .cat h3{font-size:1.12rem}
+  section.block{padding-top:54px}
+  .meta-table{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .meta-table div{border-top:1px solid var(--line)}
+  .meta-table div:nth-child(-n+3){border-top:0}
+  .meta-table div:nth-child(4){border-left:0}
+  .step{grid-template-columns:44px minmax(0,1fr);gap:14px}
+  .step .num{font-size:2rem}
+  .tool-card{grid-template-columns:minmax(0,1fr)}
+  .tool-card img{height:190px}
+  .cta-band{padding:30px 24px}
+  .foot-grid{grid-template-columns:1fr}
+  .stats{gap:28px}
+}
+
+/* ---- live-site additions (not in the preview) ---- */
+.card h3 a{color:var(--ink);text-decoration:none}
+.card h3 a:hover{color:var(--deep);text-decoration:underline;text-underline-offset:4px}
+.trend{text-decoration:none}
+.menu-btn{display:none}
+@media (max-width:700px){
+  .menu-btn{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;flex:none;border:1px solid var(--line);background:#fff;border-radius:50%;cursor:pointer;color:var(--ink)}
+  .mast-nav{display:none}
+  header.menu-open .mast-nav{display:flex;flex-direction:column;align-items:stretch}
+  header.menu-open .mast-nav a{padding:13px 20px;border-bottom:1px solid var(--line)}
+  :root{--bottom-padding:62px}
+}
+.bottomnav{display:none}
+@media (max-width:700px){
+  .bottomnav{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff;border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
+  .bottomnav a{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;color:var(--ink);text-decoration:none;font-size:.72rem;font-weight:700;padding:6px 2px}
+  .bottomnav a .ic{color:var(--deep)}
+  .bottomnav a[aria-current="page"]{color:var(--deep)}
+}
+.scaler{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:0 0 20px}
+.scaler span{font-weight:700}
+.scaler button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 14px;font:inherit;font-weight:700;cursor:pointer;min-height:38px}
+.scaler button.on{background:var(--deep);color:#fff;border-color:var(--deep)}
+.scaler .serves-out{font-weight:700;margin-left:4px}
+.ingredients li::before{content:none}
+.ingredients li label{cursor:pointer;display:flex;gap:10px;align-items:flex-start;width:100%}
+.ingredients li input{accent-color:var(--deep);width:16px;height:16px;flex:none;margin-top:3px}
+.ingredients li input:checked + span{opacity:.55;text-decoration:line-through}
+.ingredients li.ing-group{padding:4px 0 0;border-bottom:0}
+.ing-img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:6px;margin-bottom:22px}
+.callout{background:var(--section);border-left:4px solid var(--green-mid);border-radius:6px;padding:18px 20px;margin:28px 0;font-size:1.02rem}
+.callout p{margin:0}
+.filters select{margin-left:auto;border:1px solid var(--line);background:#fff;border-radius:4px;padding:10px 12px;font:inherit;font-weight:700;color:var(--ink);min-height:44px}
+.saved-btn[aria-pressed="true"]{background:var(--section)}
+@media print{
+  .masthead,.ad-slot,footer.site,.btn,.scaler,.bottomnav,.cta-row,.toast,.hero-search,.quick,.cover-card{display:none !important}
+  body{background:#fff;padding-bottom:0}
+  img{display:none}
+  .ingredients{position:static}
+  .recipe-cols{display:block}
+  .recipe-hero{display:none}
+}
+</style>
+</head>
+<body data-variant="cream">
+<svg class="sprite" aria-hidden="true"><defs>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.5-4.5"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/><path d="M16 5.2a3.5 3.5 0 0 1 0 6.6M17.5 14.7c2 .7 3.5 2.5 3.5 5.3"/></symbol>
+<symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20.5C7 16.5 3 13.3 3 9.3A4.8 4.8 0 0 1 12 6a4.8 4.8 0 0 1 9 3.3c0 4-4 7.2-9 11.2z"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M9 4h6l-1 6 3.5 3.5V16h-11v-2.5L10 10 9 4z"/><path d="M12 16v5"/></symbol>
+<symbol id="i-arrow-r" viewBox="0 0 24 24"><path d="M4 12h15M14 6l6 6-6 6"/></symbol>
+<symbol id="i-arrow-l" viewBox="0 0 24 24"><path d="M20 12H5M10 6l-6 6 6 6"/></symbol>
+<symbol id="i-arrow-d" viewBox="0 0 24 24"><path d="M12 4v15M6 14l6 6 6-6"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></symbol>
+<symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1.2 12.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8L5 8z"/><path d="M8.5 11V6.5a3.5 3.5 0 0 1 7 0V11"/></symbol>
+<symbol id="i-ext" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4L11 13M19 13v6a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h6"/></symbol>
+<symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.5h.01"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 2.8V12c0 4.4-3 7.4-7 9-4-1.6-7-4.6-7-9V5.8L12 3z"/><path d="M9 11.8l2.2 2.2L15.5 9.5"/></symbol>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7M6 9.5V20h12V9.5"/></symbol>
+<symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="5.5"/><path d="M8.8 13.5L7 21l5-2.6L17 21l-1.8-7.5"/></symbol>
+<symbol id="i-chef" viewBox="0 0 24 24"><path d="M7 13.5A4.5 4.5 0 1 1 8.6 5a5.5 5.5 0 0 1 6.8 0A4.5 4.5 0 1 1 17 13.5V18H7v-4.5z"/><path d="M7 21h10"/></symbol>
+<symbol id="i-save" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4.2L6 21V3z"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/></symbol>
+<symbol id="i-print" viewBox="0 0 24 24"><path d="M7 8V3h10v5M7 17H4a1 1 0 0 1-1-1v-5a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v5a1 1 0 0 1-1 1h-3M7 14h10v7H7z"/></symbol></defs></svg>
+<header class="masthead">
+  <div class="wrap">
+    <div class="mast-top">
+      <p class="mast-meta"><b>108 recipes</b> · 6 categories<br>New recipes every week</p>
+      <a class="wordmark" href="index.html">
+        <span class="name">Quick <em>&amp;</em> Tasty</span>
+        <span class="tag">Easy &amp; Quick Recipes</span>
+      </a>
+      <div class="mast-actions">
+        <a class="icon-btn" href="index.html#recipes" aria-label="Search recipes"><svg class="ic" aria-hidden="true"><use href="#i-search"/></svg></a>
+        <a class="saved-btn" id="savedPill" href="index.html"><svg class="ic sm" aria-hidden="true"><use href="#i-heart"/></svg>Saved · <span id="savedCount">0</span></a>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Menu" aria-expanded="false"><svg class="ic" aria-hidden="true"><use href="#i-menu"/></svg></button>
+      </div>
+    </div>
+    <nav class="mast-nav" aria-label="Site">
+      <a href="index.html">Home</a>
+      <a href="index.html#recipes">Recipes</a>
+      <a href="index.html#categories">Categories</a>
+      <a href="kitchen-essentials.html"><svg class="ic sm" aria-hidden="true"><use href="#i-bag"/></svg>Kitchen Essentials</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="shop">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="index.html"><svg class="ic sm" aria-hidden="true"><use href="#i-home"/></svg>Home</a><span>›</span>
+        <b>Kitchen Essentials</b>
+      </nav>
+
+      <div class="shop-head">
+        <p class="kicker">Shop our kitchen</p>
+        <h1>The tools behind <em>the recipes.</em></h1>
+        <p class="lede">Nine tools we actually use — a skillet for one-pan dinners, knives that make prep fast, jars for meal prep, a little Instant Pot, and five more picks for coffee, matcha and knife care.</p>
+        <div class="disclosure-box">
+          <svg class="ic lg" aria-hidden="true"><use href="#i-info"/></svg>
+          <span><b>Affiliate disclosure:</b> As an Amazon Associate, Quick &amp; Tasty earns from qualifying purchases made through the links on this page — at no extra cost to you. Prices and availability can change on Amazon, so please check the current price before you buy.</span>
+        </div>
+      </div>
+
+      <div class="trust">
+        <div><svg class="ic lg" aria-hidden="true"><use href="#i-chef"/></svg><b>Picked for our recipes</b><p>Every item here earns its place in the recipes on this site — nothing random.</p></div>
+        <div><svg class="ic lg" aria-hidden="true"><use href="#i-shield"/></svg><b>Secure Amazon checkout</b><p>You buy directly from Amazon, with Amazon’s delivery and returns.</p></div>
+        <div><svg class="ic lg" aria-hidden="true"><use href="#i-award"/></svg><b>Highly rated picks</b><p>Only tools with strong reviews make this list — rated by buyers and independent reviewers.</p></div>
+      </div>
+
+      <section class="block">
+        <div class="sec-head">
+          <h2>Our <em>essentials</em></h2>
+          <p>Filter by what you need, then tap through to Amazon for the current price and full details.</p>
+        </div>
+        <div class="filters" id="shop-filters" role="group" aria-label="Filter products by category"><button type="button" data-name="All" aria-pressed="true">All</button><button type="button" data-name="Cookware" aria-pressed="false">Cookware</button><button type="button" data-name="Prep" aria-pressed="false">Prep</button><button type="button" data-name="Storage" aria-pressed="false">Storage</button><button type="button" data-name="Appliances" aria-pressed="false">Appliances</button><button type="button" data-name="Drinks" aria-pressed="false">Drinks</button></div>
+        <p class="showing" id="shop-showing">9 of 9 essentials shown.</p>
+        <div class="prod-list" id="prod-grid"><article class="prod" data-cat="Appliances">
+      <div class="thumb"><img src="images/ess-instant-pot.webp" alt="Instant Pot Rio Mini 4-quart multi-cooker" loading="lazy" decoding="async">
+      <span class="pick"><svg class="ic sm" aria-hidden="true"><use href="#i-award"/></svg>Best for small kitchens</span></div>
+      <div><span class="no">No. 1</span><span class="cat-label">Appliances</span><h3>Instant Pot Rio Mini 4-Quart 7-in-1</h3>
+      <div class="rating"><span class="stars">★★★★★</span>4.6 <span>on Amazon</span></div>
+      <p class="desc">A compact 7-in-1 multi-cooker that pressure cooks, slow cooks, sautés and makes rice — weeknight dinners without a pile of pans.</p>
+      <ul><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>Pressure cook, slow cook, sauté, rice, steam and yogurt in one pot</span></li><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>4-quart size suits small kitchens and smaller households</span></li><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>Hands-off cooking while you get on with your evening</span></li></ul>
+      <div class="best-for">Best for: busy weeknights and small kitchens</div>
+      <div class="buy"><a class="btn amazon" href="https://link.amazon/B03qoRKYr" target="_blank" rel="noopener sponsored"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg>Check price on Amazon <svg class="ic sm" aria-hidden="true"><use href="#i-ext"/></svg></a></div></div>
+    </article>
+<article class="prod" data-cat="Cookware">
+      <div class="thumb"><img src="images/ess-skillet.webp" alt="Cast-iron skillet with roasted vegetables" loading="lazy" decoding="async">
+      <span class="pick"><svg class="ic sm" aria-hidden="true"><use href="#i-award"/></svg>Our one-pan hero</span></div>
+      <div><span class="no">No. 2</span><span class="cat-label">Cookware</span><h3>Lodge Cast-Iron Skillet, 10.25 inch</h3>
+      <div class="rating"><span class="stars">★★★★★</span>4.8 <span>on Amazon</span></div>
+      <p class="desc">A great pan for one-pan dinners. It sears chicken and salmon beautifully and goes straight from the stove to the table.</p>
+      <ul><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>Deep, even sear for chicken, salmon and steaks</span></li><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>Oven-safe — finish a dish in the oven, serve in the pan</span></li><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>Built to last for decades, not seasons</span></li></ul>
+      <div class="best-for">Best for: Creamy Garlic Chicken and one-pan dinners</div>
+      <div class="buy"><a class="btn amazon" href="https://link.amazon/B08iqL6K2" target="_blank" rel="noopener sponsored"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg>Check price on Amazon <svg class="ic sm" aria-hidden="true"><use href="#i-ext"/></svg></a></div></div>
+    </article>
+<article class="prod" data-cat="Prep">
+      <div class="thumb"><img src="images/ess-knives.webp" alt="Chef&#x27;s knife set in a block" loading="lazy" decoding="async">
+      <span class="pick"><svg class="ic sm" aria-hidden="true"><use href="#i-award"/></svg>Fastest prep upgrade</span></div>
+      <div><span class="no">No. 3</span><span class="cat-label">Prep</span><h3>Astercook 15-Piece Knife Set</h3>
+      <div class="rating"><span class="stars">★★★★★</span>4.8 <span>on Amazon</span></div>
+      <p class="desc">A full set for everyday prep, so chopping onions, herbs and chicken takes minutes — the difference between a 15-minute recipe and a 30-minute one.</p>
+      <ul><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>A knife for every job, from bread to paring</span></li><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>Safer, faster chopping than a dull single knife</span></li><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>Keeps the counter tidy with everything in one place</span></li></ul>
+      <div class="best-for">Best for: everyday chopping and meal prep</div>
+      <div class="buy"><a class="btn amazon" href="https://link.amazon/B07oMpyk7" target="_blank" rel="noopener sponsored"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg>Check price on Amazon <svg class="ic sm" aria-hidden="true"><use href="#i-ext"/></svg></a></div></div>
+    </article>
+<article class="prod" data-cat="Storage">
+      <div class="thumb"><img src="images/ess-jars.webp" alt="Glass meal-prep jars with oats and fruit" loading="lazy" decoding="async">
+      <span class="pick"><svg class="ic sm" aria-hidden="true"><use href="#i-award"/></svg>Meal-prep favourite</span></div>
+      <div><span class="no">No. 4</span><span class="cat-label">Storage</span><h3>SECLENT Glass Oats Jars, 16 oz (6-Pack)</h3>
+      <div class="rating"><span class="stars">★★★★★</span>4.5 <span>on Amazon</span></div>
+      <p class="desc">Overnight oats, salads and smoothies stay fresh for days in glass — and they photograph beautifully for Pinterest.</p>
+      <ul><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>16 oz size is right for overnight oats and salads</span></li><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>Glass keeps food fresh without plastic flavours</span></li><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>Six jars cover a full week of breakfasts</span></li></ul>
+      <div class="best-for">Best for: overnight oats and grab-and-go breakfasts</div>
+      <div class="buy"><a class="btn amazon" href="https://link.amazon/B038tdVU0" target="_blank" rel="noopener sponsored"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg>Check price on Amazon <svg class="ic sm" aria-hidden="true"><use href="#i-ext"/></svg></a></div></div>
+    </article>
+<article class="prod" data-cat="Drinks">
+      <div class="thumb"><img src="images/ess-matcha-whisk-set.webp" alt="Matcha whisk set with a bamboo whisk, ceramic bowl and scoop" loading="lazy" decoding="async">
+      <span class="pick"><svg class="ic sm" aria-hidden="true"><use href="#i-award"/></svg>#2 Best Seller in Matcha Sets</span></div>
+      <div><span class="no">No. 5</span><span class="cat-label">Drinks</span><h3>Jade Leaf Complete Matcha Whisk Set</h3>
+      <div class="rating"><span class="stars">★★★★★</span>4.5 <span>on Amazon</span></div>
+      <p class="desc">A complete matcha set with a hand-cut bamboo whisk, ceramic bowl and scoop — everything needed to whisk smooth, frothy matcha at home.</p>
+      <ul><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>4.5 stars from around 11,200 reviews on Amazon</span></li><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>Hand-cut bamboo whisk (chasen) for smooth, clump-free matcha</span></li><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>Bowl and scoop included — a complete starter set</span></li></ul>
+      <div class="best-for">Best for: iced matcha lattes and morning matcha</div>
+      <div class="buy"><a class="btn amazon" href="https://www.amazon.com/dp/B09BQ81MK8?tag=quickandtas0c-20" target="_blank" rel="noopener sponsored"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg>Check price on Amazon <svg class="ic sm" aria-hidden="true"><use href="#i-ext"/></svg></a></div></div>
+    </article>
+<article class="prod" data-cat="Drinks">
+      <div class="thumb"><img src="images/ess-burr-grinder.webp" alt="Manual coffee burr grinder with a hand crank next to coffee beans" loading="lazy" decoding="async">
+      <span class="pick"><svg class="ic sm" aria-hidden="true"><use href="#i-award"/></svg>Best budget grinder</span></div>
+      <div><span class="no">No. 6</span><span class="cat-label">Drinks</span><h3>TIMEMORE Chestnut C2S Manual Burr Grinder</h3>
+      <div class="rating"><span class="stars">★★★★★</span>4.5 <span>on Amazon</span></div>
+      <p class="desc">A compact manual burr grinder for fresh coffee at home — grind only what you need, right before brewing.</p>
+      <ul><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>Rated 4.5 out of 5 in independent testing</span></li><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>Consistent grind for pour-over and French press</span></li><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>Compact, quiet and easy to take anywhere</span></li></ul>
+      <div class="best-for">Best for: pour-over and French press (not recommended for espresso)</div>
+      <div class="buy"><a class="btn amazon" href="https://www.amazon.com/dp/B0CGTYT12R?tag=quickandtas0c-20" target="_blank" rel="noopener sponsored"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg>Check price on Amazon <svg class="ic sm" aria-hidden="true"><use href="#i-ext"/></svg></a></div></div>
+    </article>
+<article class="prod" data-cat="Prep">
+      <div class="thumb"><img src="images/ess-whetstone-kit.webp" alt="Knife sharpening whetstone kit with an angle guide" loading="lazy" decoding="async">
+      <span class="pick"><svg class="ic sm" aria-hidden="true"><use href="#i-award"/></svg>Knife care essential</span></div>
+      <div><span class="no">No. 7</span><span class="cat-label">Prep</span><h3>Sharp Pebble 1000/6000 Whetstone Kit</h3>
+      
+      <p class="desc">A two-sided sharpening stone kit that brings dull knives back to life — sharp knives make every recipe faster and safer.</p>
+      <ul><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>1000 grit to sharpen, 6000 grit to polish to a fine edge</span></li><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>Angle guides for 15°, 17°, 20° and 22° — no guesswork</span></li><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>Around 3,000 bought a month on Amazon</span></li></ul>
+      <div class="best-for">Best for: keeping the Astercook knives sharp</div>
+      <div class="buy"><a class="btn amazon" href="https://www.amazon.com/dp/B01FZZUL30?tag=quickandtas0c-20" target="_blank" rel="noopener sponsored"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg>Check price on Amazon <svg class="ic sm" aria-hidden="true"><use href="#i-ext"/></svg></a></div></div>
+    </article>
+<article class="prod" data-cat="Storage">
+      <div class="thumb"><img src="images/ess-stretch-lids.webp" alt="Silicone stretch lids in different sizes over glass bowls" loading="lazy" decoding="async">
+      <span class="pick"><svg class="ic sm" aria-hidden="true"><use href="#i-award"/></svg>Fridge organisation</span></div>
+      <div><span class="no">No. 8</span><span class="cat-label">Storage</span><h3>ONEGOL Silicone Stretch Lids, 12-Pack</h3>
+      
+      <p class="desc">Stretchy silicone lids that seal bowls, jars and cans in the fridge — a reusable swap for cling film.</p>
+      <ul><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>12 lids in 6 sizes, round and rectangle</span></li><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>Stretch to fit bowls, jars and cans of many sizes</span></li><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>Reusable and easy to wash</span></li></ul>
+      <div class="best-for">Best for: keeping leftovers fresh without cling film</div>
+      <div class="buy"><a class="btn amazon" href="https://www.amazon.com/dp/B08QTTC9DG?tag=quickandtas0c-20" target="_blank" rel="noopener sponsored"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg>Check price on Amazon <svg class="ic sm" aria-hidden="true"><use href="#i-ext"/></svg></a></div></div>
+    </article>
+<article class="prod" data-cat="Storage">
+      <div class="thumb"><img src="images/ess-herb-keeper.webp" alt="Herb keeper container holding fresh herbs upright in water" loading="lazy" decoding="async">
+      <span class="pick"><svg class="ic sm" aria-hidden="true"><use href="#i-award"/></svg>Wirecutter top pick</span></div>
+      <div><span class="no">No. 9</span><span class="cat-label">Storage</span><h3>OXO Good Grips GreenSaver Herb Keeper, 2.8 QT</h3>
+      
+      <p class="desc">A tall container that keeps fresh herbs upright in water, so parsley, coriander and mint stay fresh far longer.</p>
+      <ul><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>Keeps herbs fresh for days longer than a bag</span></li><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>2.8 QT size fits tall bunches of parsley and coriander</span></li><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>Easy to fill, and easy to see what is inside</span></li></ul>
+      <div class="best-for">Best for: fresh herbs for garnishing and salads</div>
+      <div class="buy"><a class="btn amazon" href="https://www.amazon.com/dp/B073TZ6RP6?tag=quickandtas0c-20" target="_blank" rel="noopener sponsored"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg>Check price on Amazon <svg class="ic sm" aria-hidden="true"><use href="#i-ext"/></svg></a></div></div>
+    </article>
+</div>
+        <div class="ad-slot" aria-label="Advertisement space">
+<b>Advertisement</b><br/>
+<!-- Adsterra Native Banner -->
+<script async fetchpriority="high" data-cfasync="false" src="https://bauval.org/21/cf87ba9377cfb43e65f63ac197ca4992"></script>
+<div id="container-cf87ba9377cfb43e65f63ac197ca4992" style="max-width:760px;margin:0 auto"></div>
+</div>
+      </section>
+
+      <section class="block">
+        <div class="sec-head"><h2>How an item <em>makes the list</em></h2></div>
+        <div class="how">
+          <article><div class="num">01</div><h3>It solves a recipe problem</h3><p>If a tool makes a weeknight recipe faster, easier or tastier, it is a candidate. If it only looks good in a photo, it is not.</p></article>
+          <article><div class="num">02</div><h3>Readers rate it highly</h3><p>We check the Amazon star rating before anything is added. Everything here is highly rated by buyers or independent reviewers.</p></article>
+          <article><div class="num">03</div><h3>It is good value</h3><p>Kitchen basics should not cost a fortune. We favour the pick that does the job well for a fair price.</p></article>
+        </div>
+      </section>
+
+      <section class="block shop-faq">
+        <div class="sec-head"><h2>Shopping <em>questions</em></h2></div>
+        <details><summary>Does it cost me more to buy through these links?</summary><p>No. The price is exactly the same as buying on Amazon directly. Amazon pays us a small commission for sending you there, which helps keep the recipes free.</p></details>
+        <details><summary>Why don’t you show prices here?</summary><p>Amazon prices and discounts change often, so we link straight to Amazon for the current price — what you see there is always up to date.</p></details>
+        <details><summary>Who handles delivery and returns?</summary><p>Amazon does — your order, payment, delivery and any returns are all handled by Amazon, just like any other Amazon purchase.</p></details>
+        <details><summary>Do I need all of these to cook the recipes?</summary><p>Not at all. Every recipe works with basic kitchen tools. These are simply the upgrades we recommend most, in case you are replacing or adding something.</p></details>
+      </section>
+
+      <div class="cta-band">
+        <div class="grow">
+          <h2>See these tools in action</h2>
+          <p>Our Pinterest board shows the essentials at work, and the recipes show exactly what to cook with them.</p>
+        </div>
+        <a class="btn light" href="https://www.pinterest.com/quickandtasty_official/kitchen-essentials/" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>Pinterest board</a>
+        <a class="btn ghost" style="color:#fff;border-color:#fff" href="index.html#recipes">Browse recipes <svg class="ic" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
+      </div>
+    </div>
+  </div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-word">Quick <em>&amp;</em> Tasty</div>
+    <p class="foot-tag">Easy &amp; quick recipes and the right taste — 108 recipes, new ones every week.</p>
+    <div class="foot-grid">
+      <div>
+        <h3>About</h3>
+        <p>Simple, tested recipes for busy kitchens: dinner, desserts, breakfast, healthy, snacks and drinks — written clearly, with honest timings.</p>
+      </div>
+      <div>
+        <h3>Explore</h3>
+        <nav aria-label="Explore">
+          <a href="index.html">Home</a>
+          <a href="index.html#recipes">All recipes</a>
+          <a href="index.html#categories">Categories</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="affiliate-disclosure.html">Affiliate Disclosure</a>
+        </nav>
+      </div>
+      <div>
+        <h3>Categories</h3>
+        <nav aria-label="Categories"><a href="index.html#recipes">Dinner</a><a href="index.html#recipes">Breakfast</a><a href="index.html#recipes">Desserts</a><a href="index.html#recipes">Healthy</a><a href="index.html#recipes">Snacks</a><a href="index.html#recipes">Drinks</a></nav>
+      </div>
+      <div>
+        <h3>Shop</h3>
+        <nav aria-label="Shop">
+          <a href="kitchen-essentials.html"><svg class="ic sm" aria-hidden="true"><use href="#i-bag"/></svg>Kitchen Essentials</a>
+          <a href="https://www.pinterest.com/quickandtasty_official/kitchen-essentials/" target="_blank" rel="noopener"><svg class="ic sm" aria-hidden="true"><use href="#i-pin"/></svg>Pinterest board</a>
+          <a href="https://www.facebook.com/profile.php?id=61596955411439" target="_blank" rel="noopener">Facebook page <svg class="ic sm" aria-hidden="true"><use href="#i-ext"/></svg></a>
+        </nav>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p>© Quick &amp; Tasty — Easy &amp; quick recipes and the right taste.</p>
+      <p>Made with ♥ by Janidu Kushan</p>
+      <p>As an Amazon Associate, we earn from qualifying purchases.</p>
+    </div>
+  </div>
+</footer>
+<nav class="bottomnav" aria-label="Mobile navigation">
+  <a href="index.html"><svg class="ic" aria-hidden="true"><use href="#i-home"/></svg><span>Home</span></a>
+  <a href="index.html#recipes"><svg class="ic" aria-hidden="true"><use href="#i-chef"/></svg><span>Recipes</span></a>
+  <a href="index.html#categories"><svg class="ic" aria-hidden="true"><use href="#i-grid"/></svg><span>Categories</span></a>
+  <a href="kitchen-essentials.html" aria-current="page"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg><span>Essentials</span></a>
+</nav>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+(function(){
+  var btn=document.getElementById('menuBtn'), hd=document.querySelector('header.masthead');
+  if(btn&&hd){
+    btn.addEventListener('click',function(){var o=hd.classList.toggle('menu-open');btn.setAttribute('aria-expanded',o?'true':'false')});
+    hd.querySelectorAll('.mast-nav a').forEach(function(a){a.addEventListener('click',function(){hd.classList.remove('menu-open');btn.setAttribute('aria-expanded','false')})});
+  }
+  window.qtSaved=function(){try{return JSON.parse(localStorage.getItem('qt-saved')||'{}')}catch(e){return{}}};
+  window.qtSavedCount=function(){var sv=window.qtSaved();return Object.keys(sv).filter(function(k){return sv[k]}).length};
+  window.qtSyncSaved=function(){var p=document.getElementById('savedPill');if(!p)return;var c=document.getElementById('savedCount');if(c)c.textContent=window.qtSavedCount()};
+  window.qtSyncSaved();
+  var tt;window.qtToast=function(m){var t=document.getElementById('toast');if(!t)return;t.textContent=m;t.classList.add('show');clearTimeout(tt);tt=setTimeout(function(){t.classList.remove('show')},3200)};
+})();
+</script><script>
+(function(){
+  var state='All';
+  var grid=document.getElementById('prod-grid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.prod'));
+  var showing=document.getElementById('shop-showing');
+  function render(){
+    var n=0;
+    cards.forEach(function(c){
+      var v=(state==='All'||c.dataset.cat===state);
+      c.style.display=v?'':'none';if(v)n++;
+    });
+    showing.textContent=n+' of '+cards.length+' essentials shown.';
+    document.querySelectorAll('#shop-filters button').forEach(function(b){
+      b.setAttribute('aria-pressed',b.dataset.name===state);
+    });
+  }
+  document.querySelectorAll('#shop-filters button').forEach(function(b){
+    b.addEventListener('click',function(){state=b.dataset.name;render()});
+  });
+  render();
+})();
+</script><!-- Adsterra Social Bar -->
+<script data-cfasync="false" src="https://bauval.org/14/53df16738d6094463b2a98f2e4e06209"></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "82ceca0fe24d4e1c9334ad4a2c461ff5"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
