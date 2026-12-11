@@ -84,7 +84,7 @@ h1,h2,h3,.serif{font-family:"Newsreader",Georgia,serif;font-weight:600;line-heig
 .cover img{width:100%;aspect-ratio:4/3.55;object-fit:cover;border-radius:6px}
 .cover-card{position:absolute;left:22px;bottom:22px;right:22px;max-width:430px;background:#fff;border-radius:6px;padding:20px 22px;
   box-shadow:0 18px 44px rgba(20,40,25,.20);text-align:left;border:0;width:calc(100% - 44px)}
-.cover-card .cat{font-size:.74rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--deep)}
+.cover-card .cat{font-size:.78rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--deep)}
 .cover-card h2{font-size:1.85rem;margin:6px 0 8px}
 .cover-card p{margin:0;color:var(--muted);font-size:.96rem}
 .cover-card .meta-line{margin-top:12px;font-weight:700;font-size:.92rem;display:flex;gap:16px;flex-wrap:wrap}
@@ -134,7 +134,7 @@ section.block{padding:72px 0 0}
 .heart .ic{width:20px;height:20px}
 .heart[aria-pressed="true"]{color:#D81E4E}
 .heart[aria-pressed="true"] .ic{fill:#D81E4E;stroke:#D81E4E}
-.card .cat-label{margin-top:18px;font-size:.74rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--deep)}
+.card .cat-label{margin-top:18px;font-size:.78rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--deep)}
 .card h3{font-size:1.62rem;margin:6px 0 8px}
 .card .desc{color:var(--muted);margin:0 0 14px;font-size:.98rem;flex:1}
 .meta{display:flex;gap:16px;flex-wrap:wrap;font-size:.9rem;font-weight:700;border-top:1px solid var(--line);padding-top:13px}
@@ -195,9 +195,9 @@ section.block{padding:72px 0 0}
 /* ---- recipe page ---- */
 .recipe{padding:44px 0 84px}
 .crumbs{display:flex;gap:9px;align-items:center;flex-wrap:wrap;font-size:.92rem;color:var(--muted);font-weight:600}
-.crumbs a{color:var(--muted);text-decoration:none;display:inline-flex;gap:5px;align-items:center}
+.crumbs a{color:var(--muted);text-decoration:none;display:inline-flex;gap:5px;align-items:center;padding:8px 2px;min-height:32px}
 .crumbs a:hover{color:var(--deep)}
-.crumbs b{color:var(--ink)}
+.crumbs b{color:var(--ink);padding:8px 0}
 .recipe-head{max-width:820px;margin:44px auto 0;text-align:center}
 .recipe-head .cat-label{font-size:.78rem;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--deep)}
 .recipe-head h1{font-size:clamp(2.7rem,6vw,4.6rem);margin:16px 0 18px}
@@ -211,7 +211,7 @@ section.block{padding:72px 0 0}
   margin:38px auto 0;max-width:980px}
 .meta-table div{padding:18px 10px;text-align:center;border-left:1px solid var(--line)}
 .meta-table div:first-child{border-left:0}
-.meta-table small{display:block;font-size:.72rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:5px}
+.meta-table small{display:block;font-size:.76rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:5px}
 .meta-table b{font-family:"Newsreader",serif;font-size:1.3rem}
 .recipe-hero{max-width:1080px;margin:40px auto 0}
 .recipe-hero img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:6px}
@@ -266,26 +266,27 @@ details p{margin:0 0 18px;color:var(--muted)}
 .trust .ic{color:var(--deep)}
 .trust b{display:block;font-family:"Newsreader",serif;font-size:1.4rem;margin:10px 0 6px}
 .trust p{margin:0;color:var(--muted)}
-.prod-list{margin-top:8px}
-.prod{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;padding:44px 0;border-bottom:1px solid var(--line);align-items:center}
-.prod:first-child{border-top:1px solid var(--line)}
+.prod-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px 34px;margin-top:8px}
+.prod{display:flex;flex-direction:column}
 .prod .thumb{position:relative}
 .prod .thumb img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px}
 .prod .thumb img.contain{object-fit:contain;background:#F4F4F0}
-.prod .pick{position:absolute;top:14px;left:14px;background:var(--ink);color:#fff;font-weight:800;font-size:.72rem;
+.prod .pick{position:absolute;top:14px;left:14px;background:var(--ink);color:#fff;font-weight:800;font-size:.76rem;
   letter-spacing:.1em;text-transform:uppercase;padding:8px 13px;border-radius:4px;display:inline-flex;gap:6px;align-items:center}
 .prod .pick .ic{color:var(--green)}
-.prod .no{font-family:"Newsreader",serif;font-style:italic;font-size:1.7rem;color:var(--green-mid)}
-.prod .cat-label{font-size:.74rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--deep);margin-left:12px}
-.prod h3{font-size:clamp(1.8rem,3vw,2.4rem);margin:8px 0 10px}
+.prod-body{display:flex;flex-direction:column;flex:1;padding-top:18px}
+.prod .no{font-family:"Newsreader",serif;font-style:italic;font-size:1.4rem;color:var(--green-mid)}
+.prod .cat-label{font-size:.78rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--deep);margin-left:12px}
+.prod h3{font-size:1.5rem;margin:8px 0 8px}
 .prod .rating{display:flex;gap:9px;align-items:center;font-weight:700}
 .prod .rating span{color:var(--muted);font-weight:600}
-.prod .desc{color:var(--muted);margin:12px 0 0;font-size:1.05rem}
-.prod ul{margin:18px 0 0;padding:0;list-style:none;display:grid;gap:9px}
+.prod .desc{color:var(--muted);margin:12px 0 0;font-size:1rem;flex:1}
+.prod ul{margin:16px 0 0;padding:0;list-style:none;display:grid;gap:8px;font-size:.95rem}
 .prod li{display:flex;gap:10px;align-items:flex-start}
 .prod li .ic{color:var(--deep);margin-top:3px}
-.prod .best-for{margin-top:18px;font-weight:700;background:var(--section);border-radius:4px;padding:12px 16px}
-.prod .buy{display:flex;gap:20px;align-items:center;flex-wrap:wrap;margin-top:24px}
+.prod .best-for{margin-top:16px;font-weight:700;background:var(--section);border-radius:4px;padding:12px 16px;font-size:.95rem}
+.prod .buy{display:flex;gap:20px;align-items:center;flex-wrap:wrap;margin-top:20px}
+.prod .buy .btn{flex:1}
 .how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px}
 .how article{border-top:2px solid var(--ink);padding-top:20px}
 .how .num{font-family:"Newsreader",serif;font-style:italic;font-size:1.8rem;color:var(--green-mid)}
@@ -320,20 +321,20 @@ footer.site nav a:hover{color:var(--deep);text-decoration:underline;text-underli
   .hero-grid{grid-template-columns:minmax(0,1fr);gap:40px}
   .trend-grid{grid-template-columns:1fr 1fr}
   .cat-row{grid-template-columns:repeat(3,minmax(0,1fr))}
-  .grid,.ess,.new-grid,.trust,.how{grid-template-columns:1fr 1fr}
+  .grid,.ess,.new-grid,.trust,.how,.prod-list{grid-template-columns:1fr 1fr}
   .promise-grid{grid-template-columns:minmax(0,1fr);gap:36px}
   .recipe-cols{grid-template-columns:minmax(0,1fr);gap:44px}
   .ingredients{position:static}
-  .prod{grid-template-columns:minmax(0,1fr);gap:26px}
   .foot-grid{grid-template-columns:1fr 1fr}
   .mast-top{grid-template-columns:1fr auto}
   .mast-meta{display:none}
 }
 @media (max-width:620px){
   .wrap{padding:0 18px}
-  .mast-top{padding:20px 0 16px}
-  .wordmark{text-align:left}
+  .mast-top{padding:20px 0 16px;display:flex;flex-direction:column;align-items:center;gap:12px}
+  .wordmark{text-align:center}
   .wordmark .tag{letter-spacing:.2em}
+  .mast-actions{justify-content:center}
   .saved-btn{padding:9px 13px}
   .mast-nav{justify-content:flex-start}
   .mast-nav a{padding:12px 12px;font-size:.9rem}
@@ -341,7 +342,7 @@ footer.site nav a:hover{color:var(--deep);text-decoration:underline;text-underli
   .cover img{aspect-ratio:4/4.4}
   .cover-card{left:12px;right:12px;bottom:12px;width:calc(100% - 24px);padding:16px 18px}
   .cover-card h2{font-size:1.5rem}
-  .trend-grid,.grid,.ess,.new-grid,.trust,.how,.serve{grid-template-columns:1fr}
+  .trend-grid,.grid,.ess,.new-grid,.trust,.how,.serve,.prod-list{grid-template-columns:1fr}
   .cat-row{gap:20px 16px}
   .cat h3{font-size:1.12rem}
   section.block{padding-top:54px}
@@ -368,12 +369,12 @@ footer.site nav a:hover{color:var(--deep);text-decoration:underline;text-underli
   .mast-nav{display:none}
   header.menu-open .mast-nav{display:flex;flex-direction:column;align-items:stretch}
   header.menu-open .mast-nav a{padding:13px 20px;border-bottom:1px solid var(--line)}
-  :root{--bottom-padding:62px}
+  :root{--bottom-padding:68px}
 }
 .bottomnav{display:none}
 @media (max-width:700px){
   .bottomnav{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff;border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
-  .bottomnav a{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;color:var(--ink);text-decoration:none;font-size:.72rem;font-weight:700;padding:6px 2px}
+  .bottomnav a{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;color:var(--ink);text-decoration:none;font-size:.78rem;font-weight:700;padding:6px 2px}
   .bottomnav a .ic{color:var(--deep)}
   .bottomnav a[aria-current="page"]{color:var(--deep)}
 }
@@ -481,92 +482,92 @@ footer.site nav a:hover{color:var(--deep);text-decoration:underline;text-underli
         <div class="prod-list" id="prod-grid"><article class="prod" data-cat="Appliances">
       <div class="thumb"><img src="images/ess-instant-pot.webp" alt="Instant Pot Rio Mini 4-quart multi-cooker" loading="lazy" decoding="async">
       <span class="pick"><svg class="ic sm" aria-hidden="true"><use href="#i-award"/></svg>Best for small kitchens</span></div>
-      <div><span class="no">No. 1</span><span class="cat-label">Appliances</span><h3>Instant Pot Rio Mini 4-Quart 7-in-1</h3>
+      <div class="prod-body"><span class="no">No. 1</span><span class="cat-label">Appliances</span><h3>Instant Pot Rio Mini 4-Quart 7-in-1</h3>
       <div class="rating"><span class="stars">★★★★★</span>4.6 <span>on Amazon</span></div>
       <p class="desc">A compact 7-in-1 multi-cooker that pressure cooks, slow cooks, sautés and makes rice — weeknight dinners without a pile of pans.</p>
       <ul><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>Pressure cook, slow cook, sauté, rice, steam and yogurt in one pot</span></li><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>4-quart size suits small kitchens and smaller households</span></li><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>Hands-off cooking while you get on with your evening</span></li></ul>
       <div class="best-for">Best for: busy weeknights and small kitchens</div>
-      <div class="buy"><a class="btn amazon" href="https://link.amazon/B03qoRKYr" target="_blank" rel="noopener sponsored"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg>Check price on Amazon <svg class="ic sm" aria-hidden="true"><use href="#i-ext"/></svg></a></div></div>
+      <div class="buy"><a class="btn amazon" href="https://link.amazon/B03qoRKYr" target="_blank" rel="noopener sponsored"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg>View on Amazon <svg class="ic sm" aria-hidden="true"><use href="#i-ext"/></svg></a></div></div>
     </article>
 <article class="prod" data-cat="Cookware">
       <div class="thumb"><img src="images/ess-skillet.webp" alt="Cast-iron skillet with roasted vegetables" loading="lazy" decoding="async">
       <span class="pick"><svg class="ic sm" aria-hidden="true"><use href="#i-award"/></svg>Our one-pan hero</span></div>
-      <div><span class="no">No. 2</span><span class="cat-label">Cookware</span><h3>Lodge Cast-Iron Skillet, 10.25 inch</h3>
+      <div class="prod-body"><span class="no">No. 2</span><span class="cat-label">Cookware</span><h3>Lodge Cast-Iron Skillet, 10.25 inch</h3>
       <div class="rating"><span class="stars">★★★★★</span>4.8 <span>on Amazon</span></div>
       <p class="desc">A great pan for one-pan dinners. It sears chicken and salmon beautifully and goes straight from the stove to the table.</p>
       <ul><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>Deep, even sear for chicken, salmon and steaks</span></li><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>Oven-safe — finish a dish in the oven, serve in the pan</span></li><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>Built to last for decades, not seasons</span></li></ul>
       <div class="best-for">Best for: Creamy Garlic Chicken and one-pan dinners</div>
-      <div class="buy"><a class="btn amazon" href="https://link.amazon/B08iqL6K2" target="_blank" rel="noopener sponsored"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg>Check price on Amazon <svg class="ic sm" aria-hidden="true"><use href="#i-ext"/></svg></a></div></div>
+      <div class="buy"><a class="btn amazon" href="https://link.amazon/B08iqL6K2" target="_blank" rel="noopener sponsored"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg>View on Amazon <svg class="ic sm" aria-hidden="true"><use href="#i-ext"/></svg></a></div></div>
     </article>
 <article class="prod" data-cat="Prep">
       <div class="thumb"><img src="images/ess-knives.webp" alt="Chef&#x27;s knife set in a block" loading="lazy" decoding="async">
       <span class="pick"><svg class="ic sm" aria-hidden="true"><use href="#i-award"/></svg>Fastest prep upgrade</span></div>
-      <div><span class="no">No. 3</span><span class="cat-label">Prep</span><h3>Astercook 15-Piece Knife Set</h3>
+      <div class="prod-body"><span class="no">No. 3</span><span class="cat-label">Prep</span><h3>Astercook 15-Piece Knife Set</h3>
       <div class="rating"><span class="stars">★★★★★</span>4.8 <span>on Amazon</span></div>
       <p class="desc">A full set for everyday prep, so chopping onions, herbs and chicken takes minutes — the difference between a 15-minute recipe and a 30-minute one.</p>
       <ul><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>A knife for every job, from bread to paring</span></li><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>Safer, faster chopping than a dull single knife</span></li><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>Keeps the counter tidy with everything in one place</span></li></ul>
       <div class="best-for">Best for: everyday chopping and meal prep</div>
-      <div class="buy"><a class="btn amazon" href="https://link.amazon/B07oMpyk7" target="_blank" rel="noopener sponsored"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg>Check price on Amazon <svg class="ic sm" aria-hidden="true"><use href="#i-ext"/></svg></a></div></div>
+      <div class="buy"><a class="btn amazon" href="https://link.amazon/B07oMpyk7" target="_blank" rel="noopener sponsored"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg>View on Amazon <svg class="ic sm" aria-hidden="true"><use href="#i-ext"/></svg></a></div></div>
     </article>
 <article class="prod" data-cat="Storage">
       <div class="thumb"><img src="images/ess-jars.webp" alt="Glass meal-prep jars with oats and fruit" loading="lazy" decoding="async">
       <span class="pick"><svg class="ic sm" aria-hidden="true"><use href="#i-award"/></svg>Meal-prep favourite</span></div>
-      <div><span class="no">No. 4</span><span class="cat-label">Storage</span><h3>SECLENT Glass Oats Jars, 16 oz (6-Pack)</h3>
+      <div class="prod-body"><span class="no">No. 4</span><span class="cat-label">Storage</span><h3>SECLENT Glass Oats Jars, 16 oz (6-Pack)</h3>
       <div class="rating"><span class="stars">★★★★★</span>4.5 <span>on Amazon</span></div>
       <p class="desc">Overnight oats, salads and smoothies stay fresh for days in glass — and they photograph beautifully for Pinterest.</p>
       <ul><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>16 oz size is right for overnight oats and salads</span></li><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>Glass keeps food fresh without plastic flavours</span></li><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>Six jars cover a full week of breakfasts</span></li></ul>
       <div class="best-for">Best for: overnight oats and grab-and-go breakfasts</div>
-      <div class="buy"><a class="btn amazon" href="https://link.amazon/B038tdVU0" target="_blank" rel="noopener sponsored"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg>Check price on Amazon <svg class="ic sm" aria-hidden="true"><use href="#i-ext"/></svg></a></div></div>
+      <div class="buy"><a class="btn amazon" href="https://link.amazon/B038tdVU0" target="_blank" rel="noopener sponsored"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg>View on Amazon <svg class="ic sm" aria-hidden="true"><use href="#i-ext"/></svg></a></div></div>
     </article>
 <article class="prod" data-cat="Drinks">
       <div class="thumb"><img src="images/ess-matcha-whisk-set.webp" alt="Matcha whisk set with a bamboo whisk, ceramic bowl and scoop" loading="lazy" decoding="async">
       <span class="pick"><svg class="ic sm" aria-hidden="true"><use href="#i-award"/></svg>#2 Best Seller in Matcha Sets</span></div>
-      <div><span class="no">No. 5</span><span class="cat-label">Drinks</span><h3>Jade Leaf Complete Matcha Whisk Set</h3>
+      <div class="prod-body"><span class="no">No. 5</span><span class="cat-label">Drinks</span><h3>Jade Leaf Complete Matcha Whisk Set</h3>
       <div class="rating"><span class="stars">★★★★★</span>4.5 <span>on Amazon</span></div>
       <p class="desc">A complete matcha set with a hand-cut bamboo whisk, ceramic bowl and scoop — everything needed to whisk smooth, frothy matcha at home.</p>
       <ul><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>4.5 stars from around 11,200 reviews on Amazon</span></li><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>Hand-cut bamboo whisk (chasen) for smooth, clump-free matcha</span></li><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>Bowl and scoop included — a complete starter set</span></li></ul>
       <div class="best-for">Best for: iced matcha lattes and morning matcha</div>
-      <div class="buy"><a class="btn amazon" href="https://www.amazon.com/dp/B09BQ81MK8?tag=quickandtas0c-20" target="_blank" rel="noopener sponsored"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg>Check price on Amazon <svg class="ic sm" aria-hidden="true"><use href="#i-ext"/></svg></a></div></div>
+      <div class="buy"><a class="btn amazon" href="https://www.amazon.com/dp/B09BQ81MK8?tag=quickandtas0c-20" target="_blank" rel="noopener sponsored"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg>View on Amazon <svg class="ic sm" aria-hidden="true"><use href="#i-ext"/></svg></a></div></div>
     </article>
 <article class="prod" data-cat="Drinks">
       <div class="thumb"><img src="images/ess-burr-grinder.webp" alt="Manual coffee burr grinder with a hand crank next to coffee beans" loading="lazy" decoding="async">
       <span class="pick"><svg class="ic sm" aria-hidden="true"><use href="#i-award"/></svg>Best budget grinder</span></div>
-      <div><span class="no">No. 6</span><span class="cat-label">Drinks</span><h3>TIMEMORE Chestnut C2S Manual Burr Grinder</h3>
+      <div class="prod-body"><span class="no">No. 6</span><span class="cat-label">Drinks</span><h3>TIMEMORE Chestnut C2S Manual Burr Grinder</h3>
       <div class="rating"><span class="stars">★★★★★</span>4.5 <span>on Amazon</span></div>
       <p class="desc">A compact manual burr grinder for fresh coffee at home — grind only what you need, right before brewing.</p>
       <ul><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>Rated 4.5 out of 5 in independent testing</span></li><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>Consistent grind for pour-over and French press</span></li><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>Compact, quiet and easy to take anywhere</span></li></ul>
       <div class="best-for">Best for: pour-over and French press (not recommended for espresso)</div>
-      <div class="buy"><a class="btn amazon" href="https://www.amazon.com/dp/B0CGTYT12R?tag=quickandtas0c-20" target="_blank" rel="noopener sponsored"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg>Check price on Amazon <svg class="ic sm" aria-hidden="true"><use href="#i-ext"/></svg></a></div></div>
+      <div class="buy"><a class="btn amazon" href="https://www.amazon.com/dp/B0CGTYT12R?tag=quickandtas0c-20" target="_blank" rel="noopener sponsored"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg>View on Amazon <svg class="ic sm" aria-hidden="true"><use href="#i-ext"/></svg></a></div></div>
     </article>
 <article class="prod" data-cat="Prep">
       <div class="thumb"><img src="images/ess-whetstone-kit.webp" alt="Knife sharpening whetstone kit with an angle guide" loading="lazy" decoding="async">
       <span class="pick"><svg class="ic sm" aria-hidden="true"><use href="#i-award"/></svg>Knife care essential</span></div>
-      <div><span class="no">No. 7</span><span class="cat-label">Prep</span><h3>Sharp Pebble 1000/6000 Whetstone Kit</h3>
+      <div class="prod-body"><span class="no">No. 7</span><span class="cat-label">Prep</span><h3>Sharp Pebble 1000/6000 Whetstone Kit</h3>
       
       <p class="desc">A two-sided sharpening stone kit that brings dull knives back to life — sharp knives make every recipe faster and safer.</p>
       <ul><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>1000 grit to sharpen, 6000 grit to polish to a fine edge</span></li><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>Angle guides for 15°, 17°, 20° and 22° — no guesswork</span></li><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>Around 3,000 bought a month on Amazon</span></li></ul>
       <div class="best-for">Best for: keeping the Astercook knives sharp</div>
-      <div class="buy"><a class="btn amazon" href="https://www.amazon.com/dp/B01FZZUL30?tag=quickandtas0c-20" target="_blank" rel="noopener sponsored"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg>Check price on Amazon <svg class="ic sm" aria-hidden="true"><use href="#i-ext"/></svg></a></div></div>
+      <div class="buy"><a class="btn amazon" href="https://www.amazon.com/dp/B01FZZUL30?tag=quickandtas0c-20" target="_blank" rel="noopener sponsored"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg>View on Amazon <svg class="ic sm" aria-hidden="true"><use href="#i-ext"/></svg></a></div></div>
     </article>
 <article class="prod" data-cat="Storage">
       <div class="thumb"><img src="images/ess-stretch-lids.webp" alt="Silicone stretch lids in different sizes over glass bowls" loading="lazy" decoding="async">
       <span class="pick"><svg class="ic sm" aria-hidden="true"><use href="#i-award"/></svg>Fridge organisation</span></div>
-      <div><span class="no">No. 8</span><span class="cat-label">Storage</span><h3>ONEGOL Silicone Stretch Lids, 12-Pack</h3>
+      <div class="prod-body"><span class="no">No. 8</span><span class="cat-label">Storage</span><h3>ONEGOL Silicone Stretch Lids, 12-Pack</h3>
       
       <p class="desc">Stretchy silicone lids that seal bowls, jars and cans in the fridge — a reusable swap for cling film.</p>
       <ul><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>12 lids in 6 sizes, round and rectangle</span></li><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>Stretch to fit bowls, jars and cans of many sizes</span></li><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>Reusable and easy to wash</span></li></ul>
       <div class="best-for">Best for: keeping leftovers fresh without cling film</div>
-      <div class="buy"><a class="btn amazon" href="https://www.amazon.com/dp/B08QTTC9DG?tag=quickandtas0c-20" target="_blank" rel="noopener sponsored"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg>Check price on Amazon <svg class="ic sm" aria-hidden="true"><use href="#i-ext"/></svg></a></div></div>
+      <div class="buy"><a class="btn amazon" href="https://www.amazon.com/dp/B08QTTC9DG?tag=quickandtas0c-20" target="_blank" rel="noopener sponsored"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg>View on Amazon <svg class="ic sm" aria-hidden="true"><use href="#i-ext"/></svg></a></div></div>
     </article>
 <article class="prod" data-cat="Storage">
       <div class="thumb"><img src="images/ess-herb-keeper.webp" alt="Herb keeper container holding fresh herbs upright in water" loading="lazy" decoding="async">
       <span class="pick"><svg class="ic sm" aria-hidden="true"><use href="#i-award"/></svg>Wirecutter top pick</span></div>
-      <div><span class="no">No. 9</span><span class="cat-label">Storage</span><h3>OXO Good Grips GreenSaver Herb Keeper, 2.8 QT</h3>
+      <div class="prod-body"><span class="no">No. 9</span><span class="cat-label">Storage</span><h3>OXO Good Grips GreenSaver Herb Keeper, 2.8 QT</h3>
       
       <p class="desc">A tall container that keeps fresh herbs upright in water, so parsley, coriander and mint stay fresh far longer.</p>
       <ul><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>Keeps herbs fresh for days longer than a bag</span></li><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>2.8 QT size fits tall bunches of parsley and coriander</span></li><li><svg class="ic sm" aria-hidden="true"><use href="#i-check"/></svg><span>Easy to fill, and easy to see what is inside</span></li></ul>
       <div class="best-for">Best for: fresh herbs for garnishing and salads</div>
-      <div class="buy"><a class="btn amazon" href="https://www.amazon.com/dp/B073TZ6RP6?tag=quickandtas0c-20" target="_blank" rel="noopener sponsored"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg>Check price on Amazon <svg class="ic sm" aria-hidden="true"><use href="#i-ext"/></svg></a></div></div>
+      <div class="buy"><a class="btn amazon" href="https://www.amazon.com/dp/B073TZ6RP6?tag=quickandtas0c-20" target="_blank" rel="noopener sponsored"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg>View on Amazon <svg class="ic sm" aria-hidden="true"><use href="#i-ext"/></svg></a></div></div>
     </article>
 </div>
         <div class="ad-slot" aria-label="Advertisement space">
