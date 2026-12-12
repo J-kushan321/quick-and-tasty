@@ -1,0 +1,23 @@
+CHRISTMAS CRACK + 5 NEW PRODUCTS — UPLOAD CHECKLIST
+Site: Quick & Tasty (J-kushan321/quick-and-tasty on GitHub, Cloudflare auto-deploys in 1-2 min)
+
+WHAT THIS ZIP DOES (one upload, two jobs):
+  1. Adds the Christmas Crack recipe page -> site goes 108 -> 109 recipes (Desserts 18 -> 19)
+  2. Adds the 5 new Kitchen Essentials products he approved -> page goes 9 -> 14 products
+
+UPLOAD (GitHub web upload):
+  1. Root of the repo: christmas-crack.html, index.html, sitemap.xml, kitchen-essentials.html
+  2. images/ folder: the 10 .webp files in this zip's images/ (5 Christmas Crack photos + 5 new product photos)
+  3. pins/ folder: christmas-crack.jpg
+  Recipe images already on GitHub do NOT need re-uploading. No other recipe pages changed.
+
+AFTER UPLOAD, TELL MUSE — live checks to run:
+  - christmas-crack.html loads, hero + 4 step photos load
+  - Homepage shows 109 recipes, Christmas Crack card present, Desserts 19
+  - Sitemap has 115 URLs
+  - Kitchen Essentials shows 14 products ("14 of 14 essentials shown")
+  - Then the Christmas Crack pin can go on Pinterest (Desserts board, link https://quick-and-tasty.pages.dev/christmas-crack.html)
+
+RECIPE: Christmas Crack, Desserts, 45 min, Serves 24 pieces, ~180 kcal, Easy.
+Photos are real frames from his approved Christmas Crack Reel (toffee pour, chocolate spread, finished bark).
+Pin: Variant A template, 1000x1500.
